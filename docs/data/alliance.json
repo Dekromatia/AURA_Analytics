@@ -1,9 +1,9 @@
 {
-  "collected_at": "2026-12-20T15:37:50.477597+00:00",
+  "collected_at": "2026-12-20T15:40:33.309803+00:00",
   "server": 456,
   "alliance_id": "50421879",
   "asOf": null,
-  "age_seconds": 2321,
+  "age_seconds": 2484,
   "cached": true,
   "refreshing": false,
   "alliance": {
@@ -2923,13 +2923,13 @@
     },
     "declaration": "По поводу вступления писать лидеру/р4",
     "cached": true,
-    "age_seconds": 2321,
+    "age_seconds": 2484,
     "refreshing": false,
     "cache_seconds": 3600,
     "quota": {
       "limit": 1000,
-      "used": 1,
-      "remaining": 999,
+      "used": 209,
+      "remaining": 791,
       "patron": false,
       "pro": false,
       "resets": "00:00 UTC"
@@ -8738,13 +8738,13 @@
     },
     "declaration": "По поводу вступления писать лидеру/р4",
     "cached": true,
-    "age_seconds": 2321,
+    "age_seconds": 2484,
     "refreshing": false,
     "cache_seconds": 3600,
     "quota": {
       "limit": 1000,
-      "used": 1,
-      "remaining": 999,
+      "used": 209,
+      "remaining": 791,
       "patron": false,
       "pro": false,
       "resets": "00:00 UTC"
