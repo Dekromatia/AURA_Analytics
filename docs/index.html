@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10151e">
+  <title>AURA Analytics | Server 456</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <header>
+    <div>
+      <div class="brand">AURA <span>ANALYTICS</span></div>
+      <div class="subtitle">SERVER 456 · GOD BLESS</div>
+    </div>
+    <div id="status" class="status">LOADING</div>
+  </header>
+
+  <nav>
+    <button class="active" data-tab="overview">Обзор</button>
+    <button data-tab="members">Игроки</button>
+    <button data-tab="history">История</button>
+  </nav>
+
+  <main>
+    <section id="overview" class="tab active">
+      <div class="cards">
+        <article class="card">
+          <small>Мощь альянса</small>
+          <strong id="power">—</strong>
+        </article>
+        <article class="card">
+          <small>Участники</small>
+          <strong id="count">—</strong>
+        </article>
+        <article class="card">
+          <small>Средняя активность</small>
+          <strong id="activity">—</strong>
+        </article>
+        <article class="card">
+          <small>Убийства</small>
+          <strong id="kills">—</strong>
+        </article>
+      </div>
+
+      <article class="panel">
+        <h2>Динамика мощности</h2>
+        <canvas id="powerChart"></canvas>
+      </article>
+
+      <article class="panel">
+        <h2>Активность участников</h2>
+        <canvas id="activityChart"></canvas>
+      </article>
+
+      <div id="freshness" class="muted"></div>
+    </section>
+
+    <section id="members" class="tab">
+      <input id="search" placeholder="Поиск игрока...">
+      <div class="filters">
+        <button data-sort="power">Мощь ↓</button>
+        <button data-sort="active">Активность ↓</button>
+        <button data-sort="kills">Убийства ↓</button>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>#</th>
+              <th>Игрок</th>
+              <th>Мощь</th>
+              <th>Убийства</th>
+              <th>Активность</th>
+              <th>Честь</th>
+              <th>Технологии</th>
+            </tr>
+          </thead>
+          <tbody id="memberRows"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="history" class="tab">
+      <article class="panel">
+        <h2>Изменение мощности</h2>
+        <canvas id="historyChart"></canvas>
+      </article>
+    </section>
+  </main>
+
+  <footer>
+    AURA Analytics · Data by Last Asylum Tracker
+    <div id="updated"></div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
