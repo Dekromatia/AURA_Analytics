@@ -1,0 +1,18 @@
+{
+  "collected_at": "2026-12-20T15:40:04.568818+00:00",
+  "data": {
+    "ok": true,
+    "cached": true,
+    "age_seconds": 0,
+    "refreshing": false,
+    "cache_seconds": 3600,
+    "quota": {
+      "limit": 1000,
+      "used": 208,
+      "remaining": 792,
+      "patron": false,
+      "pro": false,
+      "resets": "00:00 UTC"
+    }
+  }
+}
