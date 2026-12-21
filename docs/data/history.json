@@ -7324,5 +7324,914 @@
         "daily_tech": null
       }
     ]
+  },
+  {
+    "timestamp": "2026-12-21T23:05:44.270139+00:00",
+    "asOf": null,
+    "age_seconds": 3751,
+    "power": 1409526293,
+    "members_count": 100,
+    "members": [
+      {
+        "uid": 545533796808,
+        "name": "SirSadyy",
+        "power": 24353573,
+        "kills": 23867,
+        "active": 210,
+        "daily_honor": 1000,
+        "daily_tech": 7500
+      },
+      {
+        "uid": 545521459656,
+        "name": "Pitovskу",
+        "power": 22356567,
+        "kills": 22987,
+        "active": 240,
+        "daily_honor": 1000,
+        "daily_tech": 5800
+      },
+      {
+        "uid": 548432617928,
+        "name": "Jamb07",
+        "power": 21786628,
+        "kills": 123757,
+        "active": 225,
+        "daily_honor": 1000,
+        "daily_tech": 8650
+      },
+      {
+        "uid": 548536779208,
+        "name": "~Mortessa~",
+        "power": 21085910,
+        "kills": 12288,
+        "active": 180,
+        "daily_honor": 1000,
+        "daily_tech": 2850
+      },
+      {
+        "uid": 551684686280,
+        "name": "Iziforme",
+        "power": 21044640,
+        "kills": 12611,
+        "active": 225,
+        "daily_honor": 1000,
+        "daily_tech": 5350
+      },
+      {
+        "uid": 546064474568,
+        "name": "Doost55",
+        "power": 21019644,
+        "kills": 135278,
+        "active": 225,
+        "daily_honor": 1000,
+        "daily_tech": 7050
+      },
+      {
+        "uid": 545723826632,
+        "name": "~Головоломочка~",
+        "power": 21015285,
+        "kills": 201225,
+        "active": 230,
+        "daily_honor": 1000,
+        "daily_tech": 5200
+      },
+      {
+        "uid": 546457952712,
+        "name": "Topaz1k",
+        "power": 20174821,
+        "kills": 2968,
+        "active": 180,
+        "daily_honor": 700,
+        "daily_tech": 6950
+      },
+      {
+        "uid": 546137039304,
+        "name": "ВаbaYagaBY",
+        "power": 19710319,
+        "kills": 17978,
+        "active": 170,
+        "daily_honor": 1000,
+        "daily_tech": 6100
+      },
+      {
+        "uid": 547698663880,
+        "name": "jacombo",
+        "power": 19452858,
+        "kills": 11575,
+        "active": 225,
+        "daily_honor": 1000,
+        "daily_tech": 5700
+      },
+      {
+        "uid": 548104593864,
+        "name": "andreissS",
+        "power": 19252746,
+        "kills": 31640,
+        "active": 210,
+        "daily_honor": 1000,
+        "daily_tech": 2650
+      },
+      {
+        "uid": 548658356680,
+        "name": "Накатo",
+        "power": 19221648,
+        "kills": 17875,
+        "active": 180,
+        "daily_honor": 550,
+        "daily_tech": 7600
+      },
+      {
+        "uid": 548793336264,
+        "name": "ТолянчикМО",
+        "power": 19189490,
+        "kills": 59050,
+        "active": 155,
+        "daily_honor": 1000,
+        "daily_tech": 5800
+      },
+      {
+        "uid": 545473020360,
+        "name": "BonnyFullFury",
+        "power": 19040799,
+        "kills": 5258,
+        "active": 215,
+        "daily_honor": 1000,
+        "daily_tech": 7800
+      },
+      {
+        "uid": 547637576136,
+        "name": "Gunchislav",
+        "power": 19031586,
+        "kills": 50018,
+        "active": 190,
+        "daily_honor": 1000,
+        "daily_tech": 7650
+      },
+      {
+        "uid": 550003007944,
+        "name": "•DiNa•",
+        "power": 18745928,
+        "kills": 77307,
+        "active": 220,
+        "daily_honor": 1000,
+        "daily_tech": 4100
+      },
+      {
+        "uid": 545478410696,
+        "name": "KinkyBby",
+        "power": 18337720,
+        "kills": 6522,
+        "active": 235,
+        "daily_honor": 1000,
+        "daily_tech": 6750
+      },
+      {
+        "uid": 552441184712,
+        "name": "Polupisya",
+        "power": 18223679,
+        "kills": 4000,
+        "active": 220,
+        "daily_honor": 1000,
+        "daily_tech": 5300
+      },
+      {
+        "uid": 546036752840,
+        "name": "PPure",
+        "power": 17996008,
+        "kills": 20511,
+        "active": 160,
+        "daily_honor": 180,
+        "daily_tech": null
+      },
+      {
+        "uid": 545650024904,
+        "name": "t-killer",
+        "power": 17811074,
+        "kills": 8298,
+        "active": 205,
+        "daily_honor": 1000,
+        "daily_tech": 5450
+      },
+      {
+        "uid": 547608289736,
+        "name": "Ганнушкин",
+        "power": 17293319,
+        "kills": 5570,
+        "active": null,
+        "daily_honor": null,
+        "daily_tech": null
+      },
+      {
+        "uid": 545760387528,
+        "name": "rastyk",
+        "power": 17165553,
+        "kills": 36799,
+        "active": 200,
+        "daily_honor": 1000,
+        "daily_tech": 6850
+      },
+      {
+        "uid": 547633029576,
+        "name": "DEADMOROZzz",
+        "power": 17054272,
+        "kills": 71853,
+        "active": 185,
+        "daily_honor": 1000,
+        "daily_tech": 4900
+      },
+      {
+        "uid": 545470054856,
+        "name": "KENTYХА",
+        "power": 17031604,
+        "kills": 20439,
+        "active": 175,
+        "daily_honor": 280,
+        "daily_tech": 4900
+      },
+      {
+        "uid": 550042591688,
+        "name": "besanu",
+        "power": 16675160,
+        "kills": 610323,
+        "active": 200,
+        "daily_honor": 1000,
+        "daily_tech": 6200
+      },
+      {
+        "uid": 550336643528,
+        "name": "ToRR",
+        "power": 16509747,
+        "kills": 38759,
+        "active": 250,
+        "daily_honor": 1000,
+        "daily_tech": 8200
+      },
+      {
+        "uid": 547992592840,
+        "name": "MeanWitch",
+        "power": 16503281,
+        "kills": 53763,
+        "active": 245,
+        "daily_honor": 1000,
+        "daily_tech": 6700
+      },
+      {
+        "uid": 545471332808,
+        "name": "NYURA",
+        "power": 16083337,
+        "kills": 20586,
+        "active": 175,
+        "daily_honor": 1000,
+        "daily_tech": 5250
+      },
+      {
+        "uid": 545427620296,
+        "name": "iris-ws2",
+        "power": 16046094,
+        "kills": 5253,
+        "active": 150,
+        "daily_honor": 650,
+        "daily_tech": 6800
+      },
+      {
+        "uid": 548424769992,
+        "name": "КакоS",
+        "power": 15743643,
+        "kills": 29859,
+        "active": 205,
+        "daily_honor": 1000,
+        "daily_tech": 7200
+      },
+      {
+        "uid": 547575906760,
+        "name": "Belzebyb",
+        "power": 15599443,
+        "kills": 3402,
+        "active": 205,
+        "daily_honor": 1000,
+        "daily_tech": 5400
+      },
+      {
+        "uid": 545597399496,
+        "name": "MiladyVi",
+        "power": 15533275,
+        "kills": 23433,
+        "active": 250,
+        "daily_honor": 1000,
+        "daily_tech": 8500
+      },
+      {
+        "uid": 545601659336,
+        "name": "|DORRY|",
+        "power": 15480518,
+        "kills": 17145,
+        "active": 205,
+        "daily_honor": 1000,
+        "daily_tech": 5850
+      },
+      {
+        "uid": 545532273096,
+        "name": "аgrxssхve",
+        "power": 15429691,
+        "kills": 18967,
+        "active": 195,
+        "daily_honor": 1000,
+        "daily_tech": 5700
+      },
+      {
+        "uid": 545549205960,
+        "name": "Rong-Rong",
+        "power": 15387909,
+        "kills": 10707,
+        "active": 210,
+        "daily_honor": 1000,
+        "daily_tech": 3100
+      },
+      {
+        "uid": 547043549640,
+        "name": "•Pustota•",
+        "power": 15162943,
+        "kills": 7981,
+        "active": 240,
+        "daily_honor": 1000,
+        "daily_tech": 7250
+      },
+      {
+        "uid": 546744148424,
+        "name": "sykeezl1",
+        "power": 15147751,
+        "kills": 32502,
+        "active": 205,
+        "daily_honor": 1000,
+        "daily_tech": 8450
+      },
+      {
+        "uid": 549493678536,
+        "name": "KOSMOS47rus",
+        "power": 14944291,
+        "kills": 23301,
+        "active": 225,
+        "daily_honor": 1000,
+        "daily_tech": 7800
+      },
+      {
+        "uid": 546778423752,
+        "name": "ARTEMISX",
+        "power": 14793482,
+        "kills": 22342,
+        "active": 210,
+        "daily_honor": 570,
+        "daily_tech": 5350
+      },
+      {
+        "uid": 550674317768,
+        "name": "Безымянный1",
+        "power": 14675019,
+        "kills": 10411,
+        "active": 175,
+        "daily_honor": 410,
+        "daily_tech": 3400
+      },
+      {
+        "uid": 545511621064,
+        "name": "Marwah",
+        "power": 14655033,
+        "kills": 1397,
+        "active": 160,
+        "daily_honor": 1000,
+        "daily_tech": 5400
+      },
+      {
+        "uid": 545655202248,
+        "name": "AnIOta",
+        "power": 14624998,
+        "kills": 642,
+        "active": 205,
+        "daily_honor": 1000,
+        "daily_tech": 7700
+      },
+      {
+        "uid": 547404489160,
+        "name": "villellom",
+        "power": 14469671,
+        "kills": 5820,
+        "active": 200,
+        "daily_honor": 1000,
+        "daily_tech": 6300
+      },
+      {
+        "uid": 548192428488,
+        "name": "Баламут57",
+        "power": 14468042,
+        "kills": 52910,
+        "active": 215,
+        "daily_honor": 830,
+        "daily_tech": 6250
+      },
+      {
+        "uid": 550966034888,
+        "name": "batuharama",
+        "power": 14426950,
+        "kills": 856,
+        "active": 230,
+        "daily_honor": 1000,
+        "daily_tech": 5050
+      },
+      {
+        "uid": 548065116616,
+        "name": "Снкретарь",
+        "power": 14056195,
+        "kills": 10766,
+        "active": 185,
+        "daily_honor": 1000,
+        "daily_tech": 3050
+      },
+      {
+        "uid": 546190680520,
+        "name": "NITECRWLR",
+        "power": 14055282,
+        "kills": 835,
+        "active": 165,
+        "daily_honor": 710,
+        "daily_tech": 7350
+      },
+      {
+        "uid": 545596260808,
+        "name": "AxUzLk",
+        "power": 13968723,
+        "kills": 84670,
+        "active": 185,
+        "daily_honor": 500,
+        "daily_tech": 5250
+      },
+      {
+        "uid": 547781091784,
+        "name": "Тeмный",
+        "power": 13945438,
+        "kills": 2413,
+        "active": 185,
+        "daily_honor": 440,
+        "daily_tech": 2900
+      },
+      {
+        "uid": 545511440840,
+        "name": "KotaPiska",
+        "power": 13845698,
+        "kills": 23636,
+        "active": null,
+        "daily_honor": null,
+        "daily_tech": null
+      },
+      {
+        "uid": 552594334152,
+        "name": "ФянщиК",
+        "power": 13834770,
+        "kills": 23022,
+        "active": 205,
+        "daily_honor": 1000,
+        "daily_tech": 6450
+      },
+      {
+        "uid": 545971618248,
+        "name": "L0Кi",
+        "power": 13604038,
+        "kills": 66581,
+        "active": 195,
+        "daily_honor": 1000,
+        "daily_tech": 8950
+      },
+      {
+        "uid": 545663689160,
+        "name": "DEkRO",
+        "power": 13348622,
+        "kills": 56214,
+        "active": 40,
+        "daily_honor": 120,
+        "daily_tech": null
+      },
+      {
+        "uid": 546011406792,
+        "name": "psühhiaatria",
+        "power": 13336559,
+        "kills": 5548,
+        "active": 205,
+        "daily_honor": 1000,
+        "daily_tech": 5650
+      },
+      {
+        "uid": 551582130632,
+        "name": "РимскийИмператор",
+        "power": 13261257,
+        "kills": 29866,
+        "active": 170,
+        "daily_honor": 1000,
+        "daily_tech": 4450
+      },
+      {
+        "uid": 545923482056,
+        "name": "thisishell",
+        "power": 13173743,
+        "kills": 549486,
+        "active": 210,
+        "daily_honor": 1000,
+        "daily_tech": 8100
+      },
+      {
+        "uid": 545881571784,
+        "name": "Milikin",
+        "power": 13123324,
+        "kills": 9508,
+        "active": 145,
+        "daily_honor": 480,
+        "daily_tech": 2650
+      },
+      {
+        "uid": 545950515656,
+        "name": "JovanKar",
+        "power": 12996019,
+        "kills": 689,
+        "active": 175,
+        "daily_honor": 1000,
+        "daily_tech": 2950
+      },
+      {
+        "uid": 550095225288,
+        "name": "tinamou",
+        "power": 12934614,
+        "kills": 0,
+        "active": 190,
+        "daily_honor": 1000,
+        "daily_tech": 6000
+      },
+      {
+        "uid": 545939096008,
+        "name": "Двухбородый",
+        "power": 12628145,
+        "kills": 89543,
+        "active": 115,
+        "daily_honor": 610,
+        "daily_tech": 3750
+      },
+      {
+        "uid": 545590092232,
+        "name": "ДокторДанил",
+        "power": 12508043,
+        "kills": 448,
+        "active": 185,
+        "daily_honor": 870,
+        "daily_tech": 4000
+      },
+      {
+        "uid": 548393304520,
+        "name": "PrizrakLip",
+        "power": 12280063,
+        "kills": 1890,
+        "active": 115,
+        "daily_honor": 1000,
+        "daily_tech": 4250
+      },
+      {
+        "uid": 545581597128,
+        "name": "UchihaWarlord",
+        "power": 12269751,
+        "kills": 4527,
+        "active": 195,
+        "daily_honor": 1000,
+        "daily_tech": null
+      },
+      {
+        "uid": 546303959496,
+        "name": "ОЛЬГАТ",
+        "power": 12118571,
+        "kills": 12404,
+        "active": 240,
+        "daily_honor": 1000,
+        "daily_tech": 10000
+      },
+      {
+        "uid": 546083185096,
+        "name": "Atlantica68rus",
+        "power": 12077629,
+        "kills": 0,
+        "active": 185,
+        "daily_honor": 1000,
+        "daily_tech": 6250
+      },
+      {
+        "uid": 545470808520,
+        "name": "~BeFoxy~",
+        "power": 12075328,
+        "kills": 3577,
+        "active": 180,
+        "daily_honor": 1000,
+        "daily_tech": 5800
+      },
+      {
+        "uid": 546388353480,
+        "name": "4AGE4",
+        "power": 12040246,
+        "kills": 1770,
+        "active": 155,
+        "daily_honor": 1000,
+        "daily_tech": 5350
+      },
+      {
+        "uid": 549891056072,
+        "name": "SARALINA",
+        "power": 11514405,
+        "kills": 1050,
+        "active": 170,
+        "daily_honor": 1000,
+        "daily_tech": 7850
+      },
+      {
+        "uid": 548013957576,
+        "name": "Cancorde",
+        "power": 11506083,
+        "kills": 695,
+        "active": 180,
+        "daily_honor": 1000,
+        "daily_tech": 3400
+      },
+      {
+        "uid": 545592820168,
+        "name": "sibb",
+        "power": 11371408,
+        "kills": 2875,
+        "active": 105,
+        "daily_honor": 1000,
+        "daily_tech": 6550
+      },
+      {
+        "uid": 546146771400,
+        "name": "Adelium",
+        "power": 11355542,
+        "kills": 4852,
+        "active": null,
+        "daily_honor": 870,
+        "daily_tech": 5750
+      },
+      {
+        "uid": 552148402632,
+        "name": "Пациенть",
+        "power": 11319871,
+        "kills": 18920,
+        "active": 175,
+        "daily_honor": 1000,
+        "daily_tech": 5800
+      },
+      {
+        "uid": 548733837768,
+        "name": "Kolya001",
+        "power": 11308282,
+        "kills": 654,
+        "active": 40,
+        "daily_honor": 1000,
+        "daily_tech": 4150
+      },
+      {
+        "uid": 548293419464,
+        "name": "Diesel°pala4",
+        "power": 11262582,
+        "kills": 7501,
+        "active": 145,
+        "daily_honor": 460,
+        "daily_tech": 6750
+      },
+      {
+        "uid": 550941622728,
+        "name": "E60",
+        "power": 11122373,
+        "kills": 9266,
+        "active": 210,
+        "daily_honor": 390,
+        "daily_tech": 5000
+      },
+      {
+        "uid": 546141970888,
+        "name": "N1ro",
+        "power": 11119803,
+        "kills": 34937,
+        "active": 235,
+        "daily_honor": 1000,
+        "daily_tech": 6600
+      },
+      {
+        "uid": 550380503496,
+        "name": "шурик1983",
+        "power": 10725500,
+        "kills": 609,
+        "active": 220,
+        "daily_honor": 830,
+        "daily_tech": 8450
+      },
+      {
+        "uid": 549887492552,
+        "name": "д-рАйболит",
+        "power": 10662797,
+        "kills": 1249,
+        "active": 205,
+        "daily_honor": 1000,
+        "daily_tech": 6200
+      },
+      {
+        "uid": 547919086024,
+        "name": "Boykusha",
+        "power": 10616675,
+        "kills": 20483,
+        "active": 175,
+        "daily_honor": 1000,
+        "daily_tech": 7450
+      },
+      {
+        "uid": 548987101640,
+        "name": "d0ob",
+        "power": 10549301,
+        "kills": 2028,
+        "active": 245,
+        "daily_honor": 1000,
+        "daily_tech": 6700
+      },
+      {
+        "uid": 547964395976,
+        "name": "Leon4915",
+        "power": 10535527,
+        "kills": 13644,
+        "active": 210,
+        "daily_honor": 1000,
+        "daily_tech": 7300
+      },
+      {
+        "uid": 547333267912,
+        "name": "Vasilisa26",
+        "power": 10415995,
+        "kills": 1574,
+        "active": 185,
+        "daily_honor": 1000,
+        "daily_tech": 8550
+      },
+      {
+        "uid": 548297654728,
+        "name": "ДокиСолнышко",
+        "power": 10165078,
+        "kills": 356698,
+        "active": 210,
+        "daily_honor": 1000,
+        "daily_tech": 5400
+      },
+      {
+        "uid": 545418084808,
+        "name": "Капусточка",
+        "power": 10161804,
+        "kills": 48829,
+        "active": 195,
+        "daily_honor": 1000,
+        "daily_tech": 4900
+      },
+      {
+        "uid": 548183073224,
+        "name": "Франкенштейн03",
+        "power": 10097539,
+        "kills": 17584,
+        "active": null,
+        "daily_honor": 1000,
+        "daily_tech": 800
+      },
+      {
+        "uid": 547665355208,
+        "name": "DrDorodnov",
+        "power": 9816453,
+        "kills": 1444,
+        "active": 190,
+        "daily_honor": 740,
+        "daily_tech": 5200
+      },
+      {
+        "uid": 547870065096,
+        "name": "Демонессса",
+        "power": 9807986,
+        "kills": 3748,
+        "active": 210,
+        "daily_honor": 1000,
+        "daily_tech": 5450
+      },
+      {
+        "uid": 548719313352,
+        "name": "Afrinka",
+        "power": 9759175,
+        "kills": 2309,
+        "active": 160,
+        "daily_honor": 650,
+        "daily_tech": 2450
+      },
+      {
+        "uid": 548025262536,
+        "name": "ВОТТАК",
+        "power": 9713422,
+        "kills": 330632,
+        "active": 190,
+        "daily_honor": 280,
+        "daily_tech": 3000
+      },
+      {
+        "uid": 552256635336,
+        "name": "Dr•Dami",
+        "power": 9471959,
+        "kills": 4443,
+        "active": 235,
+        "daily_honor": 1000,
+        "daily_tech": 8550
+      },
+      {
+        "uid": 545715216840,
+        "name": "TimePlay",
+        "power": 9398990,
+        "kills": 11130,
+        "active": 170,
+        "daily_honor": 1000,
+        "daily_tech": 6000
+      },
+      {
+        "uid": 546348278216,
+        "name": "Atineya",
+        "power": 9323719,
+        "kills": 12355,
+        "active": 115,
+        "daily_honor": 1000,
+        "daily_tech": 9600
+      },
+      {
+        "uid": 550158287304,
+        "name": "Мадмазелька",
+        "power": 9268274,
+        "kills": 0,
+        "active": 195,
+        "daily_honor": 820,
+        "daily_tech": 6300
+      },
+      {
+        "uid": 545496613320,
+        "name": "KrohinDima",
+        "power": 9206741,
+        "kills": 2644,
+        "active": 155,
+        "daily_honor": 60,
+        "daily_tech": null
+      },
+      {
+        "uid": 545458233800,
+        "name": "Zim81",
+        "power": 9027707,
+        "kills": 10512,
+        "active": 200,
+        "daily_honor": 1000,
+        "daily_tech": 5450
+      },
+      {
+        "uid": 547460792776,
+        "name": "vibeJULLY",
+        "power": 8970883,
+        "kills": 5790,
+        "active": null,
+        "daily_honor": 800,
+        "daily_tech": 550
+      },
+      {
+        "uid": 550965559752,
+        "name": "Dopl3r",
+        "power": 8554019,
+        "kills": 1085,
+        "active": 195,
+        "daily_honor": 1000,
+        "daily_tech": 5650
+      },
+      {
+        "uid": 545543963080,
+        "name": "dayvi",
+        "power": 8200246,
+        "kills": 325,
+        "active": 205,
+        "daily_honor": 1000,
+        "daily_tech": 2650
+      },
+      {
+        "uid": 545964384712,
+        "name": "sprentrap",
+        "power": 8111633,
+        "kills": 17793,
+        "active": null,
+        "daily_honor": 110,
+        "daily_tech": null
+      },
+      {
+        "uid": 545470833096,
+        "name": "YoursCat",
+        "power": 7846514,
+        "kills": 161,
+        "active": 190,
+        "daily_honor": 550,
+        "daily_tech": 6650
+      }
+    ]
   }
 ]
