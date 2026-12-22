@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-21T23:05:44.270139+00:00",
+  "collected_at": "2026-12-22T03:57:54.183722+00:00",
   "members": [
     {
       "uid": 545533796808,
@@ -27,7 +27,7 @@
       "name": "SirSadyy",
       "shielding": 0,
       "shield_type": 0,
-      "shield_scanned_at": 1797877482
+      "shield_scanned_at": 1797899009
     },
     {
       "uid": 545521459656,
@@ -55,7 +55,7 @@
       "name": "Pitovskу",
       "shielding": 0,
       "shield_type": 0,
-      "shield_scanned_at": 1797877482
+      "shield_scanned_at": 1797899009
     },
     {
       "uid": 548432617928,
@@ -83,7 +83,7 @@
       "name": "Jamb07",
       "shielding": 0,
       "shield_type": 0,
-      "shield_scanned_at": 1797877482
+      "shield_scanned_at": 1797899009
     },
     {
       "uid": 548536779208,
@@ -111,7 +111,7 @@
       "name": "~Mortessa~",
       "shielding": 0,
       "shield_type": 0,
-      "shield_scanned_at": 1797877482
+      "shield_scanned_at": 1797899009
     },
     {
       "uid": 551684686280,
@@ -139,7 +139,7 @@
       "name": "Iziforme",
       "shielding": 0,
       "shield_type": 0,
-      "shield_scanned_at": 1797877482
+      "shield_scanned_at": 1797899009
     },
     {
       "uid": 546064474568,
@@ -167,7 +167,7 @@
       "name": "Doost55",
       "shielding": 0,
       "shield_type": 0,
-      "shield_scanned_at": 1797877482
+      "shield_scanned_at": 1797899009
     },
     {
       "uid": 545723826632,
@@ -195,13 +195,13 @@
       "name": "~Головоломочка~",
       "shielding": 0,
       "shield_type": 0,
-      "shield_scanned_at": 1797877482
+      "shield_scanned_at": 1797899009
     },
     {
       "uid": 546457952712,
       "player_id": 546457952712,
       "nick_name": "Topaz1k",
-      "power": 20174821,
+      "power": 20197714,
       "lv": 20,
       "level": 20,
       "kid": 456,
@@ -215,7 +215,7 @@
       "last_online_at": null,
       "joined_at": null,
       "active": 180,
-      "daily_honor": 700,
+      "daily_honor": 730,
       "daily_tech": 6950,
       "avatar_url": "https://phs-image.globallap.com/V1_ASTC6_546457952712_1796666716233.jpg",
       "frame_url": "/static/frames/frame_5026.png",
@@ -223,7 +223,7 @@
       "name": "Topaz1k",
       "shielding": 0,
       "shield_type": 0,
-      "shield_scanned_at": 1797877482
+      "shield_scanned_at": 1797899009
     },
     {
       "uid": 546137039304,
@@ -251,7 +251,35 @@
       "name": "ВаbaYagaBY",
       "shielding": 0,
       "shield_type": 0,
-      "shield_scanned_at": 1797877482
+      "shield_scanned_at": 1797899009
+    },
+    {
+      "uid": 548793336264,
+      "player_id": 548793336264,
+      "nick_name": "ТолянчикМО",
+      "power": 19481885,
+      "lv": 20,
+      "level": 20,
+      "kid": 456,
+      "sid": 456,
+      "x": 391,
+      "y": 339,
+      "kills": 59050,
+      "rank_code": 103,
+      "rank_label": "R3",
+      "online": null,
+      "last_online_at": null,
+      "joined_at": null,
+      "active": 155,
+      "daily_honor": 1000,
+      "daily_tech": 6450,
+      "avatar_url": "https://phs-image.globallap.com/V1_ASTC6_548793336264_1797876575126.jpg",
+      "frame_url": "/static/frames/frame_5001.png",
+      "aid": 50421879,
+      "name": "ТолянчикМО",
+      "shielding": 0,
+      "shield_type": 0,
+      "shield_scanned_at": 1797899009
     },
     {
       "uid": 547698663880,
@@ -279,7 +307,7 @@
       "name": "jacombo",
       "shielding": 0,
       "shield_type": 0,
-      "shield_scanned_at": 1797877482
+      "shield_scanned_at": 1797899009
     },
     {
       "uid": 548104593864,
@@ -307,7 +335,7 @@
       "name": "andreissS",
       "shielding": 0,
       "shield_type": 0,
-      "shield_scanned_at": 1797877482
+      "shield_scanned_at": 1797899009
     },
     {
       "uid": 548658356680,
@@ -335,35 +363,7 @@
       "name": "Накатo",
       "shielding": 0,
       "shield_type": 0,
-      "shield_scanned_at": 1797877482
-    },
-    {
-      "uid": 548793336264,
-      "player_id": 548793336264,
-      "nick_name": "ТолянчикМО",
-      "power": 19189490,
-      "lv": 20,
-      "level": 20,
-      "kid": 456,
-      "sid": 456,
-      "x": 391,
-      "y": 339,
-      "kills": 59050,
-      "rank_code": 103,
-      "rank_label": "R3",
-      "online": null,
-      "last_online_at": null,
-      "joined_at": null,
-      "active": 155,
-      "daily_honor": 1000,
-      "daily_tech": 5800,
-      "avatar_url": "https://phs-image.globallap.com/V1_ASTC6_548793336264_1797876575126.jpg",
-      "frame_url": "/static/frames/frame_5001.png",
-      "aid": 50421879,
-      "name": "ТолянчикМО",
-      "shielding": 0,
-      "shield_type": 0,
-      "shield_scanned_at": 1797877482
+      "shield_scanned_at": 1797899009
     },
     {
       "uid": 545473020360,
@@ -391,7 +391,7 @@
       "name": "BonnyFullFury",
       "shielding": 0,
       "shield_type": 0,
-      "shield_scanned_at": 1797877482
+      "shield_scanned_at": 1797899009
     },
     {
       "uid": 547637576136,
@@ -419,7 +419,7 @@
       "name": "Gunchislav",
       "shielding": 0,
       "shield_type": 0,
-      "shield_scanned_at": 1797877482
+      "shield_scanned_at": 1797899009
     },
     {
       "uid": 550003007944,
@@ -447,7 +447,7 @@
       "name": "•DiNa•",
       "shielding": 0,
       "shield_type": 0,
-      "shield_scanned_at": 1797877482
+      "shield_scanned_at": 1797899009
     },
     {
       "uid": 545478410696,
@@ -475,7 +475,7 @@
       "name": "KinkyBby",
       "shielding": 0,
       "shield_type": 0,
-      "shield_scanned_at": 1797877482
+      "shield_scanned_at": 1797899009
     },
     {
       "uid": 552441184712,
@@ -503,7 +503,7 @@
       "name": "Polupisya",
       "shielding": 0,
       "shield_type": 0,
-      "shield_scanned_at": 1797877482
+      "shield_scanned_at": 1797899009
     },
     {
       "uid": 546036752840,
@@ -531,7 +531,7 @@
       "name": "PPure",
       "shielding": 0,
       "shield_type": 0,
-      "shield_scanned_at": 1797877482
+      "shield_scanned_at": 1797899009
     },
     {
       "uid": 545650024904,
@@ -559,7 +559,7 @@
       "name": "t-killer",
       "shielding": 0,
       "shield_type": 0,
-      "shield_scanned_at": 1797877482
+      "shield_scanned_at": 1797899009
     },
     {
       "uid": 547608289736,
@@ -587,7 +587,7 @@
       "name": "Ганнушкин",
       "shielding": 0,
       "shield_type": 0,
-      "shield_scanned_at": 1797877482
+      "shield_scanned_at": 1797899009
     },
     {
       "uid": 545760387528,
@@ -615,7 +615,7 @@
       "name": "rastyk",
       "shielding": 0,
       "shield_type": 0,
-      "shield_scanned_at": 1797877482
+      "shield_scanned_at": 1797899009
     },
     {
       "uid": 547633029576,
@@ -643,7 +643,7 @@
       "name": "DEADMOROZzz",
       "shielding": 0,
       "shield_type": 0,
-      "shield_scanned_at": 1797877482
+      "shield_scanned_at": 1797899009
     },
     {
       "uid": 545470054856,
@@ -671,35 +671,7 @@
       "name": "KENTYХА",
       "shielding": 0,
       "shield_type": 0,
-      "shield_scanned_at": 1797877482
-    },
-    {
-      "uid": 550042591688,
-      "player_id": 550042591688,
-      "nick_name": "besanu",
-      "power": 16675160,
-      "lv": 21,
-      "level": 21,
-      "kid": 456,
-      "sid": 456,
-      "x": 412,
-      "y": 348,
-      "kills": 610323,
-      "rank_code": 104,
-      "rank_label": "R4",
-      "online": null,
-      "last_online_at": null,
-      "joined_at": null,
-      "active": 200,
-      "daily_honor": 1000,
-      "daily_tech": 6200,
-      "avatar_url": "https://phs-image.globallap.com/V1_ASTC6_550042591688_1797169987681.jpg",
-      "frame_url": "/static/frames/frame_5026.png",
-      "aid": 50421879,
-      "name": "besanu",
-      "shielding": 0,
-      "shield_type": 0,
-      "shield_scanned_at": 1797877482
+      "shield_scanned_at": 1797899009
     },
     {
       "uid": 550336643528,
@@ -727,7 +699,7 @@
       "name": "ToRR",
       "shielding": 0,
       "shield_type": 0,
-      "shield_scanned_at": 1797877482
+      "shield_scanned_at": 1797899009
     },
     {
       "uid": 547992592840,
@@ -748,14 +720,14 @@
       "joined_at": null,
       "active": 245,
       "daily_honor": 1000,
-      "daily_tech": 6700,
+      "daily_tech": 6950,
       "avatar_url": "https://phs-image.globallap.com/V1_ASTC6_547992592840_1797534560311.jpg",
       "frame_url": "/static/frames/frame_5001.png",
       "aid": 50421879,
       "name": "MeanWitch",
       "shielding": 0,
       "shield_type": 0,
-      "shield_scanned_at": 1797877482
+      "shield_scanned_at": 1797899009
     },
     {
       "uid": 545471332808,
@@ -783,7 +755,7 @@
       "name": "NYURA",
       "shielding": 0,
       "shield_type": 0,
-      "shield_scanned_at": 1797877482
+      "shield_scanned_at": 1797899009
     },
     {
       "uid": 545427620296,
@@ -811,7 +783,7 @@
       "name": "iris-ws2",
       "shielding": 0,
       "shield_type": 0,
-      "shield_scanned_at": 1797877482
+      "shield_scanned_at": 1797899009
     },
     {
       "uid": 548424769992,
@@ -839,7 +811,63 @@
       "name": "КакоS",
       "shielding": 0,
       "shield_type": 0,
-      "shield_scanned_at": 1797877482
+      "shield_scanned_at": 1797899009
+    },
+    {
+      "uid": 545549205960,
+      "player_id": 545549205960,
+      "nick_name": "Rong-Rong",
+      "power": 15726718,
+      "lv": 20,
+      "level": 20,
+      "kid": 456,
+      "sid": 456,
+      "x": 378,
+      "y": 363,
+      "kills": 10707,
+      "rank_code": 103,
+      "rank_label": "R3",
+      "online": null,
+      "last_online_at": null,
+      "joined_at": null,
+      "active": 210,
+      "daily_honor": 1000,
+      "daily_tech": 3100,
+      "avatar_url": "/static/avatars/head_90002.png",
+      "frame_url": "/static/frames/frame_5001.png",
+      "aid": 50421879,
+      "name": "Rong-Rong",
+      "shielding": 0,
+      "shield_type": 0,
+      "shield_scanned_at": 1797899009
+    },
+    {
+      "uid": 550042591688,
+      "player_id": 550042591688,
+      "nick_name": "besanu",
+      "power": 15701253,
+      "lv": 21,
+      "level": 21,
+      "kid": 456,
+      "sid": 456,
+      "x": 412,
+      "y": 348,
+      "kills": 624560,
+      "rank_code": 104,
+      "rank_label": "R4",
+      "online": null,
+      "last_online_at": null,
+      "joined_at": null,
+      "active": 200,
+      "daily_honor": 1000,
+      "daily_tech": 6700,
+      "avatar_url": "https://phs-image.globallap.com/V1_ASTC6_550042591688_1797169987681.jpg",
+      "frame_url": "/static/frames/frame_5026.png",
+      "aid": 50421879,
+      "name": "besanu",
+      "shielding": 0,
+      "shield_type": 0,
+      "shield_scanned_at": 1797899009
     },
     {
       "uid": 547575906760,
@@ -867,7 +895,7 @@
       "name": "Belzebyb",
       "shielding": 0,
       "shield_type": 0,
-      "shield_scanned_at": 1797877482
+      "shield_scanned_at": 1797899009
     },
     {
       "uid": 545597399496,
@@ -895,7 +923,7 @@
       "name": "MiladyVi",
       "shielding": 0,
       "shield_type": 0,
-      "shield_scanned_at": 1797877482
+      "shield_scanned_at": 1797899009
     },
     {
       "uid": 545601659336,
@@ -923,7 +951,7 @@
       "name": "|DORRY|",
       "shielding": 0,
       "shield_type": 0,
-      "shield_scanned_at": 1797877482
+      "shield_scanned_at": 1797899009
     },
     {
       "uid": 545532273096,
@@ -951,35 +979,7 @@
       "name": "аgrxssхve",
       "shielding": 0,
       "shield_type": 0,
-      "shield_scanned_at": 1797877482
-    },
-    {
-      "uid": 545549205960,
-      "player_id": 545549205960,
-      "nick_name": "Rong-Rong",
-      "power": 15387909,
-      "lv": 20,
-      "level": 20,
-      "kid": 456,
-      "sid": 456,
-      "x": 378,
-      "y": 363,
-      "kills": 10707,
-      "rank_code": 103,
-      "rank_label": "R3",
-      "online": null,
-      "last_online_at": null,
-      "joined_at": null,
-      "active": 210,
-      "daily_honor": 1000,
-      "daily_tech": 3100,
-      "avatar_url": "/static/avatars/head_90002.png",
-      "frame_url": "/static/frames/frame_5001.png",
-      "aid": 50421879,
-      "name": "Rong-Rong",
-      "shielding": 0,
-      "shield_type": 0,
-      "shield_scanned_at": 1797877482
+      "shield_scanned_at": 1797899009
     },
     {
       "uid": 547043549640,
@@ -1007,7 +1007,7 @@
       "name": "•Pustota•",
       "shielding": 0,
       "shield_type": 0,
-      "shield_scanned_at": 1797877482
+      "shield_scanned_at": 1797899009
     },
     {
       "uid": 546744148424,
@@ -1035,7 +1035,7 @@
       "name": "sykeezl1",
       "shielding": 0,
       "shield_type": 0,
-      "shield_scanned_at": 1797877482
+      "shield_scanned_at": 1797899009
     },
     {
       "uid": 549493678536,
@@ -1063,13 +1063,13 @@
       "name": "KOSMOS47rus",
       "shielding": 0,
       "shield_type": 0,
-      "shield_scanned_at": 1797877482
+      "shield_scanned_at": 1797899009
     },
     {
       "uid": 546778423752,
       "player_id": 546778423752,
       "nick_name": "ARTEMISX",
-      "power": 14793482,
+      "power": 14849779,
       "lv": 21,
       "level": 21,
       "kid": 456,
@@ -1083,15 +1083,71 @@
       "last_online_at": null,
       "joined_at": null,
       "active": 210,
-      "daily_honor": 570,
-      "daily_tech": 5350,
+      "daily_honor": 1000,
+      "daily_tech": 6200,
       "avatar_url": "https://phs-image.globallap.com/V1_ASTC6_546778423752_1796528038754.jpg",
       "frame_url": "/static/frames/frame_5001.png",
       "aid": 50421879,
       "name": "ARTEMISX",
       "shielding": 0,
       "shield_type": 0,
-      "shield_scanned_at": 1797877482
+      "shield_scanned_at": 1797899009
+    },
+    {
+      "uid": 545511621064,
+      "player_id": 545511621064,
+      "nick_name": "Marwah",
+      "power": 14750396,
+      "lv": 20,
+      "level": 20,
+      "kid": 456,
+      "sid": 456,
+      "x": 374,
+      "y": 364,
+      "kills": 1397,
+      "rank_code": 102,
+      "rank_label": "R2",
+      "online": null,
+      "last_online_at": null,
+      "joined_at": null,
+      "active": 165,
+      "daily_honor": 1000,
+      "daily_tech": 6000,
+      "avatar_url": "/static/avatars/head_90002.png",
+      "frame_url": "/static/frames/frame_5001.png",
+      "aid": 50421879,
+      "name": "Marwah",
+      "shielding": 0,
+      "shield_type": 0,
+      "shield_scanned_at": 1797899009
+    },
+    {
+      "uid": 548065116616,
+      "player_id": 548065116616,
+      "nick_name": "Снкретарь",
+      "power": 14744978,
+      "lv": 20,
+      "level": 20,
+      "kid": 456,
+      "sid": 456,
+      "x": 372,
+      "y": 367,
+      "kills": 10766,
+      "rank_code": 103,
+      "rank_label": "R3",
+      "online": null,
+      "last_online_at": null,
+      "joined_at": null,
+      "active": 200,
+      "daily_honor": 1000,
+      "daily_tech": 6350,
+      "avatar_url": "/static/avatars/head_90002.png",
+      "frame_url": "/static/frames/frame_5001.png",
+      "aid": 50421879,
+      "name": "Снкретарь",
+      "shielding": 0,
+      "shield_type": 0,
+      "shield_scanned_at": 1797899009
     },
     {
       "uid": 550674317768,
@@ -1119,35 +1175,7 @@
       "name": "Безымянный1",
       "shielding": 0,
       "shield_type": 0,
-      "shield_scanned_at": 1797877482
-    },
-    {
-      "uid": 545511621064,
-      "player_id": 545511621064,
-      "nick_name": "Marwah",
-      "power": 14655033,
-      "lv": 20,
-      "level": 20,
-      "kid": 456,
-      "sid": 456,
-      "x": 374,
-      "y": 364,
-      "kills": 1397,
-      "rank_code": 102,
-      "rank_label": "R2",
-      "online": null,
-      "last_online_at": null,
-      "joined_at": null,
-      "active": 160,
-      "daily_honor": 1000,
-      "daily_tech": 5400,
-      "avatar_url": "/static/avatars/head_90002.png",
-      "frame_url": "/static/frames/frame_5001.png",
-      "aid": 50421879,
-      "name": "Marwah",
-      "shielding": 0,
-      "shield_type": 0,
-      "shield_scanned_at": 1797877482
+      "shield_scanned_at": 1797899009
     },
     {
       "uid": 545655202248,
@@ -1175,7 +1203,7 @@
       "name": "AnIOta",
       "shielding": 0,
       "shield_type": 0,
-      "shield_scanned_at": 1797877482
+      "shield_scanned_at": 1797899009
     },
     {
       "uid": 547404489160,
@@ -1203,7 +1231,7 @@
       "name": "villellom",
       "shielding": 0,
       "shield_type": 0,
-      "shield_scanned_at": 1797877482
+      "shield_scanned_at": 1797899009
     },
     {
       "uid": 548192428488,
@@ -1231,7 +1259,7 @@
       "name": "Баламут57",
       "shielding": 0,
       "shield_type": 0,
-      "shield_scanned_at": 1797877482
+      "shield_scanned_at": 1797899009
     },
     {
       "uid": 550966034888,
@@ -1259,35 +1287,7 @@
       "name": "batuharama",
       "shielding": 0,
       "shield_type": 0,
-      "shield_scanned_at": 1797877482
-    },
-    {
-      "uid": 548065116616,
-      "player_id": 548065116616,
-      "nick_name": "Снкретарь",
-      "power": 14056195,
-      "lv": 20,
-      "level": 20,
-      "kid": 456,
-      "sid": 456,
-      "x": 372,
-      "y": 367,
-      "kills": 10766,
-      "rank_code": 103,
-      "rank_label": "R3",
-      "online": null,
-      "last_online_at": null,
-      "joined_at": null,
-      "active": 185,
-      "daily_honor": 1000,
-      "daily_tech": 3050,
-      "avatar_url": "/static/avatars/head_90002.png",
-      "frame_url": "/static/frames/frame_5001.png",
-      "aid": 50421879,
-      "name": "Снкретарь",
-      "shielding": 0,
-      "shield_type": 0,
-      "shield_scanned_at": 1797877482
+      "shield_scanned_at": 1797899009
     },
     {
       "uid": 546190680520,
@@ -1315,7 +1315,7 @@
       "name": "NITECRWLR",
       "shielding": 0,
       "shield_type": 0,
-      "shield_scanned_at": 1797877482
+      "shield_scanned_at": 1797899009
     },
     {
       "uid": 545596260808,
@@ -1343,7 +1343,7 @@
       "name": "AxUzLk",
       "shielding": 0,
       "shield_type": 0,
-      "shield_scanned_at": 1797877482
+      "shield_scanned_at": 1797899009
     },
     {
       "uid": 547781091784,
@@ -1371,7 +1371,7 @@
       "name": "Тeмный",
       "shielding": 0,
       "shield_type": 0,
-      "shield_scanned_at": 1797877482
+      "shield_scanned_at": 1797899009
     },
     {
       "uid": 545511440840,
@@ -1399,7 +1399,7 @@
       "name": "KotaPiska",
       "shielding": 0,
       "shield_type": 0,
-      "shield_scanned_at": 1797877482
+      "shield_scanned_at": 1797899009
     },
     {
       "uid": 552594334152,
@@ -1427,7 +1427,7 @@
       "name": "ФянщиК",
       "shielding": 0,
       "shield_type": 0,
-      "shield_scanned_at": 1797877482
+      "shield_scanned_at": 1797899009
     },
     {
       "uid": 545971618248,
@@ -1455,13 +1455,13 @@
       "name": "L0Кi",
       "shielding": 0,
       "shield_type": 0,
-      "shield_scanned_at": 1797877482
+      "shield_scanned_at": 1797899009
     },
     {
       "uid": 545663689160,
       "player_id": 545663689160,
       "nick_name": "DEkRO",
-      "power": 13348622,
+      "power": 13323270,
       "lv": 20,
       "level": 20,
       "kid": 456,
@@ -1474,8 +1474,8 @@
       "online": null,
       "last_online_at": null,
       "joined_at": null,
-      "active": 40,
-      "daily_honor": 120,
+      "active": 165,
+      "daily_honor": 480,
       "daily_tech": null,
       "avatar_url": "https://phs-image.globallap.com/V1_ASTC6_545663689160_1797179948851.jpg",
       "frame_url": "/static/frames/frame_5001.png",
@@ -1483,13 +1483,13 @@
       "name": "DEkRO",
       "shielding": 0,
       "shield_type": 0,
-      "shield_scanned_at": 1797877482
+      "shield_scanned_at": 1797899009
     },
     {
       "uid": 546011406792,
       "player_id": 546011406792,
       "nick_name": "psühhiaatria",
-      "power": 13336559,
+      "power": 13319051,
       "lv": 21,
       "level": 21,
       "kid": 456,
@@ -1504,14 +1504,14 @@
       "joined_at": null,
       "active": 205,
       "daily_honor": 1000,
-      "daily_tech": 5650,
+      "daily_tech": 6350,
       "avatar_url": "https://phs-image.globallap.com/V1_ASTC6_546011406792_1797106959259.jpg",
       "frame_url": "/static/frames/frame_5001.png",
       "aid": 50421879,
       "name": "psühhiaatria",
-      "shielding": 0,
+      "shielding": 1,
       "shield_type": 0,
-      "shield_scanned_at": 1797877482
+      "shield_scanned_at": 1797899009
     },
     {
       "uid": 551582130632,
@@ -1539,13 +1539,41 @@
       "name": "РимскийИмператор",
       "shielding": 0,
       "shield_type": 0,
-      "shield_scanned_at": 1797877482
+      "shield_scanned_at": 1797899009
+    },
+    {
+      "uid": 545881571784,
+      "player_id": 545881571784,
+      "nick_name": "Milikin",
+      "power": 13223740,
+      "lv": 20,
+      "level": 20,
+      "kid": 456,
+      "sid": 456,
+      "x": 374,
+      "y": 360,
+      "kills": 9508,
+      "rank_code": 103,
+      "rank_label": "R3",
+      "online": null,
+      "last_online_at": null,
+      "joined_at": null,
+      "active": 175,
+      "daily_honor": 710,
+      "daily_tech": 4650,
+      "avatar_url": "/static/avatars/head_90002.png",
+      "frame_url": "/static/frames/frame_5001.png",
+      "aid": 50421879,
+      "name": "Milikin",
+      "shielding": 0,
+      "shield_type": 0,
+      "shield_scanned_at": 1797899009
     },
     {
       "uid": 545923482056,
       "player_id": 545923482056,
       "nick_name": "thisishell",
-      "power": 13173743,
+      "power": 13184985,
       "lv": 20,
       "level": 20,
       "kid": 456,
@@ -1567,41 +1595,13 @@
       "name": "thisishell",
       "shielding": 0,
       "shield_type": 0,
-      "shield_scanned_at": 1797877482
-    },
-    {
-      "uid": 545881571784,
-      "player_id": 545881571784,
-      "nick_name": "Milikin",
-      "power": 13123324,
-      "lv": 20,
-      "level": 20,
-      "kid": 456,
-      "sid": 456,
-      "x": 374,
-      "y": 360,
-      "kills": 9508,
-      "rank_code": 103,
-      "rank_label": "R3",
-      "online": null,
-      "last_online_at": null,
-      "joined_at": null,
-      "active": 145,
-      "daily_honor": 480,
-      "daily_tech": 2650,
-      "avatar_url": "/static/avatars/head_90002.png",
-      "frame_url": "/static/frames/frame_5001.png",
-      "aid": 50421879,
-      "name": "Milikin",
-      "shielding": 0,
-      "shield_type": 0,
-      "shield_scanned_at": 1797877482
+      "shield_scanned_at": 1797899009
     },
     {
       "uid": 545950515656,
       "player_id": 545950515656,
       "nick_name": "JovanKar",
-      "power": 12996019,
+      "power": 12997839,
       "lv": 21,
       "level": 21,
       "kid": 456,
@@ -1623,7 +1623,7 @@
       "name": "JovanKar",
       "shielding": 0,
       "shield_type": 0,
-      "shield_scanned_at": 1797877482
+      "shield_scanned_at": 1797899009
     },
     {
       "uid": 550095225288,
@@ -1651,7 +1651,7 @@
       "name": "tinamou",
       "shielding": 0,
       "shield_type": 0,
-      "shield_scanned_at": 1797877482
+      "shield_scanned_at": 1797899009
     },
     {
       "uid": 545939096008,
@@ -1679,7 +1679,7 @@
       "name": "Двухбородый",
       "shielding": 0,
       "shield_type": 0,
-      "shield_scanned_at": 1797877482
+      "shield_scanned_at": 1797899009
     },
     {
       "uid": 545590092232,
@@ -1707,7 +1707,7 @@
       "name": "ДокторДанил",
       "shielding": 0,
       "shield_type": 0,
-      "shield_scanned_at": 1797877482
+      "shield_scanned_at": 1797899009
     },
     {
       "uid": 548393304520,
@@ -1735,7 +1735,7 @@
       "name": "PrizrakLip",
       "shielding": 0,
       "shield_type": 0,
-      "shield_scanned_at": 1797877482
+      "shield_scanned_at": 1797899009
     },
     {
       "uid": 545581597128,
@@ -1763,13 +1763,13 @@
       "name": "UchihaWarlord",
       "shielding": 0,
       "shield_type": 0,
-      "shield_scanned_at": 1797877482
+      "shield_scanned_at": 1797899009
     },
     {
       "uid": 546303959496,
       "player_id": 546303959496,
       "nick_name": "ОЛЬГАТ",
-      "power": 12118571,
+      "power": 12149613,
       "lv": 19,
       "level": 19,
       "kid": 456,
@@ -1789,9 +1789,9 @@
       "frame_url": "/static/frames/frame_5001.png",
       "aid": 50421879,
       "name": "ОЛЬГАТ",
-      "shielding": 0,
+      "shielding": 1,
       "shield_type": 0,
-      "shield_scanned_at": 1797877482
+      "shield_scanned_at": 1797899009
     },
     {
       "uid": 546083185096,
@@ -1819,7 +1819,7 @@
       "name": "Atlantica68rus",
       "shielding": 0,
       "shield_type": 0,
-      "shield_scanned_at": 1797877482
+      "shield_scanned_at": 1797899009
     },
     {
       "uid": 545470808520,
@@ -1847,7 +1847,7 @@
       "name": "~BeFoxy~",
       "shielding": 0,
       "shield_type": 0,
-      "shield_scanned_at": 1797877482
+      "shield_scanned_at": 1797899009
     },
     {
       "uid": 546388353480,
@@ -1875,7 +1875,7 @@
       "name": "4AGE4",
       "shielding": 0,
       "shield_type": 0,
-      "shield_scanned_at": 1797877482
+      "shield_scanned_at": 1797899009
     },
     {
       "uid": 549891056072,
@@ -1903,7 +1903,7 @@
       "name": "SARALINA",
       "shielding": 0,
       "shield_type": 0,
-      "shield_scanned_at": 1797877482
+      "shield_scanned_at": 1797899009
     },
     {
       "uid": 548013957576,
@@ -1931,7 +1931,7 @@
       "name": "Cancorde",
       "shielding": 0,
       "shield_type": 0,
-      "shield_scanned_at": 1797877482
+      "shield_scanned_at": 1797899009
     },
     {
       "uid": 545592820168,
@@ -1959,7 +1959,7 @@
       "name": "sibb",
       "shielding": 0,
       "shield_type": 0,
-      "shield_scanned_at": 1797877482
+      "shield_scanned_at": 1797899009
     },
     {
       "uid": 546146771400,
@@ -1987,13 +1987,13 @@
       "name": "Adelium",
       "shielding": 0,
       "shield_type": 0,
-      "shield_scanned_at": 1797877482
+      "shield_scanned_at": 1797899009
     },
     {
       "uid": 552148402632,
       "player_id": 552148402632,
       "nick_name": "Пациенть",
-      "power": 11319871,
+      "power": 11329032,
       "lv": 18,
       "level": 18,
       "kid": 456,
@@ -2008,14 +2008,14 @@
       "joined_at": null,
       "active": 175,
       "daily_honor": 1000,
-      "daily_tech": 5800,
+      "daily_tech": 7650,
       "avatar_url": "/static/avatars/head_90001.png",
       "frame_url": "/static/frames/frame_5001.png",
       "aid": 50421879,
       "name": "Пациенть",
       "shielding": 0,
       "shield_type": 0,
-      "shield_scanned_at": 1797877482
+      "shield_scanned_at": 1797899009
     },
     {
       "uid": 548733837768,
@@ -2043,7 +2043,7 @@
       "name": "Kolya001",
       "shielding": 0,
       "shield_type": 0,
-      "shield_scanned_at": 1797877482
+      "shield_scanned_at": 1797899009
     },
     {
       "uid": 548293419464,
@@ -2071,7 +2071,7 @@
       "name": "Diesel°pala4",
       "shielding": 0,
       "shield_type": 0,
-      "shield_scanned_at": 1797877482
+      "shield_scanned_at": 1797899009
     },
     {
       "uid": 550941622728,
@@ -2099,7 +2099,7 @@
       "name": "E60",
       "shielding": 0,
       "shield_type": 0,
-      "shield_scanned_at": 1797877482
+      "shield_scanned_at": 1797899009
     },
     {
       "uid": 546141970888,
@@ -2127,13 +2127,41 @@
       "name": "N1ro",
       "shielding": 0,
       "shield_type": 0,
-      "shield_scanned_at": 1797877482
+      "shield_scanned_at": 1797899009
+    },
+    {
+      "uid": 549887492552,
+      "player_id": 549887492552,
+      "nick_name": "д-рАйболит",
+      "power": 10678270,
+      "lv": 19,
+      "level": 19,
+      "kid": 456,
+      "sid": 456,
+      "x": 399,
+      "y": 337,
+      "kills": 1249,
+      "rank_code": 102,
+      "rank_label": "R2",
+      "online": null,
+      "last_online_at": null,
+      "joined_at": null,
+      "active": 215,
+      "daily_honor": 1000,
+      "daily_tech": 7200,
+      "avatar_url": "/static/avatars/head_90001.png",
+      "frame_url": "/static/frames/frame_5001.png",
+      "aid": 50421879,
+      "name": "д-рАйболит",
+      "shielding": 0,
+      "shield_type": 0,
+      "shield_scanned_at": 1797899009
     },
     {
       "uid": 550380503496,
       "player_id": 550380503496,
       "nick_name": "шурик1983",
-      "power": 10725500,
+      "power": 10647809,
       "lv": 19,
       "level": 19,
       "kid": 456,
@@ -2147,43 +2175,15 @@
       "last_online_at": null,
       "joined_at": null,
       "active": 220,
-      "daily_honor": 830,
-      "daily_tech": 8450,
+      "daily_honor": 1000,
+      "daily_tech": 9650,
       "avatar_url": "/static/avatars/head_90001.png",
       "frame_url": "/static/frames/frame_5001.png",
       "aid": 50421879,
       "name": "шурик1983",
       "shielding": 0,
       "shield_type": 0,
-      "shield_scanned_at": 1797877482
-    },
-    {
-      "uid": 549887492552,
-      "player_id": 549887492552,
-      "nick_name": "д-рАйболит",
-      "power": 10662797,
-      "lv": 19,
-      "level": 19,
-      "kid": 456,
-      "sid": 456,
-      "x": 399,
-      "y": 337,
-      "kills": 1249,
-      "rank_code": 102,
-      "rank_label": "R2",
-      "online": null,
-      "last_online_at": null,
-      "joined_at": null,
-      "active": 205,
-      "daily_honor": 1000,
-      "daily_tech": 6200,
-      "avatar_url": "/static/avatars/head_90001.png",
-      "frame_url": "/static/frames/frame_5001.png",
-      "aid": 50421879,
-      "name": "д-рАйболит",
-      "shielding": 0,
-      "shield_type": 0,
-      "shield_scanned_at": 1797877482
+      "shield_scanned_at": 1797899009
     },
     {
       "uid": 547919086024,
@@ -2211,7 +2211,7 @@
       "name": "Boykusha",
       "shielding": 0,
       "shield_type": 0,
-      "shield_scanned_at": 1797877482
+      "shield_scanned_at": 1797899009
     },
     {
       "uid": 548987101640,
@@ -2239,7 +2239,7 @@
       "name": "d0ob",
       "shielding": 0,
       "shield_type": 0,
-      "shield_scanned_at": 1797877482
+      "shield_scanned_at": 1797899009
     },
     {
       "uid": 547964395976,
@@ -2267,7 +2267,7 @@
       "name": "Leon4915",
       "shielding": 0,
       "shield_type": 0,
-      "shield_scanned_at": 1797877482
+      "shield_scanned_at": 1797899009
     },
     {
       "uid": 547333267912,
@@ -2295,7 +2295,7 @@
       "name": "Vasilisa26",
       "shielding": 0,
       "shield_type": 0,
-      "shield_scanned_at": 1797877482
+      "shield_scanned_at": 1797899009
     },
     {
       "uid": 548297654728,
@@ -2323,7 +2323,7 @@
       "name": "ДокиСолнышко",
       "shielding": 0,
       "shield_type": 0,
-      "shield_scanned_at": 1797877482
+      "shield_scanned_at": 1797899009
     },
     {
       "uid": 545418084808,
@@ -2351,7 +2351,7 @@
       "name": "Капусточка",
       "shielding": 0,
       "shield_type": 0,
-      "shield_scanned_at": 1797877482
+      "shield_scanned_at": 1797899009
     },
     {
       "uid": 548183073224,
@@ -2379,7 +2379,7 @@
       "name": "Франкенштейн03",
       "shielding": 0,
       "shield_type": 0,
-      "shield_scanned_at": 1797877482
+      "shield_scanned_at": 1797899009
     },
     {
       "uid": 547665355208,
@@ -2407,7 +2407,7 @@
       "name": "DrDorodnov",
       "shielding": 0,
       "shield_type": 0,
-      "shield_scanned_at": 1797877482
+      "shield_scanned_at": 1797899009
     },
     {
       "uid": 547870065096,
@@ -2435,7 +2435,7 @@
       "name": "Демонессса",
       "shielding": 0,
       "shield_type": 0,
-      "shield_scanned_at": 1797877482
+      "shield_scanned_at": 1797899009
     },
     {
       "uid": 548719313352,
@@ -2463,7 +2463,7 @@
       "name": "Afrinka",
       "shielding": 0,
       "shield_type": 0,
-      "shield_scanned_at": 1797877482
+      "shield_scanned_at": 1797899009
     },
     {
       "uid": 548025262536,
@@ -2491,7 +2491,7 @@
       "name": "ВОТТАК",
       "shielding": 0,
       "shield_type": 0,
-      "shield_scanned_at": 1797877482
+      "shield_scanned_at": 1797899009
     },
     {
       "uid": 552256635336,
@@ -2519,7 +2519,7 @@
       "name": "Dr•Dami",
       "shielding": 0,
       "shield_type": 0,
-      "shield_scanned_at": 1797877482
+      "shield_scanned_at": 1797899009
     },
     {
       "uid": 545715216840,
@@ -2547,7 +2547,7 @@
       "name": "TimePlay",
       "shielding": 0,
       "shield_type": 0,
-      "shield_scanned_at": 1797877482
+      "shield_scanned_at": 1797899009
     },
     {
       "uid": 546348278216,
@@ -2575,35 +2575,7 @@
       "name": "Atineya",
       "shielding": 0,
       "shield_type": 0,
-      "shield_scanned_at": 1797877482
-    },
-    {
-      "uid": 550158287304,
-      "player_id": 550158287304,
-      "nick_name": "Мадмазелька",
-      "power": 9268274,
-      "lv": 18,
-      "level": 18,
-      "kid": 456,
-      "sid": 456,
-      "x": 375,
-      "y": 333,
-      "kills": 0,
-      "rank_code": 102,
-      "rank_label": "R2",
-      "online": null,
-      "last_online_at": null,
-      "joined_at": null,
-      "active": 195,
-      "daily_honor": 820,
-      "daily_tech": 6300,
-      "avatar_url": "/static/avatars/head_90002.png",
-      "frame_url": "/static/frames/frame_5001.png",
-      "aid": 50421879,
-      "name": "Мадмазелька",
-      "shielding": 0,
-      "shield_type": 0,
-      "shield_scanned_at": 1797877482
+      "shield_scanned_at": 1797899009
     },
     {
       "uid": 545496613320,
@@ -2631,7 +2603,35 @@
       "name": "KrohinDima",
       "shielding": 0,
       "shield_type": 0,
-      "shield_scanned_at": 1797877482
+      "shield_scanned_at": 1797899009
+    },
+    {
+      "uid": 550158287304,
+      "player_id": 550158287304,
+      "nick_name": "Мадмазелька",
+      "power": 9088247,
+      "lv": 18,
+      "level": 18,
+      "kid": 456,
+      "sid": 456,
+      "x": 375,
+      "y": 333,
+      "kills": 0,
+      "rank_code": 102,
+      "rank_label": "R2",
+      "online": null,
+      "last_online_at": null,
+      "joined_at": null,
+      "active": 195,
+      "daily_honor": 1000,
+      "daily_tech": 6300,
+      "avatar_url": "https://phs-image.globallap.com/V1_ASTC6_550158287304_1797891901377.jpg",
+      "frame_url": "/static/frames/frame_5001.png",
+      "aid": 50421879,
+      "name": "Мадмазелька",
+      "shielding": 0,
+      "shield_type": 0,
+      "shield_scanned_at": 1797899009
     },
     {
       "uid": 545458233800,
@@ -2659,7 +2659,7 @@
       "name": "Zim81",
       "shielding": 0,
       "shield_type": 0,
-      "shield_scanned_at": 1797877482
+      "shield_scanned_at": 1797899009
     },
     {
       "uid": 547460792776,
@@ -2670,8 +2670,8 @@
       "level": 19,
       "kid": 456,
       "sid": 456,
-      "x": 294,
-      "y": 514,
+      "x": 411,
+      "y": 337,
       "kills": 5790,
       "rank_code": 102,
       "rank_label": "R2",
@@ -2687,13 +2687,13 @@
       "name": "vibeJULLY",
       "shielding": 0,
       "shield_type": 0,
-      "shield_scanned_at": 1797877482
+      "shield_scanned_at": 1797899009
     },
     {
       "uid": 550965559752,
       "player_id": 550965559752,
       "nick_name": "Dopl3r",
-      "power": 8554019,
+      "power": 8809587,
       "lv": 19,
       "level": 19,
       "kid": 456,
@@ -2706,22 +2706,22 @@
       "online": null,
       "last_online_at": null,
       "joined_at": null,
-      "active": 195,
+      "active": 210,
       "daily_honor": 1000,
-      "daily_tech": 5650,
+      "daily_tech": 6050,
       "avatar_url": "https://phs-image.globallap.com/V1_ASTC6_550965559752_1796750178296.jpg",
       "frame_url": "/static/frames/frame_5001.png",
       "aid": 50421879,
       "name": "Dopl3r",
       "shielding": 0,
       "shield_type": 0,
-      "shield_scanned_at": 1797877482
+      "shield_scanned_at": 1797899009
     },
     {
       "uid": 545543963080,
       "player_id": 545543963080,
       "nick_name": "dayvi",
-      "power": 8200246,
+      "power": 8329567,
       "lv": 20,
       "level": 20,
       "kid": 456,
@@ -2743,7 +2743,7 @@
       "name": "dayvi",
       "shielding": 0,
       "shield_type": 0,
-      "shield_scanned_at": 1797877482
+      "shield_scanned_at": 1797899009
     },
     {
       "uid": 545964384712,
@@ -2771,7 +2771,7 @@
       "name": "sprentrap",
       "shielding": 0,
       "shield_type": 0,
-      "shield_scanned_at": 1797877482
+      "shield_scanned_at": 1797899009
     },
     {
       "uid": 545470833096,
@@ -2782,8 +2782,8 @@
       "level": 20,
       "kid": 456,
       "sid": 456,
-      "x": 359,
-      "y": 332,
+      "x": 398,
+      "y": 365,
       "kills": 161,
       "rank_code": 103,
       "rank_label": "R3",
@@ -2791,15 +2791,15 @@
       "last_online_at": null,
       "joined_at": null,
       "active": 190,
-      "daily_honor": 550,
-      "daily_tech": 6650,
+      "daily_honor": 680,
+      "daily_tech": 7800,
       "avatar_url": "https://phs-image.globallap.com/V1_ASTC6_545470833096_1796888435486.jpg",
       "frame_url": "/static/frames/frame_5001.png",
       "aid": 50421879,
       "name": "YoursCat",
       "shielding": 0,
       "shield_type": 0,
-      "shield_scanned_at": 1797877482
+      "shield_scanned_at": 1797899009
     }
   ]
 }
