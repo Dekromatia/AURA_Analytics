@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-24T23:03:59.753155+00:00",
+  "collected_at": "2026-12-26T03:08:22.270216+00:00",
   "data": {
     "ok": true,
     "cached": true,
@@ -8,8 +8,8 @@
     "cache_seconds": 3600,
     "quota": {
       "limit": 1000,
-      "used": 405,
-      "remaining": 595,
+      "used": 204,
+      "remaining": 796,
       "patron": false,
       "pro": false,
       "resets": "00:00 UTC"
