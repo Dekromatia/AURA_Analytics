@@ -1,15 +1,22 @@
 {
-  "collected_at": "2026-12-29T12:47:01.486081+00:00",
+  "collected_at": "2026-12-30T17:46:49.491409+00:00",
   "data": {
     "ok": true,
+    "search_quota": {
+      "limit": 5000,
+      "used": 0,
+      "remaining": 5000,
+      "per_minute": 60,
+      "resets": "00:00 UTC"
+    },
     "cached": true,
     "age_seconds": 0,
     "refreshing": false,
     "cache_seconds": 3600,
     "quota": {
       "limit": 1000,
-      "used": 309,
-      "remaining": 691,
+      "used": 312,
+      "remaining": 688,
       "patron": false,
       "pro": false,
       "resets": "00:00 UTC"

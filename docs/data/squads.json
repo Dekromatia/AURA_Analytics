@@ -1,6 +1,6 @@
 {
   "545533796808": {
-    "collected_at": "2026-12-29T12:46:17.538812+00:00",
+    "collected_at": "2026-12-30T17:46:00.871201+00:00",
     "member_name": "SirSadyy",
     "data": {
       "ok": true,
@@ -226,13 +226,13 @@
         }
       ],
       "cached": true,
-      "age_seconds": 66088,
+      "age_seconds": 170472,
       "refreshing": false,
       "cache_seconds": 3600,
       "quota": {
         "limit": 1000,
-        "used": 207,
-        "remaining": 793,
+        "used": 210,
+        "remaining": 790,
         "patron": false,
         "pro": false,
         "resets": "00:00 UTC"
@@ -240,7 +240,7 @@
     }
   },
   "545521459656": {
-    "collected_at": "2026-12-29T12:46:17.538812+00:00",
+    "collected_at": "2026-12-30T17:46:00.871201+00:00",
     "member_name": "Pitovskу",
     "data": {
       "ok": true,
@@ -250,9 +250,9 @@
       "squads": [
         {
           "squad": 1,
-          "power": 4934776,
-          "soldiers": 1600,
-          "soldier_load": 1600,
+          "power": 5328827,
+          "soldiers": 1553,
+          "soldier_load": 1614,
           "heroes": [
             {
               "id": 10007,
@@ -289,8 +289,8 @@
             },
             {
               "id": 50002,
-              "lv": 89,
-              "star": 23,
+              "lv": 96,
+              "star": 27,
               "q": 5,
               "awaken": 0,
               "honor": 0,
@@ -314,17 +314,17 @@
             {
               "id": 1007,
               "tier": 7,
-              "n": 1600
+              "n": 1553
             }
           ],
           "sid": 456,
-          "seen_at": 1798330725
+          "seen_at": 1798633530
         },
         {
           "squad": 2,
-          "power": 2519220,
-          "soldiers": 968,
-          "soldier_load": 968,
+          "power": 2537257,
+          "soldiers": 972,
+          "soldier_load": 972,
           "heroes": [
             {
               "id": 20006,
@@ -339,7 +339,7 @@
             },
             {
               "id": 30011,
-              "lv": 51,
+              "lv": 53,
               "star": 27,
               "q": 3,
               "awaken": 0,
@@ -386,16 +386,16 @@
             {
               "id": 1007,
               "tier": 7,
-              "n": 968
+              "n": 972
             }
           ],
           "sid": 456,
-          "seen_at": 1798525499
+          "seen_at": 1798633530
         },
         {
           "squad": 3,
-          "power": 2712972,
-          "soldiers": 15,
+          "power": 2726870,
+          "soldiers": 990,
           "soldier_load": 990,
           "heroes": [
             {
@@ -406,7 +406,7 @@
               "awaken": 0,
               "honor": 0,
               "ue": -1,
-              "tier": 0,
+              "tier": 7,
               "name": "Hastar"
             },
             {
@@ -417,7 +417,7 @@
               "awaken": 0,
               "honor": 0,
               "ue": -1,
-              "tier": 0,
+              "tier": 7,
               "name": "Lucius"
             },
             {
@@ -428,7 +428,7 @@
               "awaken": 0,
               "honor": 0,
               "ue": -1,
-              "tier": 0,
+              "tier": 7,
               "name": "Joker"
             },
             {
@@ -439,7 +439,7 @@
               "awaken": 0,
               "honor": 0,
               "ue": -1,
-              "tier": 0,
+              "tier": 7,
               "name": "William"
             },
             {
@@ -458,21 +458,21 @@
             {
               "id": 1007,
               "tier": 7,
-              "n": 15
+              "n": 990
             }
           ],
           "sid": 456,
-          "seen_at": 1798525499
+          "seen_at": 1798633503
         }
       ],
       "cached": true,
-      "age_seconds": 22881,
+      "age_seconds": 19235,
       "refreshing": false,
       "cache_seconds": 3600,
       "quota": {
         "limit": 1000,
-        "used": 215,
-        "remaining": 785,
+        "used": 218,
+        "remaining": 782,
         "patron": false,
         "pro": false,
         "resets": "00:00 UTC"
@@ -480,7 +480,7 @@
     }
   },
   "548432617928": {
-    "collected_at": "2026-12-29T12:46:17.538812+00:00",
+    "collected_at": "2026-12-30T17:46:00.871201+00:00",
     "member_name": "Jamb07",
     "data": {
       "ok": true,
@@ -562,9 +562,9 @@
         },
         {
           "squad": 2,
-          "power": 3132826,
-          "soldiers": 1178,
-          "soldier_load": 1178,
+          "power": 3154952,
+          "soldiers": 1180,
+          "soldier_load": 1180,
           "heroes": [
             {
               "id": 30001,
@@ -612,7 +612,7 @@
             },
             {
               "id": 40010,
-              "lv": 65,
+              "lv": 66,
               "star": 26,
               "q": 4,
               "awaken": 0,
@@ -626,15 +626,15 @@
             {
               "id": 1007,
               "tier": 7,
-              "n": 1178
+              "n": 1180
             }
           ],
           "sid": 456,
-          "seen_at": 1798547085
+          "seen_at": 1798633508
         },
         {
           "squad": 3,
-          "power": 2514686,
+          "power": 2533230,
           "soldiers": 944,
           "soldier_load": 944,
           "heroes": [
@@ -702,17 +702,17 @@
             }
           ],
           "sid": 456,
-          "seen_at": 1798525495
+          "seen_at": 1798633508
         }
       ],
       "cached": true,
-      "age_seconds": 1293,
+      "age_seconds": 19253,
       "refreshing": false,
       "cache_seconds": 3600,
       "quota": {
         "limit": 1000,
-        "used": 208,
-        "remaining": 792,
+        "used": 211,
+        "remaining": 789,
         "patron": false,
         "pro": false,
         "resets": "00:00 UTC"
@@ -720,7 +720,7 @@
     }
   },
   "551684686280": {
-    "collected_at": "2026-12-29T12:46:17.538812+00:00",
+    "collected_at": "2026-12-30T17:46:00.871201+00:00",
     "member_name": "Iziforme",
     "data": {
       "ok": true,
@@ -730,7 +730,7 @@
       "squads": [
         {
           "squad": 1,
-          "power": 5307337,
+          "power": 5379132,
           "soldiers": 1642,
           "soldier_load": 1642,
           "heroes": [
@@ -798,17 +798,17 @@
             }
           ],
           "sid": 456,
-          "seen_at": 1798503678
+          "seen_at": 1798611929
         },
         {
           "squad": 2,
-          "power": 2906599,
-          "soldiers": 1149,
-          "soldier_load": 1149,
+          "power": 3003301,
+          "soldiers": 1144,
+          "soldier_load": 1144,
           "heroes": [
             {
               "id": 20006,
-              "lv": 68,
+              "lv": 69,
               "star": 19,
               "q": 4,
               "awaken": 0,
@@ -816,6 +816,17 @@
               "ue": -1,
               "tier": 7,
               "name": "Griffith"
+            },
+            {
+              "id": 10008,
+              "lv": 59,
+              "star": 30,
+              "q": 4,
+              "awaken": 0,
+              "honor": 0,
+              "ue": -1,
+              "tier": 7,
+              "name": "Lucius"
             },
             {
               "id": 50006,
@@ -840,37 +851,26 @@
               "name": "Ash"
             },
             {
-              "id": 20005,
-              "lv": 65,
-              "star": 20,
+              "id": 30005,
+              "lv": 63,
+              "star": 15,
               "q": 4,
               "awaken": 0,
               "honor": 0,
               "ue": -1,
               "tier": 7,
-              "name": "Stellar"
-            },
-            {
-              "id": 10005,
-              "lv": 62,
-              "star": 13,
-              "q": 4,
-              "awaken": 0,
-              "honor": 0,
-              "ue": -1,
-              "tier": 7,
-              "name": "Kesso"
+              "name": "Bestar"
             }
           ],
           "troops": [
             {
               "id": 1007,
               "tier": 7,
-              "n": 1149
+              "n": 1144
             }
           ],
           "sid": 456,
-          "seen_at": 1798525495
+          "seen_at": 1798611929
         },
         {
           "squad": 3,
@@ -897,7 +897,7 @@
               "awaken": 0,
               "honor": 0,
               "ue": -1,
-              "tier": 7,
+              "tier": 0,
               "name": "Lucius"
             },
             {
@@ -930,7 +930,7 @@
               "awaken": 0,
               "honor": 0,
               "ue": -1,
-              "tier": 7,
+              "tier": 0,
               "name": "Bestar"
             }
           ],
@@ -938,7 +938,7 @@
             {
               "id": 1007,
               "tier": 7,
-              "n": 1199
+              "n": 1171
             }
           ],
           "sid": 456,
@@ -946,13 +946,13 @@
         }
       ],
       "cached": true,
-      "age_seconds": 22881,
+      "age_seconds": 40833,
       "refreshing": false,
       "cache_seconds": 3600,
       "quota": {
         "limit": 1000,
-        "used": 209,
-        "remaining": 791,
+        "used": 212,
+        "remaining": 788,
         "patron": false,
         "pro": false,
         "resets": "00:00 UTC"
@@ -960,7 +960,7 @@
     }
   },
   "546064474568": {
-    "collected_at": "2026-12-29T12:46:17.538812+00:00",
+    "collected_at": "2026-12-30T17:46:00.871201+00:00",
     "member_name": "Doost55",
     "data": {
       "ok": true,
@@ -1186,13 +1186,13 @@
         }
       ],
       "cached": true,
-      "age_seconds": 152784,
+      "age_seconds": 257168,
       "refreshing": false,
       "cache_seconds": 3600,
       "quota": {
         "limit": 1000,
-        "used": 210,
-        "remaining": 790,
+        "used": 213,
+        "remaining": 787,
         "patron": false,
         "pro": false,
         "resets": "00:00 UTC"
@@ -1200,7 +1200,7 @@
     }
   },
   "548536779208": {
-    "collected_at": "2026-12-29T12:46:17.538812+00:00",
+    "collected_at": "2026-12-30T17:46:00.871201+00:00",
     "member_name": "~Mortessa~",
     "data": {
       "ok": true,
@@ -1498,13 +1498,13 @@
         }
       ],
       "cached": true,
-      "age_seconds": 22882,
+      "age_seconds": 127266,
       "refreshing": false,
       "cache_seconds": 3600,
       "quota": {
         "limit": 1000,
-        "used": 213,
-        "remaining": 787,
+        "used": 216,
+        "remaining": 784,
         "patron": false,
         "pro": false,
         "resets": "00:00 UTC"
@@ -1512,7 +1512,7 @@
     }
   },
   "545723826632": {
-    "collected_at": "2026-12-29T12:46:17.538812+00:00",
+    "collected_at": "2026-12-30T17:46:00.871201+00:00",
     "member_name": "~Головоломочка~",
     "data": {
       "ok": true,
@@ -1594,7 +1594,7 @@
         },
         {
           "squad": 2,
-          "power": 2055210,
+          "power": 2129908,
           "soldiers": 593,
           "soldier_load": 593,
           "heroes": [
@@ -1662,24 +1662,46 @@
             }
           ],
           "sid": 456,
-          "seen_at": 1798439097
+          "seen_at": 1798633530
         },
         {
           "squad": 3,
-          "power": 1796971,
-          "soldiers": 581,
-          "soldier_load": 581,
+          "power": 1843369,
+          "soldiers": 499,
+          "soldier_load": 499,
           "heroes": [
             {
-              "id": 10008,
-              "lv": 2,
-              "star": 25,
+              "id": 20006,
+              "lv": 4,
+              "star": 15,
               "q": 4,
               "awaken": 0,
               "honor": 0,
               "ue": -1,
-              "tier": 0,
-              "name": "Lucius"
+              "tier": 7,
+              "name": "Griffith"
+            },
+            {
+              "id": 30007,
+              "lv": 1,
+              "star": 3,
+              "q": 4,
+              "awaken": 0,
+              "honor": 0,
+              "ue": -1,
+              "tier": 7,
+              "name": "Hastar"
+            },
+            {
+              "id": 30004,
+              "lv": 4,
+              "star": 14,
+              "q": 4,
+              "awaken": 0,
+              "honor": 0,
+              "ue": -1,
+              "tier": 7,
+              "name": "Grenwald"
             },
             {
               "id": 10005,
@@ -1689,62 +1711,40 @@
               "awaken": 0,
               "honor": 0,
               "ue": -1,
-              "tier": 0,
+              "tier": 7,
               "name": "Kesso"
-            },
-            {
-              "id": 40002,
-              "lv": 7,
-              "star": 3,
-              "q": 3,
-              "awaken": 0,
-              "honor": 0,
-              "ue": -1,
-              "tier": 0,
-              "name": "William"
             },
             {
               "id": 20009,
               "lv": 2,
-              "star": 5,
+              "star": 10,
               "q": 4,
               "awaken": 0,
               "honor": 0,
               "ue": -1,
-              "tier": 0,
-              "name": "Sivir"
-            },
-            {
-              "id": 30010,
-              "lv": 2,
-              "star": 6,
-              "q": 3,
-              "awaken": 0,
-              "honor": 0,
-              "ue": -1,
               "tier": 7,
-              "name": "Kafa"
+              "name": "Sivir"
             }
           ],
           "troops": [
             {
               "id": 1007,
               "tier": 7,
-              "n": 423
+              "n": 499
             }
           ],
           "sid": 456,
-          "seen_at": 1798184910
+          "seen_at": 1798611929
         }
       ],
       "cached": true,
-      "age_seconds": 109282,
+      "age_seconds": 19233,
       "refreshing": false,
       "cache_seconds": 3600,
       "quota": {
         "limit": 1000,
-        "used": 211,
-        "remaining": 789,
+        "used": 214,
+        "remaining": 786,
         "patron": false,
         "pro": false,
         "resets": "00:00 UTC"
@@ -1752,7 +1752,7 @@
     }
   },
   "546137039304": {
-    "collected_at": "2026-12-29T12:46:17.538812+00:00",
+    "collected_at": "2026-12-30T17:46:00.871201+00:00",
     "member_name": "ВаbaYagaBY",
     "data": {
       "ok": true,
@@ -1978,13 +1978,13 @@
         }
       ],
       "cached": true,
-      "age_seconds": 44705,
+      "age_seconds": 149089,
       "refreshing": false,
       "cache_seconds": 3600,
       "quota": {
         "limit": 1000,
-        "used": 223,
-        "remaining": 777,
+        "used": 225,
+        "remaining": 775,
         "patron": false,
         "pro": false,
         "resets": "00:00 UTC"
@@ -1992,7 +1992,7 @@
     }
   },
   "552441184712": {
-    "collected_at": "2026-12-29T12:46:17.538812+00:00",
+    "collected_at": "2026-12-30T17:46:00.871201+00:00",
     "member_name": "Polupisya",
     "data": {
       "ok": true,
@@ -2290,13 +2290,13 @@
         }
       ],
       "cached": true,
-      "age_seconds": 22893,
+      "age_seconds": 127277,
       "refreshing": false,
       "cache_seconds": 3600,
       "quota": {
         "limit": 1000,
-        "used": 241,
-        "remaining": 759,
+        "used": 243,
+        "remaining": 757,
         "patron": false,
         "pro": false,
         "resets": "00:00 UTC"
@@ -2544,7 +2544,7 @@
     }
   },
   "546457952712": {
-    "collected_at": "2026-12-29T12:46:17.538812+00:00",
+    "collected_at": "2026-12-30T17:46:00.871201+00:00",
     "member_name": "Topaz1k",
     "data": {
       "ok": true,
@@ -2770,13 +2770,13 @@
         }
       ],
       "cached": true,
-      "age_seconds": 44702,
+      "age_seconds": 149086,
       "refreshing": false,
       "cache_seconds": 3600,
       "quota": {
         "limit": 1000,
-        "used": 218,
-        "remaining": 782,
+        "used": 221,
+        "remaining": 779,
         "patron": false,
         "pro": false,
         "resets": "00:00 UTC"
@@ -2784,7 +2784,7 @@
     }
   },
   "545760387528": {
-    "collected_at": "2026-12-29T12:46:17.538812+00:00",
+    "collected_at": "2026-12-30T17:46:00.871201+00:00",
     "member_name": "rastyk",
     "data": {
       "ok": true,
@@ -2794,9 +2794,9 @@
       "squads": [
         {
           "squad": 1,
-          "power": 4758786,
-          "soldiers": 1540,
-          "soldier_load": 1540,
+          "power": 4769087,
+          "soldiers": 1544,
+          "soldier_load": 1544,
           "heroes": [
             {
               "id": 10007,
@@ -2811,7 +2811,7 @@
             },
             {
               "id": 30001,
-              "lv": 82,
+              "lv": 84,
               "star": 30,
               "q": 4,
               "awaken": 0,
@@ -2858,15 +2858,15 @@
             {
               "id": 1007,
               "tier": 7,
-              "n": 1540
+              "n": 1544
             }
           ],
           "sid": 456,
-          "seen_at": 1798547082
+          "seen_at": 1798590097
         },
         {
           "squad": 2,
-          "power": 1675953,
+          "power": 1678537,
           "soldiers": 600,
           "soldier_load": 600,
           "heroes": [
@@ -2934,7 +2934,7 @@
             }
           ],
           "sid": 456,
-          "seen_at": 1798525495
+          "seen_at": 1798633503
         },
         {
           "squad": 3,
@@ -3010,13 +3010,13 @@
         }
       ],
       "cached": true,
-      "age_seconds": 1314,
+      "age_seconds": 19278,
       "refreshing": false,
       "cache_seconds": 3600,
       "quota": {
         "limit": 1000,
-        "used": 250,
-        "remaining": 750,
+        "used": 252,
+        "remaining": 748,
         "patron": false,
         "pro": false,
         "resets": "00:00 UTC"
@@ -3024,7 +3024,7 @@
     }
   },
   "548658356680": {
-    "collected_at": "2026-12-29T12:46:17.538812+00:00",
+    "collected_at": "2026-12-30T17:46:00.871201+00:00",
     "member_name": "Накатo",
     "data": {
       "ok": true,
@@ -3250,13 +3250,13 @@
         }
       ],
       "cached": true,
-      "age_seconds": 282311,
+      "age_seconds": 386695,
       "refreshing": false,
       "cache_seconds": 3600,
       "quota": {
         "limit": 1000,
-        "used": 224,
-        "remaining": 776,
+        "used": 226,
+        "remaining": 774,
         "patron": false,
         "pro": false,
         "resets": "00:00 UTC"
@@ -3504,7 +3504,7 @@
     }
   },
   "547637576136": {
-    "collected_at": "2026-12-29T12:46:17.538812+00:00",
+    "collected_at": "2026-12-30T17:46:00.871201+00:00",
     "member_name": "Gunchislav",
     "data": {
       "ok": true,
@@ -3514,14 +3514,14 @@
       "squads": [
         {
           "squad": 1,
-          "power": 4497650,
-          "soldiers": 1494,
-          "soldier_load": 1494,
+          "power": 4906190,
+          "soldiers": 1577,
+          "soldier_load": 1577,
           "heroes": [
             {
               "id": 10007,
-              "lv": 100,
-              "star": 42,
+              "lv": 103,
+              "star": 43,
               "q": 5,
               "awaken": 0,
               "honor": 0,
@@ -3542,7 +3542,7 @@
             },
             {
               "id": 30006,
-              "lv": 100,
+              "lv": 110,
               "star": 40,
               "q": 5,
               "awaken": 0,
@@ -3553,8 +3553,8 @@
             },
             {
               "id": 50006,
-              "lv": 100,
-              "star": 33,
+              "lv": 110,
+              "star": 38,
               "q": 5,
               "awaken": 0,
               "honor": 0,
@@ -3565,7 +3565,7 @@
             {
               "id": 30003,
               "lv": 100,
-              "star": 37,
+              "star": 40,
               "q": 4,
               "awaken": 0,
               "honor": 0,
@@ -3578,17 +3578,17 @@
             {
               "id": 1007,
               "tier": 7,
-              "n": 1494
+              "n": 1577
             }
           ],
           "sid": 456,
-          "seen_at": 1798071591
+          "seen_at": 1798590097
         },
         {
           "squad": 2,
-          "power": 2200549,
-          "soldiers": 810,
-          "soldier_load": 810,
+          "power": 2447010,
+          "soldiers": 964,
+          "soldier_load": 964,
           "heroes": [
             {
               "id": 50004,
@@ -3603,8 +3603,8 @@
             },
             {
               "id": 20006,
-              "lv": 31,
-              "star": 21,
+              "lv": 32,
+              "star": 24,
               "q": 4,
               "awaken": 0,
               "honor": 0,
@@ -3613,8 +3613,19 @@
               "name": "Griffith"
             },
             {
+              "id": 40010,
+              "lv": 50,
+              "star": 25,
+              "q": 4,
+              "awaken": 0,
+              "honor": 0,
+              "ue": -1,
+              "tier": 7,
+              "name": "Ash"
+            },
+            {
               "id": 10006,
-              "lv": 75,
+              "lv": 76,
               "star": 42,
               "q": 4,
               "awaken": 0,
@@ -3624,20 +3635,9 @@
               "name": "Celia"
             },
             {
-              "id": 40010,
-              "lv": 50,
-              "star": 21,
-              "q": 4,
-              "awaken": 0,
-              "honor": 0,
-              "ue": -1,
-              "tier": 7,
-              "name": "Ash"
-            },
-            {
               "id": 30005,
-              "lv": 41,
-              "star": 11,
+              "lv": 42,
+              "star": 13,
               "q": 4,
               "awaken": 0,
               "honor": 0,
@@ -3650,15 +3650,15 @@
             {
               "id": 1007,
               "tier": 7,
-              "n": 810
+              "n": 964
             }
           ],
           "sid": 456,
-          "seen_at": 1798071591
+          "seen_at": 1798590098
         },
         {
           "squad": 3,
-          "power": 1942747,
+          "power": 1993881,
           "soldiers": 854,
           "soldier_load": 854,
           "heroes": [
@@ -3726,17 +3726,17 @@
             }
           ],
           "sid": 456,
-          "seen_at": 1798287728
+          "seen_at": 1798590098
         }
       ],
       "cached": true,
-      "age_seconds": 260657,
+      "age_seconds": 62671,
       "refreshing": false,
       "cache_seconds": 3600,
       "quota": {
         "limit": 1000,
-        "used": 226,
-        "remaining": 774,
+        "used": 228,
+        "remaining": 772,
         "patron": false,
         "pro": false,
         "resets": "00:00 UTC"
@@ -3744,7 +3744,7 @@
     }
   },
   "547698663880": {
-    "collected_at": "2026-12-29T12:46:17.538812+00:00",
+    "collected_at": "2026-12-30T17:46:00.871201+00:00",
     "member_name": "jacombo",
     "data": {
       "ok": true,
@@ -3754,9 +3754,9 @@
       "squads": [
         {
           "squad": 1,
-          "power": 6076127,
-          "soldiers": 1563,
-          "soldier_load": 1563,
+          "power": 6400544,
+          "soldiers": 1624,
+          "soldier_load": 1624,
           "heroes": [
             {
               "id": 10007,
@@ -3770,19 +3770,19 @@
               "name": "Arthur"
             },
             {
-              "id": 50004,
-              "lv": 90,
+              "id": 30001,
+              "lv": 91,
               "star": 30,
-              "q": 5,
+              "q": 4,
               "awaken": 0,
               "honor": 0,
               "ue": -1,
               "tier": 7,
-              "name": "Shadow"
+              "name": "Bella"
             },
             {
               "id": 30006,
-              "lv": 110,
+              "lv": 120,
               "star": 50,
               "q": 5,
               "awaken": 0,
@@ -3818,15 +3818,15 @@
             {
               "id": 1007,
               "tier": 7,
-              "n": 1563
+              "n": 1624
             }
           ],
           "sid": 456,
-          "seen_at": 1798503679
+          "seen_at": 1798611929
         },
         {
           "squad": 2,
-          "power": 3075492,
+          "power": 3305847,
           "soldiers": 1071,
           "soldier_load": 1071,
           "heroes": [
@@ -3894,13 +3894,13 @@
             }
           ],
           "sid": 456,
-          "seen_at": 1798547083
+          "seen_at": 1798633508
         },
         {
           "squad": 3,
-          "power": 2722291,
-          "soldiers": 1031,
-          "soldier_load": 1031,
+          "power": 2955748,
+          "soldiers": 1033,
+          "soldier_load": 1033,
           "heroes": [
             {
               "id": 30007,
@@ -3915,7 +3915,7 @@
             },
             {
               "id": 30004,
-              "lv": 52,
+              "lv": 53,
               "star": 0,
               "q": 4,
               "awaken": 0,
@@ -3962,21 +3962,21 @@
             {
               "id": 1007,
               "tier": 7,
-              "n": 1031
+              "n": 1033
             }
           ],
           "sid": 456,
-          "seen_at": 1798547085
+          "seen_at": 1798633496
         }
       ],
       "cached": true,
-      "age_seconds": 1305,
+      "age_seconds": 19267,
       "refreshing": false,
       "cache_seconds": 3600,
       "quota": {
         "limit": 1000,
-        "used": 237,
-        "remaining": 763,
+        "used": 239,
+        "remaining": 761,
         "patron": false,
         "pro": false,
         "resets": "00:00 UTC"
@@ -3984,7 +3984,7 @@
     }
   },
   "545473020360": {
-    "collected_at": "2026-12-29T12:46:17.538812+00:00",
+    "collected_at": "2026-12-30T17:46:00.871201+00:00",
     "member_name": "BonnyFullFury",
     "data": {
       "ok": true,
@@ -4210,13 +4210,13 @@
         }
       ],
       "cached": true,
-      "age_seconds": 44703,
+      "age_seconds": 149087,
       "refreshing": false,
       "cache_seconds": 3600,
       "quota": {
         "limit": 1000,
-        "used": 221,
-        "remaining": 779,
+        "used": 223,
+        "remaining": 777,
         "patron": false,
         "pro": false,
         "resets": "00:00 UTC"
@@ -4224,7 +4224,7 @@
     }
   },
   "545478410696": {
-    "collected_at": "2026-12-29T12:46:17.538812+00:00",
+    "collected_at": "2026-12-30T17:46:00.871201+00:00",
     "member_name": "KinkyBby",
     "data": {
       "ok": true,
@@ -4234,9 +4234,9 @@
       "squads": [
         {
           "squad": 1,
-          "power": 4755106,
-          "soldiers": 1564,
-          "soldier_load": 1564,
+          "power": 5091658,
+          "soldiers": 1516,
+          "soldier_load": 1516,
           "heroes": [
             {
               "id": 10007,
@@ -4250,15 +4250,15 @@
               "name": "Arthur"
             },
             {
-              "id": 30001,
-              "lv": 100,
+              "id": 50004,
+              "lv": 94,
               "star": 26,
-              "q": 4,
+              "q": 5,
               "awaken": 0,
               "honor": 0,
               "ue": -1,
               "tier": 7,
-              "name": "Bella"
+              "name": "Shadow"
             },
             {
               "id": 30006,
@@ -4272,17 +4272,6 @@
               "name": "Marlena"
             },
             {
-              "id": 50006,
-              "lv": 100,
-              "star": 26,
-              "q": 5,
-              "awaken": 0,
-              "honor": 0,
-              "ue": -1,
-              "tier": 7,
-              "name": "Cynthia"
-            },
-            {
               "id": 30003,
               "lv": 100,
               "star": 40,
@@ -4292,17 +4281,28 @@
               "ue": -1,
               "tier": 7,
               "name": "Claire"
+            },
+            {
+              "id": 50006,
+              "lv": 100,
+              "star": 26,
+              "q": 5,
+              "awaken": 0,
+              "honor": 0,
+              "ue": -1,
+              "tier": 7,
+              "name": "Cynthia"
             }
           ],
           "troops": [
             {
               "id": 1007,
               "tier": 7,
-              "n": 1564
+              "n": 1516
             }
           ],
           "sid": 456,
-          "seen_at": 1798503677
+          "seen_at": 1798633508
         },
         {
           "squad": 2,
@@ -4450,13 +4450,13 @@
         }
       ],
       "cached": true,
-      "age_seconds": 44706,
+      "age_seconds": 19259,
       "refreshing": false,
       "cache_seconds": 3600,
       "quota": {
         "limit": 1000,
-        "used": 220,
-        "remaining": 780,
+        "used": 222,
+        "remaining": 778,
         "patron": false,
         "pro": false,
         "resets": "00:00 UTC"
@@ -5005,7 +5005,7 @@
     }
   },
   "546036752840": {
-    "collected_at": "2026-12-29T12:46:17.538812+00:00",
+    "collected_at": "2026-12-30T17:46:00.871201+00:00",
     "member_name": "PPure",
     "data": {
       "ok": true,
@@ -5015,13 +5015,13 @@
       "squads": [
         {
           "squad": 1,
-          "power": 4223754,
-          "soldiers": 1566,
-          "soldier_load": 1566,
+          "power": 4647652,
+          "soldiers": 1425,
+          "soldier_load": 1580,
           "heroes": [
             {
               "id": 10007,
-              "lv": 105,
+              "lv": 108,
               "star": 37,
               "q": 5,
               "awaken": 0,
@@ -5032,8 +5032,8 @@
             },
             {
               "id": 30001,
-              "lv": 90,
-              "star": 30,
+              "lv": 91,
+              "star": 31,
               "q": 4,
               "awaken": 0,
               "honor": 0,
@@ -5054,7 +5054,7 @@
             },
             {
               "id": 30006,
-              "lv": 107,
+              "lv": 110,
               "star": 35,
               "q": 5,
               "awaken": 0,
@@ -5066,7 +5066,7 @@
             {
               "id": 30003,
               "lv": 91,
-              "star": 42,
+              "star": 43,
               "q": 4,
               "awaken": 0,
               "honor": 0,
@@ -5079,15 +5079,15 @@
             {
               "id": 1007,
               "tier": 7,
-              "n": 1566
+              "n": 1425
             }
           ],
           "sid": 456,
-          "seen_at": 1798224421
+          "seen_at": 1798611930
         },
         {
           "squad": 2,
-          "power": 2270638,
+          "power": 2273739,
           "soldiers": 931,
           "soldier_load": 931,
           "heroes": [
@@ -5155,11 +5155,11 @@
             }
           ],
           "sid": 456,
-          "seen_at": 1798525499
+          "seen_at": 1798611930
         },
         {
           "squad": 3,
-          "power": 1660585,
+          "power": 1662195,
           "soldiers": 542,
           "soldier_load": 542,
           "heroes": [
@@ -5227,17 +5227,17 @@
             }
           ],
           "sid": 456,
-          "seen_at": 1798525499
+          "seen_at": 1798633530
         }
       ],
       "cached": true,
-      "age_seconds": 22888,
+      "age_seconds": 19241,
       "refreshing": false,
       "cache_seconds": 3600,
       "quota": {
         "limit": 1000,
-        "used": 229,
-        "remaining": 771,
+        "used": 231,
+        "remaining": 769,
         "patron": false,
         "pro": false,
         "resets": "00:00 UTC"
@@ -5245,7 +5245,7 @@
     }
   },
   "547633029576": {
-    "collected_at": "2026-12-29T12:46:17.538812+00:00",
+    "collected_at": "2026-12-30T17:46:00.871201+00:00",
     "member_name": "DEADMOROZzz",
     "data": {
       "ok": true,
@@ -5255,7 +5255,7 @@
       "squads": [
         {
           "squad": 1,
-          "power": 4695550,
+          "power": 4709572,
           "soldiers": 1494,
           "soldier_load": 1494,
           "heroes": [
@@ -5323,11 +5323,11 @@
             }
           ],
           "sid": 456,
-          "seen_at": 1798547086
+          "seen_at": 1798568612
         },
         {
           "squad": 2,
-          "power": 2086088,
+          "power": 2102036,
           "soldiers": 761,
           "soldier_load": 761,
           "heroes": [
@@ -5395,11 +5395,11 @@
             }
           ],
           "sid": 456,
-          "seen_at": 1798547086
+          "seen_at": 1798633503
         },
         {
           "squad": 3,
-          "power": 1310013,
+          "power": 1315517,
           "soldiers": 362,
           "soldier_load": 362,
           "heroes": [
@@ -5467,17 +5467,17 @@
             }
           ],
           "sid": 456,
-          "seen_at": 1798547086
+          "seen_at": 1798633503
         }
       ],
       "cached": true,
-      "age_seconds": 1303,
+      "age_seconds": 19271,
       "refreshing": false,
       "cache_seconds": 3600,
       "quota": {
         "limit": 1000,
-        "used": 235,
-        "remaining": 765,
+        "used": 237,
+        "remaining": 763,
         "patron": false,
         "pro": false,
         "resets": "00:00 UTC"
@@ -5485,7 +5485,7 @@
     }
   },
   "550003007944": {
-    "collected_at": "2026-12-29T12:46:17.538812+00:00",
+    "collected_at": "2026-12-30T17:46:00.871201+00:00",
     "member_name": "•DiNa•",
     "data": {
       "ok": true,
@@ -5711,13 +5711,13 @@
         }
       ],
       "cached": true,
-      "age_seconds": 217658,
+      "age_seconds": 322042,
       "refreshing": false,
       "cache_seconds": 3600,
       "quota": {
         "limit": 1000,
-        "used": 222,
-        "remaining": 778,
+        "used": 224,
+        "remaining": 776,
         "patron": false,
         "pro": false,
         "resets": "00:00 UTC"
@@ -5725,7 +5725,7 @@
     }
   },
   "550042591688": {
-    "collected_at": "2026-12-29T12:46:17.538812+00:00",
+    "collected_at": "2026-12-30T17:46:00.871201+00:00",
     "member_name": "besanu",
     "data": {
       "ok": true,
@@ -5735,13 +5735,13 @@
       "squads": [
         {
           "squad": 1,
-          "power": 5109083,
-          "soldiers": 1418,
-          "soldier_load": 1584,
+          "power": 5122938,
+          "soldiers": 1586,
+          "soldier_load": 1586,
           "heroes": [
             {
               "id": 10007,
-              "lv": 102,
+              "lv": 103,
               "star": 38,
               "q": 5,
               "awaken": 0,
@@ -5799,17 +5799,17 @@
             {
               "id": 1007,
               "tier": 7,
-              "n": 1418
+              "n": 1586
             }
           ],
           "sid": 456,
-          "seen_at": 1798525499
+          "seen_at": 1798590098
         },
         {
           "squad": 2,
-          "power": 2615579,
-          "soldiers": 1020,
-          "soldier_load": 1020,
+          "power": 2639751,
+          "soldiers": 1026,
+          "soldier_load": 1026,
           "heroes": [
             {
               "id": 10008,
@@ -5857,7 +5857,7 @@
             },
             {
               "id": 50012,
-              "lv": 70,
+              "lv": 73,
               "star": 5,
               "q": 5,
               "awaken": 0,
@@ -5871,15 +5871,15 @@
             {
               "id": 1007,
               "tier": 7,
-              "n": 1020
+              "n": 1026
             }
           ],
           "sid": 456,
-          "seen_at": 1798482287
+          "seen_at": 1798590098
         },
         {
           "squad": 3,
-          "power": 1935458,
+          "power": 2025995,
           "soldiers": 714,
           "soldier_load": 714,
           "heroes": [
@@ -5947,17 +5947,17 @@
             }
           ],
           "sid": 456,
-          "seen_at": 1798482290
+          "seen_at": 1798633503
         }
       ],
       "cached": true,
-      "age_seconds": 22888,
+      "age_seconds": 19269,
       "refreshing": false,
       "cache_seconds": 3600,
       "quota": {
         "limit": 1000,
-        "used": 231,
-        "remaining": 769,
+        "used": 233,
+        "remaining": 767,
         "patron": false,
         "pro": false,
         "resets": "00:00 UTC"
@@ -5965,7 +5965,7 @@
     }
   },
   "545471332808": {
-    "collected_at": "2026-12-29T12:46:17.538812+00:00",
+    "collected_at": "2026-12-30T17:46:00.871201+00:00",
     "member_name": "NYURA",
     "data": {
       "ok": true,
@@ -6047,9 +6047,9 @@
         },
         {
           "squad": 2,
-          "power": 1475626,
-          "soldiers": 606,
-          "soldier_load": 606,
+          "power": 1623914,
+          "soldiers": 688,
+          "soldier_load": 688,
           "heroes": [
             {
               "id": 40002,
@@ -6064,7 +6064,7 @@
             },
             {
               "id": 40010,
-              "lv": 22,
+              "lv": 59,
               "star": 17,
               "q": 4,
               "awaken": 0,
@@ -6111,11 +6111,11 @@
             {
               "id": 1007,
               "tier": 7,
-              "n": 5
+              "n": 688
             }
           ],
           "sid": 456,
-          "seen_at": 1798184911
+          "seen_at": 1798568612
         },
         {
           "squad": 3,
@@ -6191,13 +6191,13 @@
         }
       ],
       "cached": true,
-      "age_seconds": 363480,
+      "age_seconds": 84164,
       "refreshing": false,
       "cache_seconds": 3600,
       "quota": {
         "limit": 1000,
-        "used": 240,
-        "remaining": 760,
+        "used": 242,
+        "remaining": 758,
         "patron": false,
         "pro": false,
         "resets": "00:00 UTC"
@@ -6205,7 +6205,7 @@
     }
   },
   "545470054856": {
-    "collected_at": "2026-12-29T12:46:17.538812+00:00",
+    "collected_at": "2026-12-30T17:46:00.871201+00:00",
     "member_name": "KENTYХА",
     "data": {
       "ok": true,
@@ -6431,13 +6431,13 @@
         }
       ],
       "cached": true,
-      "age_seconds": 66099,
+      "age_seconds": 170483,
       "refreshing": false,
       "cache_seconds": 3600,
       "quota": {
         "limit": 1000,
-        "used": 232,
-        "remaining": 768,
+        "used": 234,
+        "remaining": 766,
         "patron": false,
         "pro": false,
         "resets": "00:00 UTC"
@@ -6445,7 +6445,7 @@
     }
   },
   "547992592840": {
-    "collected_at": "2026-12-29T12:46:17.538812+00:00",
+    "collected_at": "2026-12-30T17:46:00.871201+00:00",
     "member_name": "MeanWitch",
     "data": {
       "ok": true,
@@ -6527,7 +6527,7 @@
         },
         {
           "squad": 2,
-          "power": 2502157,
+          "power": 2607902,
           "soldiers": 990,
           "soldier_load": 990,
           "heroes": [
@@ -6595,13 +6595,13 @@
             }
           ],
           "sid": 456,
-          "seen_at": 1798547085
+          "seen_at": 1798611930
         },
         {
           "squad": 3,
-          "power": 1950045,
-          "soldiers": 698,
-          "soldier_load": 698,
+          "power": 2065099,
+          "soldiers": 704,
+          "soldier_load": 704,
           "heroes": [
             {
               "id": 40001,
@@ -6616,7 +6616,7 @@
             },
             {
               "id": 20005,
-              "lv": 31,
+              "lv": 32,
               "star": 19,
               "q": 4,
               "awaken": 0,
@@ -6649,7 +6649,7 @@
             },
             {
               "id": 30004,
-              "lv": 31,
+              "lv": 33,
               "star": 9,
               "q": 4,
               "awaken": 0,
@@ -6663,21 +6663,21 @@
             {
               "id": 1007,
               "tier": 7,
-              "n": 698
+              "n": 704
             }
           ],
           "sid": 456,
-          "seen_at": 1798482289
+          "seen_at": 1798611930
         }
       ],
       "cached": true,
-      "age_seconds": 1302,
+      "age_seconds": 40841,
       "refreshing": false,
       "cache_seconds": 3600,
       "quota": {
         "limit": 1000,
-        "used": 230,
-        "remaining": 770,
+        "used": 232,
+        "remaining": 768,
         "patron": false,
         "pro": false,
         "resets": "00:00 UTC"
@@ -6685,7 +6685,7 @@
     }
   },
   "545650024904": {
-    "collected_at": "2026-12-29T12:46:17.538812+00:00",
+    "collected_at": "2026-12-30T17:46:00.871201+00:00",
     "member_name": "t-killer",
     "data": {
       "ok": true,
@@ -6767,7 +6767,7 @@
         },
         {
           "squad": 2,
-          "power": 1758840,
+          "power": 1933755,
           "soldiers": 708,
           "soldier_load": 708,
           "heroes": [
@@ -6835,11 +6835,11 @@
             }
           ],
           "sid": 456,
-          "seen_at": 1798547085
+          "seen_at": 1798633503
         },
         {
           "squad": 3,
-          "power": 1441066,
+          "power": 1622229,
           "soldiers": 512,
           "soldier_load": 512,
           "heroes": [
@@ -6907,17 +6907,17 @@
             }
           ],
           "sid": 456,
-          "seen_at": 1798547085
+          "seen_at": 1798633508
         }
       ],
       "cached": true,
-      "age_seconds": 1313,
+      "age_seconds": 19277,
       "refreshing": false,
       "cache_seconds": 3600,
       "quota": {
         "limit": 1000,
-        "used": 259,
-        "remaining": 741,
+        "used": 261,
+        "remaining": 739,
         "patron": false,
         "pro": false,
         "resets": "00:00 UTC"
@@ -6925,7 +6925,7 @@
     }
   },
   "545601659336": {
-    "collected_at": "2026-12-29T12:46:17.538812+00:00",
+    "collected_at": "2026-12-30T17:46:00.871201+00:00",
     "member_name": "|DORRY|",
     "data": {
       "ok": true,
@@ -7079,13 +7079,13 @@
         }
       ],
       "cached": true,
-      "age_seconds": 692519,
+      "age_seconds": 796905,
       "refreshing": false,
       "cache_seconds": 3600,
       "quota": {
         "limit": 1000,
-        "used": 261,
-        "remaining": 739,
+        "used": 263,
+        "remaining": 737,
         "patron": false,
         "pro": false,
         "resets": "00:00 UTC"
@@ -7645,7 +7645,7 @@
     }
   },
   "547532808648": {
-    "collected_at": "2026-12-29T12:46:17.538812+00:00",
+    "collected_at": "2026-12-30T17:46:00.871201+00:00",
     "member_name": "wife×anishe",
     "data": {
       "ok": true,
@@ -7932,13 +7932,13 @@
         }
       ],
       "cached": true,
-      "age_seconds": 66099,
+      "age_seconds": 170484,
       "refreshing": false,
       "cache_seconds": 3600,
       "quota": {
         "limit": 1000,
-        "used": 233,
-        "remaining": 767,
+        "used": 235,
+        "remaining": 765,
         "patron": false,
         "pro": false,
         "resets": "00:00 UTC"
@@ -7946,7 +7946,7 @@
     }
   },
   "548424769992": {
-    "collected_at": "2026-12-29T12:46:17.538812+00:00",
+    "collected_at": "2026-12-30T17:46:00.871201+00:00",
     "member_name": "КакоS",
     "data": {
       "ok": true,
@@ -7956,7 +7956,7 @@
       "squads": [
         {
           "squad": 1,
-          "power": 4476458,
+          "power": 4502858,
           "soldiers": 1544,
           "soldier_load": 1544,
           "heroes": [
@@ -8024,11 +8024,11 @@
             }
           ],
           "sid": 456,
-          "seen_at": 1798547086
+          "seen_at": 1798633496
         },
         {
           "squad": 2,
-          "power": 2452275,
+          "power": 2474277,
           "soldiers": 892,
           "soldier_load": 892,
           "heroes": [
@@ -8096,11 +8096,11 @@
             }
           ],
           "sid": 456,
-          "seen_at": 1798547085
+          "seen_at": 1798633530
         },
         {
           "squad": 3,
-          "power": 1569665,
+          "power": 1591430,
           "soldiers": 582,
           "soldier_load": 582,
           "heroes": [
@@ -8168,17 +8168,17 @@
             }
           ],
           "sid": 456,
-          "seen_at": 1798547086
+          "seen_at": 1798633503
         }
       ],
       "cached": true,
-      "age_seconds": 1303,
+      "age_seconds": 19243,
       "refreshing": false,
       "cache_seconds": 3600,
       "quota": {
         "limit": 1000,
-        "used": 234,
-        "remaining": 766,
+        "used": 236,
+        "remaining": 764,
         "patron": false,
         "pro": false,
         "resets": "00:00 UTC"
@@ -8186,7 +8186,7 @@
     }
   },
   "545532273096": {
-    "collected_at": "2026-12-29T12:46:17.538812+00:00",
+    "collected_at": "2026-12-30T17:46:00.871201+00:00",
     "member_name": "аgrxssхve",
     "data": {
       "ok": true,
@@ -8412,13 +8412,13 @@
         }
       ],
       "cached": true,
-      "age_seconds": 519897,
+      "age_seconds": 624282,
       "refreshing": false,
       "cache_seconds": 3600,
       "quota": {
         "limit": 1000,
-        "used": 253,
-        "remaining": 747,
+        "used": 255,
+        "remaining": 745,
         "patron": false,
         "pro": false,
         "resets": "00:00 UTC"
@@ -8426,7 +8426,7 @@
     }
   },
   "546744148424": {
-    "collected_at": "2026-12-29T12:46:17.538812+00:00",
+    "collected_at": "2026-12-30T17:46:00.871201+00:00",
     "member_name": "sykeezl1",
     "data": {
       "ok": true,
@@ -8436,32 +8436,10 @@
       "squads": [
         {
           "squad": 1,
-          "power": 4959218,
-          "soldiers": 1537,
-          "soldier_load": 1537,
+          "power": 5085785,
+          "soldiers": 1556,
+          "soldier_load": 1556,
           "heroes": [
-            {
-              "id": 10007,
-              "lv": 101,
-              "star": 40,
-              "q": 5,
-              "awaken": 0,
-              "honor": 0,
-              "ue": -1,
-              "tier": 7,
-              "name": "Arthur"
-            },
-            {
-              "id": 30001,
-              "lv": 90,
-              "star": 37,
-              "q": 4,
-              "awaken": 0,
-              "honor": 0,
-              "ue": -1,
-              "tier": 7,
-              "name": "Bella"
-            },
             {
               "id": 30006,
               "lv": 105,
@@ -8485,8 +8463,30 @@
               "name": "Claire"
             },
             {
+              "id": 10007,
+              "lv": 101,
+              "star": 40,
+              "q": 5,
+              "awaken": 0,
+              "honor": 0,
+              "ue": -1,
+              "tier": 7,
+              "name": "Arthur"
+            },
+            {
+              "id": 30001,
+              "lv": 91,
+              "star": 37,
+              "q": 4,
+              "awaken": 0,
+              "honor": 0,
+              "ue": -1,
+              "tier": 7,
+              "name": "Bella"
+            },
+            {
               "id": 10006,
-              "lv": 90,
+              "lv": 91,
               "star": 42,
               "q": 4,
               "awaken": 0,
@@ -8500,17 +8500,17 @@
             {
               "id": 1007,
               "tier": 7,
-              "n": 1537
+              "n": 1556
             }
           ],
           "sid": 456,
-          "seen_at": 1798547081
+          "seen_at": 1798633508
         },
         {
           "squad": 2,
-          "power": 2487746,
-          "soldiers": 949,
-          "soldier_load": 949,
+          "power": 2551878,
+          "soldiers": 954,
+          "soldier_load": 954,
           "heroes": [
             {
               "id": 10008,
@@ -8525,7 +8525,7 @@
             },
             {
               "id": 30007,
-              "lv": 47,
+              "lv": 48,
               "star": 18,
               "q": 4,
               "awaken": 0,
@@ -8572,29 +8572,18 @@
             {
               "id": 1007,
               "tier": 7,
-              "n": 949
+              "n": 954
             }
           ],
           "sid": 456,
-          "seen_at": 1798547082
+          "seen_at": 1798633508
         },
         {
           "squad": 3,
-          "power": 2343826,
-          "soldiers": 957,
-          "soldier_load": 957,
+          "power": 2405125,
+          "soldiers": 969,
+          "soldier_load": 969,
           "heroes": [
-            {
-              "id": 20006,
-              "lv": 49,
-              "star": 9,
-              "q": 4,
-              "awaken": 0,
-              "honor": 0,
-              "ue": -1,
-              "tier": 7,
-              "name": "Griffith"
-            },
             {
               "id": 40001,
               "lv": 50,
@@ -8607,8 +8596,19 @@
               "name": "Durant"
             },
             {
+              "id": 20006,
+              "lv": 50,
+              "star": 9,
+              "q": 4,
+              "awaken": 0,
+              "honor": 0,
+              "ue": -1,
+              "tier": 7,
+              "name": "Griffith"
+            },
+            {
               "id": 40010,
-              "lv": 45,
+              "lv": 46,
               "star": 18,
               "q": 4,
               "awaken": 0,
@@ -8616,17 +8616,6 @@
               "ue": -1,
               "tier": 7,
               "name": "Ash"
-            },
-            {
-              "id": 30005,
-              "lv": 63,
-              "star": 8,
-              "q": 4,
-              "awaken": 0,
-              "honor": 0,
-              "ue": -1,
-              "tier": 7,
-              "name": "Bestar"
             },
             {
               "id": 20009,
@@ -8638,27 +8627,38 @@
               "ue": -1,
               "tier": 7,
               "name": "Sivir"
+            },
+            {
+              "id": 30005,
+              "lv": 63,
+              "star": 8,
+              "q": 4,
+              "awaken": 0,
+              "honor": 0,
+              "ue": -1,
+              "tier": 7,
+              "name": "Bestar"
             }
           ],
           "troops": [
             {
               "id": 1007,
               "tier": 7,
-              "n": 957
+              "n": 969
             }
           ],
           "sid": 456,
-          "seen_at": 1798547085
+          "seen_at": 1798633503
         }
       ],
       "cached": true,
-      "age_seconds": 1305,
+      "age_seconds": 19267,
       "refreshing": false,
       "cache_seconds": 3600,
       "quota": {
         "limit": 1000,
-        "used": 238,
-        "remaining": 762,
+        "used": 240,
+        "remaining": 760,
         "patron": false,
         "pro": false,
         "resets": "00:00 UTC"
@@ -8666,7 +8666,7 @@
     }
   },
   "545427620296": {
-    "collected_at": "2026-12-29T12:46:17.538812+00:00",
+    "collected_at": "2026-12-30T17:46:00.871201+00:00",
     "member_name": "iris-ws2",
     "data": {
       "ok": true,
@@ -8892,13 +8892,13 @@
         }
       ],
       "cached": true,
-      "age_seconds": 282312,
+      "age_seconds": 386696,
       "refreshing": false,
       "cache_seconds": 3600,
       "quota": {
         "limit": 1000,
-        "used": 228,
-        "remaining": 772,
+        "used": 230,
+        "remaining": 770,
         "patron": false,
         "pro": false,
         "resets": "00:00 UTC"
@@ -8906,7 +8906,7 @@
     }
   },
   "545597399496": {
-    "collected_at": "2026-12-29T12:46:17.538812+00:00",
+    "collected_at": "2026-12-30T17:46:00.871201+00:00",
     "member_name": "MiladyVi",
     "data": {
       "ok": true,
@@ -8916,9 +8916,9 @@
       "squads": [
         {
           "squad": 1,
-          "power": 4956148,
-          "soldiers": 1582,
-          "soldier_load": 1582,
+          "power": 4982426,
+          "soldiers": 1588,
+          "soldier_load": 1588,
           "heroes": [
             {
               "id": 10007,
@@ -8933,7 +8933,7 @@
             },
             {
               "id": 30001,
-              "lv": 83,
+              "lv": 85,
               "star": 30,
               "q": 4,
               "awaken": 0,
@@ -8966,7 +8966,7 @@
             },
             {
               "id": 30003,
-              "lv": 93,
+              "lv": 94,
               "star": 43,
               "q": 4,
               "awaken": 0,
@@ -8980,17 +8980,17 @@
             {
               "id": 1007,
               "tier": 7,
-              "n": 1582
+              "n": 1588
             }
           ],
           "sid": 456,
-          "seen_at": 1798547086
+          "seen_at": 1798568610
         },
         {
           "squad": 2,
-          "power": 2544103,
-          "soldiers": 949,
-          "soldier_load": 949,
+          "power": 2553537,
+          "soldiers": 951,
+          "soldier_load": 951,
           "heroes": [
             {
               "id": 30011,
@@ -9027,7 +9027,7 @@
             },
             {
               "id": 50006,
-              "lv": 70,
+              "lv": 71,
               "star": 13,
               "q": 5,
               "awaken": 0,
@@ -9052,15 +9052,15 @@
             {
               "id": 1007,
               "tier": 7,
-              "n": 949
+              "n": 951
             }
           ],
           "sid": 456,
-          "seen_at": 1798525499
+          "seen_at": 1798633503
         },
         {
           "squad": 3,
-          "power": 2345730,
+          "power": 2351058,
           "soldiers": 896,
           "soldier_load": 896,
           "heroes": [
@@ -9128,17 +9128,17 @@
             }
           ],
           "sid": 456,
-          "seen_at": 1798525499
+          "seen_at": 1798633530
         }
       ],
       "cached": true,
-      "age_seconds": 1312,
+      "age_seconds": 19253,
       "refreshing": false,
       "cache_seconds": 3600,
       "quota": {
         "limit": 1000,
-        "used": 256,
-        "remaining": 744,
+        "used": 258,
+        "remaining": 742,
         "patron": false,
         "pro": false,
         "resets": "00:00 UTC"
@@ -9146,7 +9146,7 @@
     }
   },
   "545549205960": {
-    "collected_at": "2026-12-29T12:46:17.538812+00:00",
+    "collected_at": "2026-12-30T17:46:00.871201+00:00",
     "member_name": "Rong-Rong",
     "data": {
       "ok": true,
@@ -9228,7 +9228,7 @@
         },
         {
           "squad": 2,
-          "power": 1779409,
+          "power": 1784603,
           "soldiers": 742,
           "soldier_load": 742,
           "heroes": [
@@ -9296,11 +9296,11 @@
             }
           ],
           "sid": 456,
-          "seen_at": 1798503677
+          "seen_at": 1798611927
         },
         {
           "squad": 3,
-          "power": 1348621,
+          "power": 1351827,
           "soldiers": 458,
           "soldier_load": 458,
           "heroes": [
@@ -9368,17 +9368,17 @@
             }
           ],
           "sid": 456,
-          "seen_at": 1798503677
+          "seen_at": 1798611927
         }
       ],
       "cached": true,
-      "age_seconds": 44706,
+      "age_seconds": 40842,
       "refreshing": false,
       "cache_seconds": 3600,
       "quota": {
         "limit": 1000,
-        "used": 225,
-        "remaining": 775,
+        "used": 227,
+        "remaining": 773,
         "patron": false,
         "pro": false,
         "resets": "00:00 UTC"
@@ -9386,7 +9386,7 @@
     }
   },
   "550336643528": {
-    "collected_at": "2026-12-29T12:46:17.538812+00:00",
+    "collected_at": "2026-12-30T17:46:00.871201+00:00",
     "member_name": "ToRR",
     "data": {
       "ok": true,
@@ -9468,9 +9468,9 @@
         },
         {
           "squad": 2,
-          "power": 3708002,
-          "soldiers": 1359,
-          "soldier_load": 1359,
+          "power": 3829197,
+          "soldiers": 1379,
+          "soldier_load": 1379,
           "heroes": [
             {
               "id": 20006,
@@ -9485,7 +9485,7 @@
             },
             {
               "id": 30001,
-              "lv": 86,
+              "lv": 96,
               "star": 30,
               "q": 4,
               "awaken": 0,
@@ -9508,7 +9508,7 @@
             {
               "id": 20009,
               "lv": 80,
-              "star": 20,
+              "star": 24,
               "q": 4,
               "awaken": 0,
               "honor": 0,
@@ -9532,11 +9532,11 @@
             {
               "id": 1007,
               "tier": 7,
-              "n": 1359
+              "n": 1379
             }
           ],
           "sid": 456,
-          "seen_at": 1798547082
+          "seen_at": 1798633508
         },
         {
           "squad": 3,
@@ -9684,13 +9684,13 @@
         }
       ],
       "cached": true,
-      "age_seconds": 1294,
+      "age_seconds": 19255,
       "refreshing": false,
       "cache_seconds": 3600,
       "quota": {
         "limit": 1000,
-        "used": 212,
-        "remaining": 788,
+        "used": 215,
+        "remaining": 785,
         "patron": false,
         "pro": false,
         "resets": "00:00 UTC"
@@ -9698,7 +9698,7 @@
     }
   },
   "548192428488": {
-    "collected_at": "2026-12-29T12:46:17.538812+00:00",
+    "collected_at": "2026-12-30T17:46:00.871201+00:00",
     "member_name": "Баламут57",
     "data": {
       "ok": true,
@@ -9708,7 +9708,7 @@
       "squads": [
         {
           "squad": 1,
-          "power": 4332663,
+          "power": 4377336,
           "soldiers": 1546,
           "soldier_load": 1546,
           "heroes": [
@@ -9776,11 +9776,11 @@
             }
           ],
           "sid": 456,
-          "seen_at": 1798525499
+          "seen_at": 1798633508
         },
         {
           "squad": 2,
-          "power": 2046664,
+          "power": 2088508,
           "soldiers": 953,
           "soldier_load": 953,
           "heroes": [
@@ -9848,11 +9848,11 @@
             }
           ],
           "sid": 456,
-          "seen_at": 1798525495
+          "seen_at": 1798633508
         },
         {
           "squad": 3,
-          "power": 2064025,
+          "power": 2105868,
           "soldiers": 910,
           "soldier_load": 910,
           "heroes": [
@@ -9920,17 +9920,17 @@
             }
           ],
           "sid": 456,
-          "seen_at": 1798525499
+          "seen_at": 1798633503
         }
       ],
       "cached": true,
-      "age_seconds": 22899,
+      "age_seconds": 19275,
       "refreshing": false,
       "cache_seconds": 3600,
       "quota": {
         "limit": 1000,
-        "used": 255,
-        "remaining": 745,
+        "used": 257,
+        "remaining": 743,
         "patron": false,
         "pro": false,
         "resets": "00:00 UTC"
@@ -9938,7 +9938,7 @@
     }
   },
   "549493678536": {
-    "collected_at": "2026-12-29T12:46:17.538812+00:00",
+    "collected_at": "2026-12-30T17:46:00.871201+00:00",
     "member_name": "KOSMOS47rus",
     "data": {
       "ok": true,
@@ -10225,13 +10225,13 @@
         }
       ],
       "cached": true,
-      "age_seconds": 1307,
+      "age_seconds": 105692,
       "refreshing": false,
       "cache_seconds": 3600,
       "quota": {
         "limit": 1000,
-        "used": 242,
-        "remaining": 758,
+        "used": 244,
+        "remaining": 756,
         "patron": false,
         "pro": false,
         "resets": "00:00 UTC"
@@ -10239,7 +10239,7 @@
     }
   },
   "545511621064": {
-    "collected_at": "2026-12-29T12:46:17.538812+00:00",
+    "collected_at": "2026-12-30T17:46:00.871201+00:00",
     "member_name": "Marwah",
     "data": {
       "ok": true,
@@ -10465,13 +10465,13 @@
         }
       ],
       "cached": true,
-      "age_seconds": 302401,
+      "age_seconds": 406786,
       "refreshing": false,
       "cache_seconds": 3600,
       "quota": {
         "limit": 1000,
-        "used": 247,
-        "remaining": 753,
+        "used": 249,
+        "remaining": 751,
         "patron": false,
         "pro": false,
         "resets": "00:00 UTC"
@@ -10479,7 +10479,7 @@
     }
   },
   "545923482056": {
-    "collected_at": "2026-12-29T12:46:17.538812+00:00",
+    "collected_at": "2026-12-30T17:46:00.871201+00:00",
     "member_name": "thisishell",
     "data": {
       "ok": true,
@@ -10489,9 +10489,9 @@
       "squads": [
         {
           "squad": 1,
-          "power": 4315672,
-          "soldiers": 1566,
-          "soldier_load": 1566,
+          "power": 4668962,
+          "soldiers": 1578,
+          "soldier_load": 1578,
           "heroes": [
             {
               "id": 10007,
@@ -10528,7 +10528,7 @@
             },
             {
               "id": 10006,
-              "lv": 86,
+              "lv": 90,
               "star": 41,
               "q": 4,
               "awaken": 0,
@@ -10539,7 +10539,7 @@
             },
             {
               "id": 30003,
-              "lv": 107,
+              "lv": 109,
               "star": 40,
               "q": 4,
               "awaken": 0,
@@ -10553,17 +10553,17 @@
             {
               "id": 1007,
               "tier": 7,
-              "n": 1566
+              "n": 1578
             }
           ],
           "sid": 456,
-          "seen_at": 1798439097
+          "seen_at": 1798590098
         },
         {
           "squad": 2,
-          "power": 1438602,
-          "soldiers": 621,
-          "soldier_load": 621,
+          "power": 1709806,
+          "soldiers": 635,
+          "soldier_load": 635,
           "heroes": [
             {
               "id": 10008,
@@ -10578,7 +10578,7 @@
             },
             {
               "id": 40010,
-              "lv": 26,
+              "lv": 27,
               "star": 17,
               "q": 4,
               "awaken": 0,
@@ -10600,7 +10600,7 @@
             },
             {
               "id": 50006,
-              "lv": 40,
+              "lv": 46,
               "star": 2,
               "q": 5,
               "awaken": 0,
@@ -10625,15 +10625,15 @@
             {
               "id": 1007,
               "tier": 7,
-              "n": 621
+              "n": 635
             }
           ],
           "sid": 456,
-          "seen_at": 1798482289
+          "seen_at": 1798633503
         },
         {
           "squad": 3,
-          "power": 1265941,
+          "power": 1524023,
           "soldiers": 630,
           "soldier_load": 630,
           "heroes": [
@@ -10701,17 +10701,17 @@
             }
           ],
           "sid": 456,
-          "seen_at": 1798482286
+          "seen_at": 1798590097
         }
       ],
       "cached": true,
-      "age_seconds": 66120,
+      "age_seconds": 19293,
       "refreshing": false,
       "cache_seconds": 3600,
       "quota": {
         "limit": 1000,
-        "used": 282,
-        "remaining": 718,
+        "used": 284,
+        "remaining": 716,
         "patron": false,
         "pro": false,
         "resets": "00:00 UTC"
@@ -10719,7 +10719,7 @@
     }
   },
   "545511440840": {
-    "collected_at": "2026-12-29T12:46:17.538812+00:00",
+    "collected_at": "2026-12-30T17:46:00.871201+00:00",
     "member_name": "KotaPiska",
     "data": {
       "ok": true,
@@ -11006,13 +11006,13 @@
         }
       ],
       "cached": true,
-      "age_seconds": 930097,
+      "age_seconds": 1034481,
       "refreshing": false,
       "cache_seconds": 3600,
       "quota": {
         "limit": 1000,
-        "used": 236,
-        "remaining": 764,
+        "used": 238,
+        "remaining": 762,
         "patron": false,
         "pro": false,
         "resets": "00:00 UTC"
@@ -11500,7 +11500,7 @@
     }
   },
   "547404489160": {
-    "collected_at": "2026-12-29T12:46:17.538812+00:00",
+    "collected_at": "2026-12-30T17:46:00.871201+00:00",
     "member_name": "villellom",
     "data": {
       "ok": true,
@@ -11726,13 +11726,13 @@
         }
       ],
       "cached": true,
-      "age_seconds": 44706,
+      "age_seconds": 149090,
       "refreshing": false,
       "cache_seconds": 3600,
       "quota": {
         "limit": 1000,
-        "used": 227,
-        "remaining": 773,
+        "used": 229,
+        "remaining": 771,
         "patron": false,
         "pro": false,
         "resets": "00:00 UTC"
@@ -11740,7 +11740,7 @@
     }
   },
   "550674317768": {
-    "collected_at": "2026-12-29T12:46:17.538812+00:00",
+    "collected_at": "2026-12-30T17:46:00.871201+00:00",
     "member_name": "Безымянный1",
     "data": {
       "ok": true,
@@ -11750,7 +11750,7 @@
       "squads": [
         {
           "squad": 1,
-          "power": 4617343,
+          "power": 4675282,
           "soldiers": 1542,
           "soldier_load": 1542,
           "heroes": [
@@ -11818,11 +11818,11 @@
             }
           ],
           "sid": 456,
-          "seen_at": 1798547085
+          "seen_at": 1798633508
         },
         {
           "squad": 2,
-          "power": 2435286,
+          "power": 2496571,
           "soldiers": 1058,
           "soldier_load": 1058,
           "heroes": [
@@ -11890,11 +11890,11 @@
             }
           ],
           "sid": 456,
-          "seen_at": 1798547085
+          "seen_at": 1798633495
         },
         {
           "squad": 3,
-          "power": 2268732,
+          "power": 2330017,
           "soldiers": 1063,
           "soldier_load": 1063,
           "heroes": [
@@ -11962,17 +11962,17 @@
             }
           ],
           "sid": 456,
-          "seen_at": 1798547085
+          "seen_at": 1798633508
         }
       ],
       "cached": true,
-      "age_seconds": 1318,
+      "age_seconds": 19281,
       "refreshing": false,
       "cache_seconds": 3600,
       "quota": {
         "limit": 1000,
-        "used": 268,
-        "remaining": 732,
+        "used": 270,
+        "remaining": 730,
         "patron": false,
         "pro": false,
         "resets": "00:00 UTC"
@@ -11980,7 +11980,7 @@
     }
   },
   "545655202248": {
-    "collected_at": "2026-12-29T12:46:17.538812+00:00",
+    "collected_at": "2026-12-30T17:46:00.871201+00:00",
     "member_name": "AnIOta",
     "data": {
       "ok": true,
@@ -11990,14 +11990,14 @@
       "squads": [
         {
           "squad": 1,
-          "power": 4503565,
-          "soldiers": 1552,
-          "soldier_load": 1552,
+          "power": 4682310,
+          "soldiers": 1578,
+          "soldier_load": 1578,
           "heroes": [
             {
               "id": 10007,
-              "lv": 105,
-              "star": 35,
+              "lv": 107,
+              "star": 36,
               "q": 5,
               "awaken": 0,
               "honor": 0,
@@ -12007,7 +12007,7 @@
             },
             {
               "id": 30001,
-              "lv": 90,
+              "lv": 99,
               "star": 39,
               "q": 4,
               "awaken": 0,
@@ -12019,7 +12019,7 @@
             {
               "id": 30006,
               "lv": 110,
-              "star": 36,
+              "star": 37,
               "q": 5,
               "awaken": 0,
               "honor": 0,
@@ -12029,7 +12029,7 @@
             },
             {
               "id": 10006,
-              "lv": 90,
+              "lv": 91,
               "star": 40,
               "q": 4,
               "awaken": 0,
@@ -12040,8 +12040,8 @@
             },
             {
               "id": 30003,
-              "lv": 81,
-              "star": 40,
+              "lv": 82,
+              "star": 41,
               "q": 4,
               "awaken": 0,
               "honor": 0,
@@ -12054,17 +12054,17 @@
             {
               "id": 1007,
               "tier": 7,
-              "n": 1552
+              "n": 1578
             }
           ],
           "sid": 456,
-          "seen_at": 1798417125
+          "seen_at": 1798633503
         },
         {
           "squad": 2,
-          "power": 2457618,
-          "soldiers": 1070,
-          "soldier_load": 1070,
+          "power": 2517859,
+          "soldiers": 1082,
+          "soldier_load": 1082,
           "heroes": [
             {
               "id": 40001,
@@ -12101,8 +12101,8 @@
             },
             {
               "id": 50002,
-              "lv": 80,
-              "star": 23,
+              "lv": 86,
+              "star": 25,
               "q": 5,
               "awaken": 0,
               "honor": 0,
@@ -12126,15 +12126,15 @@
             {
               "id": 1007,
               "tier": 7,
-              "n": 1070
+              "n": 1082
             }
           ],
           "sid": 456,
-          "seen_at": 1798525495
+          "seen_at": 1798633496
         },
         {
           "squad": 3,
-          "power": 1717758,
+          "power": 1718389,
           "soldiers": 734,
           "soldier_load": 734,
           "heroes": [
@@ -12202,17 +12202,17 @@
             }
           ],
           "sid": 456,
-          "seen_at": 1798525498
+          "seen_at": 1798633495
         }
       ],
       "cached": true,
-      "age_seconds": 22897,
+      "age_seconds": 19277,
       "refreshing": false,
       "cache_seconds": 3600,
       "quota": {
         "limit": 1000,
-        "used": 248,
-        "remaining": 752,
+        "used": 250,
+        "remaining": 750,
         "patron": false,
         "pro": false,
         "resets": "00:00 UTC"
@@ -12220,7 +12220,7 @@
     }
   },
   "545470808520": {
-    "collected_at": "2026-12-29T12:46:17.538812+00:00",
+    "collected_at": "2026-12-30T17:46:00.871201+00:00",
     "member_name": "~BeFoxy~",
     "data": {
       "ok": true,
@@ -12230,13 +12230,13 @@
       "squads": [
         {
           "squad": 1,
-          "power": 3411233,
-          "soldiers": 1310,
-          "soldier_load": 1310,
+          "power": 3583672,
+          "soldiers": 1318,
+          "soldier_load": 1318,
           "heroes": [
             {
               "id": 10007,
-              "lv": 91,
+              "lv": 92,
               "star": 35,
               "q": 5,
               "awaken": 0,
@@ -12258,7 +12258,7 @@
             },
             {
               "id": 30006,
-              "lv": 103,
+              "lv": 105,
               "star": 35,
               "q": 5,
               "awaken": 0,
@@ -12280,7 +12280,7 @@
             },
             {
               "id": 10006,
-              "lv": 47,
+              "lv": 48,
               "star": 39,
               "q": 4,
               "awaken": 0,
@@ -12294,17 +12294,17 @@
             {
               "id": 1007,
               "tier": 7,
-              "n": 1310
+              "n": 1318
             }
           ],
           "sid": 456,
-          "seen_at": 1798417125
+          "seen_at": 1798633503
         },
         {
           "squad": 2,
-          "power": 1436106,
-          "soldiers": 568,
-          "soldier_load": 568,
+          "power": 1438092,
+          "soldiers": 570,
+          "soldier_load": 570,
           "heroes": [
             {
               "id": 40001,
@@ -12319,7 +12319,7 @@
             },
             {
               "id": 20006,
-              "lv": 1,
+              "lv": 2,
               "star": 10,
               "q": 4,
               "awaken": 0,
@@ -12366,15 +12366,15 @@
             {
               "id": 1007,
               "tier": 7,
-              "n": 568
+              "n": 570
             }
           ],
           "sid": 456,
-          "seen_at": 1798525498
+          "seen_at": 1798633503
         },
         {
           "squad": 3,
-          "power": 1760229,
+          "power": 1760259,
           "soldiers": 690,
           "soldier_load": 690,
           "heroes": [
@@ -12442,17 +12442,17 @@
             }
           ],
           "sid": 456,
-          "seen_at": 1798525498
+          "seen_at": 1798633503
         }
       ],
       "cached": true,
-      "age_seconds": 22921,
+      "age_seconds": 19303,
       "refreshing": false,
       "cache_seconds": 3600,
       "quota": {
         "limit": 1000,
-        "used": 305,
-        "remaining": 695,
+        "used": 307,
+        "remaining": 693,
         "patron": false,
         "pro": false,
         "resets": "00:00 UTC"
@@ -12940,7 +12940,7 @@
     }
   },
   "546190680520": {
-    "collected_at": "2026-12-29T12:46:17.538812+00:00",
+    "collected_at": "2026-12-30T17:46:00.871201+00:00",
     "member_name": "NITECRWLR",
     "data": {
       "ok": true,
@@ -13166,13 +13166,13 @@
         }
       ],
       "cached": true,
-      "age_seconds": 109298,
+      "age_seconds": 213684,
       "refreshing": false,
       "cache_seconds": 3600,
       "quota": {
         "limit": 1000,
-        "used": 254,
-        "remaining": 746,
+        "used": 256,
+        "remaining": 744,
         "patron": false,
         "pro": false,
         "resets": "00:00 UTC"
@@ -13180,7 +13180,7 @@
     }
   },
   "552594334152": {
-    "collected_at": "2026-12-29T12:46:17.538812+00:00",
+    "collected_at": "2026-12-30T17:46:00.871201+00:00",
     "member_name": "ФянщиК",
     "data": {
       "ok": true,
@@ -13406,13 +13406,13 @@
         }
       ],
       "cached": true,
-      "age_seconds": 44702,
+      "age_seconds": 149086,
       "refreshing": false,
       "cache_seconds": 3600,
       "quota": {
         "limit": 1000,
-        "used": 214,
-        "remaining": 786,
+        "used": 217,
+        "remaining": 783,
         "patron": false,
         "pro": false,
         "resets": "00:00 UTC"
@@ -13420,7 +13420,7 @@
     }
   },
   "547575906760": {
-    "collected_at": "2026-12-29T12:46:17.538812+00:00",
+    "collected_at": "2026-12-30T17:46:00.871201+00:00",
     "member_name": "Belzebyb",
     "data": {
       "ok": true,
@@ -13498,7 +13498,7 @@
             }
           ],
           "sid": 456,
-          "seen_at": 1798525498
+          "seen_at": 1798611930
         },
         {
           "squad": 2,
@@ -13570,7 +13570,7 @@
             }
           ],
           "sid": 456,
-          "seen_at": 1798525495
+          "seen_at": 1798611930
         },
         {
           "squad": 3,
@@ -13642,17 +13642,17 @@
             }
           ],
           "sid": 456,
-          "seen_at": 1798525495
+          "seen_at": 1798611930
         }
       ],
       "cached": true,
-      "age_seconds": 22896,
+      "age_seconds": 40849,
       "refreshing": false,
       "cache_seconds": 3600,
       "quota": {
         "limit": 1000,
-        "used": 246,
-        "remaining": 754,
+        "used": 248,
+        "remaining": 752,
         "patron": false,
         "pro": false,
         "resets": "00:00 UTC"
@@ -13660,7 +13660,7 @@
     }
   },
   "547781091784": {
-    "collected_at": "2026-12-29T12:46:17.538812+00:00",
+    "collected_at": "2026-12-30T17:46:00.871201+00:00",
     "member_name": "Тeмный",
     "data": {
       "ok": true,
@@ -13886,13 +13886,13 @@
         }
       ],
       "cached": true,
-      "age_seconds": 1308,
+      "age_seconds": 105693,
       "refreshing": false,
       "cache_seconds": 3600,
       "quota": {
         "limit": 1000,
-        "used": 244,
-        "remaining": 756,
+        "used": 246,
+        "remaining": 754,
         "patron": false,
         "pro": false,
         "resets": "00:00 UTC"
@@ -13900,7 +13900,7 @@
     }
   },
   "545971618248": {
-    "collected_at": "2026-12-29T12:46:17.538812+00:00",
+    "collected_at": "2026-12-30T17:46:00.871201+00:00",
     "member_name": "L0Кi",
     "data": {
       "ok": true,
@@ -14126,13 +14126,13 @@
         }
       ],
       "cached": true,
-      "age_seconds": 66111,
+      "age_seconds": 170497,
       "refreshing": false,
       "cache_seconds": 3600,
       "quota": {
         "limit": 1000,
-        "used": 257,
-        "remaining": 743,
+        "used": 259,
+        "remaining": 741,
         "patron": false,
         "pro": false,
         "resets": "00:00 UTC"
@@ -14140,7 +14140,7 @@
     }
   },
   "546011406792": {
-    "collected_at": "2026-12-29T12:46:17.538812+00:00",
+    "collected_at": "2026-12-30T17:46:00.871201+00:00",
     "member_name": "psühhiaatria",
     "data": {
       "ok": true,
@@ -14150,13 +14150,13 @@
       "squads": [
         {
           "squad": 1,
-          "power": 4769495,
-          "soldiers": 1608,
-          "soldier_load": 1608,
+          "power": 5299664,
+          "soldiers": 1640,
+          "soldier_load": 1640,
           "heroes": [
             {
               "id": 10007,
-              "lv": 105,
+              "lv": 110,
               "star": 40,
               "q": 5,
               "awaken": 0,
@@ -14167,7 +14167,7 @@
             },
             {
               "id": 30001,
-              "lv": 96,
+              "lv": 100,
               "star": 37,
               "q": 4,
               "awaken": 0,
@@ -14189,7 +14189,7 @@
             },
             {
               "id": 10006,
-              "lv": 96,
+              "lv": 100,
               "star": 40,
               "q": 4,
               "awaken": 0,
@@ -14200,8 +14200,8 @@
             },
             {
               "id": 30003,
-              "lv": 97,
-              "star": 42,
+              "lv": 100,
+              "star": 43,
               "q": 4,
               "awaken": 0,
               "honor": 0,
@@ -14214,11 +14214,11 @@
             {
               "id": 1007,
               "tier": 7,
-              "n": 1608
+              "n": 1640
             }
           ],
           "sid": 456,
-          "seen_at": 1798417124
+          "seen_at": 1798633508
         },
         {
           "squad": 2,
@@ -14366,13 +14366,13 @@
         }
       ],
       "cached": true,
-      "age_seconds": 131280,
+      "age_seconds": 19283,
       "refreshing": false,
       "cache_seconds": 3600,
       "quota": {
         "limit": 1000,
-        "used": 272,
-        "remaining": 728,
+        "used": 274,
+        "remaining": 726,
         "patron": false,
         "pro": false,
         "resets": "00:00 UTC"
@@ -14380,7 +14380,7 @@
     }
   },
   "548104593864": {
-    "collected_at": "2026-12-29T12:46:17.538812+00:00",
+    "collected_at": "2026-12-30T17:46:00.871201+00:00",
     "member_name": "andreissS",
     "data": {
       "ok": true,
@@ -14595,13 +14595,13 @@
         }
       ],
       "cached": true,
-      "age_seconds": 217657,
+      "age_seconds": 322041,
       "refreshing": false,
       "cache_seconds": 3600,
       "quota": {
         "limit": 1000,
-        "used": 216,
-        "remaining": 784,
+        "used": 219,
+        "remaining": 781,
         "patron": false,
         "pro": false,
         "resets": "00:00 UTC"
@@ -14609,7 +14609,7 @@
     }
   },
   "545663689160": {
-    "collected_at": "2026-12-29T12:46:17.538812+00:00",
+    "collected_at": "2026-12-30T17:46:00.871201+00:00",
     "member_name": "DEkRO",
     "data": {
       "ok": true,
@@ -14835,13 +14835,13 @@
         }
       ],
       "cached": true,
-      "age_seconds": 66107,
+      "age_seconds": 170493,
       "refreshing": false,
       "cache_seconds": 3600,
       "quota": {
         "limit": 1000,
-        "used": 252,
-        "remaining": 748,
+        "used": 254,
+        "remaining": 746,
         "patron": false,
         "pro": false,
         "resets": "00:00 UTC"
@@ -14849,7 +14849,7 @@
     }
   },
   "546778423752": {
-    "collected_at": "2026-12-29T12:46:17.538812+00:00",
+    "collected_at": "2026-12-30T17:46:00.871201+00:00",
     "member_name": "ARTEMISX",
     "data": {
       "ok": true,
@@ -15075,13 +15075,13 @@
         }
       ],
       "cached": true,
-      "age_seconds": 22898,
+      "age_seconds": 127283,
       "refreshing": false,
       "cache_seconds": 3600,
       "quota": {
         "limit": 1000,
-        "used": 251,
-        "remaining": 749,
+        "used": 253,
+        "remaining": 747,
         "patron": false,
         "pro": false,
         "resets": "00:00 UTC"
@@ -15089,7 +15089,7 @@
     }
   },
   "550966034888": {
-    "collected_at": "2026-12-29T12:46:17.538812+00:00",
+    "collected_at": "2026-12-30T17:46:00.871201+00:00",
     "member_name": "batuharama",
     "data": {
       "ok": true,
@@ -15171,7 +15171,7 @@
         },
         {
           "squad": 2,
-          "power": 2431814,
+          "power": 2459143,
           "soldiers": 764,
           "soldier_load": 764,
           "heroes": [
@@ -15239,11 +15239,11 @@
             }
           ],
           "sid": 456,
-          "seen_at": 1798525499
+          "seen_at": 1798633503
         },
         {
           "squad": 3,
-          "power": 3262455,
+          "power": 3291343,
           "soldiers": 1072,
           "soldier_load": 1072,
           "heroes": [
@@ -15311,17 +15311,17 @@
             }
           ],
           "sid": 456,
-          "seen_at": 1798547086
+          "seen_at": 1798633508
         }
       ],
       "cached": true,
-      "age_seconds": 1309,
+      "age_seconds": 19272,
       "refreshing": false,
       "cache_seconds": 3600,
       "quota": {
         "limit": 1000,
-        "used": 249,
-        "remaining": 751,
+        "used": 251,
+        "remaining": 749,
         "patron": false,
         "pro": false,
         "resets": "00:00 UTC"
@@ -15329,7 +15329,7 @@
     }
   },
   "545596260808": {
-    "collected_at": "2026-12-29T12:46:17.538812+00:00",
+    "collected_at": "2026-12-30T17:46:00.871201+00:00",
     "member_name": "AxUzLk",
     "data": {
       "ok": true,
@@ -15483,13 +15483,13 @@
         }
       ],
       "cached": true,
-      "age_seconds": 109334,
+      "age_seconds": 213720,
       "refreshing": false,
       "cache_seconds": 3600,
       "quota": {
         "limit": 1000,
-        "used": 269,
-        "remaining": 731,
+        "used": 271,
+        "remaining": 729,
         "patron": false,
         "pro": false,
         "resets": "00:00 UTC"
@@ -15497,7 +15497,7 @@
     }
   },
   "548065116616": {
-    "collected_at": "2026-12-29T12:46:17.538812+00:00",
+    "collected_at": "2026-12-30T17:46:00.871201+00:00",
     "member_name": "Снкретарь",
     "data": {
       "ok": true,
@@ -15723,13 +15723,13 @@
         }
       ],
       "cached": true,
-      "age_seconds": 44714,
+      "age_seconds": 149098,
       "refreshing": false,
       "cache_seconds": 3600,
       "quota": {
         "limit": 1000,
-        "used": 239,
-        "remaining": 761,
+        "used": 241,
+        "remaining": 759,
         "patron": false,
         "pro": false,
         "resets": "00:00 UTC"
@@ -15737,7 +15737,7 @@
     }
   },
   "550095225288": {
-    "collected_at": "2026-12-29T12:46:17.538812+00:00",
+    "collected_at": "2026-12-30T17:46:00.871201+00:00",
     "member_name": "tinamou",
     "data": {
       "ok": true,
@@ -15747,7 +15747,7 @@
       "squads": [
         {
           "squad": 1,
-          "power": 4812173,
+          "power": 4834769,
           "soldiers": 1519,
           "soldier_load": 1519,
           "heroes": [
@@ -15815,11 +15815,11 @@
             }
           ],
           "sid": 456,
-          "seen_at": 1798482278
+          "seen_at": 1798590099
         },
         {
           "squad": 2,
-          "power": 2588845,
+          "power": 2605033,
           "soldiers": 903,
           "soldier_load": 903,
           "heroes": [
@@ -15887,11 +15887,11 @@
             }
           ],
           "sid": 456,
-          "seen_at": 1798547085
+          "seen_at": 1798633508
         },
         {
           "squad": 3,
-          "power": 2124926,
+          "power": 2150744,
           "soldiers": 704,
           "soldier_load": 704,
           "heroes": [
@@ -15959,17 +15959,17 @@
             }
           ],
           "sid": 456,
-          "seen_at": 1798525495
+          "seen_at": 1798633503
         }
       ],
       "cached": true,
-      "age_seconds": 1316,
+      "age_seconds": 19278,
       "refreshing": false,
       "cache_seconds": 3600,
       "quota": {
         "limit": 1000,
-        "used": 262,
-        "remaining": 738,
+        "used": 264,
+        "remaining": 736,
         "patron": false,
         "pro": false,
         "resets": "00:00 UTC"
@@ -15977,7 +15977,7 @@
     }
   },
   "548393304520": {
-    "collected_at": "2026-12-29T12:46:17.538812+00:00",
+    "collected_at": "2026-12-30T17:46:00.871201+00:00",
     "member_name": "PrizrakLip",
     "data": {
       "ok": true,
@@ -16203,13 +16203,13 @@
         }
       ],
       "cached": true,
-      "age_seconds": 1315,
+      "age_seconds": 105700,
       "refreshing": false,
       "cache_seconds": 3600,
       "quota": {
         "limit": 1000,
-        "used": 260,
-        "remaining": 740,
+        "used": 262,
+        "remaining": 738,
         "patron": false,
         "pro": false,
         "resets": "00:00 UTC"
@@ -16217,7 +16217,7 @@
     }
   },
   "545470833096": {
-    "collected_at": "2026-12-29T12:46:17.538812+00:00",
+    "collected_at": "2026-12-30T17:46:00.871201+00:00",
     "member_name": "YoursCat",
     "data": {
       "ok": true,
@@ -16227,13 +16227,13 @@
       "squads": [
         {
           "squad": 1,
-          "power": 3582422,
-          "soldiers": 1402,
-          "soldier_load": 1402,
+          "power": 3731583,
+          "soldiers": 1458,
+          "soldier_load": 1458,
           "heroes": [
             {
               "id": 10007,
-              "lv": 95,
+              "lv": 100,
               "star": 33,
               "q": 5,
               "awaken": 0,
@@ -16244,7 +16244,7 @@
             },
             {
               "id": 30001,
-              "lv": 55,
+              "lv": 59,
               "star": 20,
               "q": 4,
               "awaken": 0,
@@ -16266,7 +16266,7 @@
             },
             {
               "id": 30003,
-              "lv": 88,
+              "lv": 90,
               "star": 41,
               "q": 4,
               "awaken": 0,
@@ -16277,7 +16277,7 @@
             },
             {
               "id": 10006,
-              "lv": 75,
+              "lv": 77,
               "star": 40,
               "q": 4,
               "awaken": 0,
@@ -16291,17 +16291,17 @@
             {
               "id": 1007,
               "tier": 7,
-              "n": 1402
+              "n": 1458
             }
           ],
           "sid": 456,
-          "seen_at": 1798374090
+          "seen_at": 1798568612
         },
         {
           "squad": 2,
-          "power": 1426074,
-          "soldiers": 559,
-          "soldier_load": 559,
+          "power": 1477565,
+          "soldiers": 571,
+          "soldier_load": 571,
           "heroes": [
             {
               "id": 10008,
@@ -16363,17 +16363,17 @@
             {
               "id": 1007,
               "tier": 7,
-              "n": 559
+              "n": 571
             }
           ],
           "sid": 456,
-          "seen_at": 1798374090
+          "seen_at": 1798568612
         },
         {
           "squad": 3,
-          "power": 1243930,
-          "soldiers": 561,
-          "soldier_load": 561,
+          "power": 1295420,
+          "soldiers": 573,
+          "soldier_load": 573,
           "heroes": [
             {
               "id": 50006,
@@ -16435,21 +16435,21 @@
             {
               "id": 1007,
               "tier": 7,
-              "n": 561
+              "n": 573
             }
           ],
           "sid": 456,
-          "seen_at": 1798374090
+          "seen_at": 1798568613
         }
       ],
       "cached": true,
-      "age_seconds": 174318,
+      "age_seconds": 84181,
       "refreshing": false,
       "cache_seconds": 3600,
       "quota": {
         "limit": 1000,
-        "used": 279,
-        "remaining": 721,
+        "used": 281,
+        "remaining": 719,
         "patron": false,
         "pro": false,
         "resets": "00:00 UTC"
@@ -16457,7 +16457,7 @@
     }
   },
   "545939096008": {
-    "collected_at": "2026-12-29T12:46:17.538812+00:00",
+    "collected_at": "2026-12-30T17:46:00.871201+00:00",
     "member_name": "Двухбородый",
     "data": {
       "ok": true,
@@ -16683,13 +16683,13 @@
         }
       ],
       "cached": true,
-      "age_seconds": 66113,
+      "age_seconds": 170499,
       "refreshing": false,
       "cache_seconds": 3600,
       "quota": {
         "limit": 1000,
-        "used": 265,
-        "remaining": 735,
+        "used": 267,
+        "remaining": 733,
         "patron": false,
         "pro": false,
         "resets": "00:00 UTC"
@@ -16697,7 +16697,7 @@
     }
   },
   "545881571784": {
-    "collected_at": "2026-12-29T12:46:17.538812+00:00",
+    "collected_at": "2026-12-30T17:46:00.871201+00:00",
     "member_name": "Milikin",
     "data": {
       "ok": true,
@@ -16851,13 +16851,13 @@
         }
       ],
       "cached": true,
-      "age_seconds": 455086,
+      "age_seconds": 559472,
       "refreshing": false,
       "cache_seconds": 3600,
       "quota": {
         "limit": 1000,
-        "used": 264,
-        "remaining": 736,
+        "used": 266,
+        "remaining": 734,
         "patron": false,
         "pro": false,
         "resets": "00:00 UTC"
@@ -16865,7 +16865,7 @@
     }
   },
   "545581597128": {
-    "collected_at": "2026-12-29T12:46:17.538812+00:00",
+    "collected_at": "2026-12-30T17:46:00.871201+00:00",
     "member_name": "UchihaWarlord",
     "data": {
       "ok": true,
@@ -17091,13 +17091,13 @@
         }
       ],
       "cached": true,
-      "age_seconds": 22902,
+      "age_seconds": 127288,
       "refreshing": false,
       "cache_seconds": 3600,
       "quota": {
         "limit": 1000,
-        "used": 263,
-        "remaining": 737,
+        "used": 265,
+        "remaining": 735,
         "patron": false,
         "pro": false,
         "resets": "00:00 UTC"
@@ -17105,7 +17105,7 @@
     }
   },
   "545590092232": {
-    "collected_at": "2026-12-29T12:46:17.538812+00:00",
+    "collected_at": "2026-12-30T17:46:00.871201+00:00",
     "member_name": "ДокторДанил",
     "data": {
       "ok": true,
@@ -17331,13 +17331,13 @@
         }
       ],
       "cached": true,
-      "age_seconds": 131281,
+      "age_seconds": 235667,
       "refreshing": false,
       "cache_seconds": 3600,
       "quota": {
         "limit": 1000,
-        "used": 274,
-        "remaining": 726,
+        "used": 276,
+        "remaining": 724,
         "patron": false,
         "pro": false,
         "resets": "00:00 UTC"
@@ -17345,7 +17345,7 @@
     }
   },
   "545592820168": {
-    "collected_at": "2026-12-29T12:46:17.538812+00:00",
+    "collected_at": "2026-12-30T17:46:00.871201+00:00",
     "member_name": "sibb",
     "data": {
       "ok": true,
@@ -17427,9 +17427,9 @@
         },
         {
           "squad": 2,
-          "power": 2639036,
-          "soldiers": 1025,
-          "soldier_load": 1025,
+          "power": 2788830,
+          "soldiers": 1049,
+          "soldier_load": 1049,
           "heroes": [
             {
               "id": 30001,
@@ -17444,7 +17444,7 @@
             },
             {
               "id": 20006,
-              "lv": 53,
+              "lv": 55,
               "star": 19,
               "q": 4,
               "awaken": 0,
@@ -17455,7 +17455,7 @@
             },
             {
               "id": 50006,
-              "lv": 91,
+              "lv": 95,
               "star": 10,
               "q": 5,
               "awaken": 0,
@@ -17466,7 +17466,7 @@
             },
             {
               "id": 40010,
-              "lv": 52,
+              "lv": 55,
               "star": 18,
               "q": 4,
               "awaken": 0,
@@ -17491,17 +17491,17 @@
             {
               "id": 1007,
               "tier": 7,
-              "n": 1025
+              "n": 1049
             }
           ],
           "sid": 456,
-          "seen_at": 1798503679
+          "seen_at": 1798611927
         },
         {
           "squad": 3,
-          "power": 2046339,
-          "soldiers": 766,
-          "soldier_load": 766,
+          "power": 2175584,
+          "soldiers": 790,
+          "soldier_load": 790,
           "heroes": [
             {
               "id": 40001,
@@ -17563,21 +17563,21 @@
             {
               "id": 1007,
               "tier": 7,
-              "n": 766
+              "n": 790
             }
           ],
           "sid": 456,
-          "seen_at": 1798503679
+          "seen_at": 1798611927
         }
       ],
       "cached": true,
-      "age_seconds": 44728,
+      "age_seconds": 40866,
       "refreshing": false,
       "cache_seconds": 3600,
       "quota": {
         "limit": 1000,
-        "used": 277,
-        "remaining": 723,
+        "used": 279,
+        "remaining": 721,
         "patron": false,
         "pro": false,
         "resets": "00:00 UTC"
@@ -17585,7 +17585,7 @@
     }
   },
   "546303959496": {
-    "collected_at": "2026-12-29T12:46:17.538812+00:00",
+    "collected_at": "2026-12-30T17:46:00.871201+00:00",
     "member_name": "ОЛЬГАТ",
     "data": {
       "ok": true,
@@ -17595,13 +17595,13 @@
       "squads": [
         {
           "squad": 1,
-          "power": 4398073,
-          "soldiers": 1561,
-          "soldier_load": 1561,
+          "power": 4545517,
+          "soldiers": 1577,
+          "soldier_load": 1577,
           "heroes": [
             {
               "id": 10007,
-              "lv": 100,
+              "lv": 102,
               "star": 37,
               "q": 5,
               "awaken": 0,
@@ -17612,8 +17612,8 @@
             },
             {
               "id": 30001,
-              "lv": 92,
-              "star": 32,
+              "lv": 93,
+              "star": 34,
               "q": 4,
               "awaken": 0,
               "honor": 0,
@@ -17623,8 +17623,8 @@
             },
             {
               "id": 10006,
-              "lv": 91,
-              "star": 40,
+              "lv": 93,
+              "star": 41,
               "q": 4,
               "awaken": 0,
               "honor": 0,
@@ -17634,8 +17634,8 @@
             },
             {
               "id": 30006,
-              "lv": 103,
-              "star": 31,
+              "lv": 105,
+              "star": 32,
               "q": 5,
               "awaken": 0,
               "honor": 0,
@@ -17645,8 +17645,8 @@
             },
             {
               "id": 30003,
-              "lv": 92,
-              "star": 39,
+              "lv": 93,
+              "star": 41,
               "q": 4,
               "awaken": 0,
               "honor": 0,
@@ -17659,22 +17659,22 @@
             {
               "id": 1007,
               "tier": 7,
-              "n": 1561
+              "n": 1577
             }
           ],
           "sid": 456,
-          "seen_at": 1798547083
+          "seen_at": 1798633508
         },
         {
           "squad": 2,
-          "power": 2463365,
-          "soldiers": 1103,
-          "soldier_load": 1103,
+          "power": 2671768,
+          "soldiers": 1119,
+          "soldier_load": 1119,
           "heroes": [
             {
               "id": 20009,
-              "lv": 60,
-              "star": 3,
+              "lv": 61,
+              "star": 7,
               "q": 4,
               "awaken": 0,
               "honor": 0,
@@ -17685,7 +17685,7 @@
             {
               "id": 10005,
               "lv": 54,
-              "star": 16,
+              "star": 17,
               "q": 4,
               "awaken": 0,
               "honor": 0,
@@ -17695,8 +17695,8 @@
             },
             {
               "id": 50004,
-              "lv": 77,
-              "star": 26,
+              "lv": 82,
+              "star": 27,
               "q": 5,
               "awaken": 0,
               "honor": 0,
@@ -17706,7 +17706,7 @@
             },
             {
               "id": 20006,
-              "lv": 50,
+              "lv": 51,
               "star": 19,
               "q": 4,
               "awaken": 0,
@@ -17717,8 +17717,8 @@
             },
             {
               "id": 50006,
-              "lv": 71,
-              "star": 16,
+              "lv": 72,
+              "star": 17,
               "q": 5,
               "awaken": 0,
               "honor": 0,
@@ -17731,17 +17731,17 @@
             {
               "id": 1007,
               "tier": 7,
-              "n": 1103
+              "n": 1119
             }
           ],
           "sid": 456,
-          "seen_at": 1798482289
+          "seen_at": 1798633508
         },
         {
           "squad": 3,
-          "power": 1934731,
-          "soldiers": 959,
-          "soldier_load": 959,
+          "power": 2127431,
+          "soldiers": 967,
+          "soldier_load": 967,
           "heroes": [
             {
               "id": 40002,
@@ -17767,8 +17767,8 @@
             },
             {
               "id": 30004,
-              "lv": 50,
-              "star": 14,
+              "lv": 51,
+              "star": 16,
               "q": 4,
               "awaken": 0,
               "honor": 0,
@@ -17803,21 +17803,21 @@
             {
               "id": 1007,
               "tier": 7,
-              "n": 959
+              "n": 967
             }
           ],
           "sid": 456,
-          "seen_at": 1798395594
+          "seen_at": 1798633508
         }
       ],
       "cached": true,
-      "age_seconds": 1310,
+      "age_seconds": 19270,
       "refreshing": false,
       "cache_seconds": 3600,
       "quota": {
         "limit": 1000,
-        "used": 245,
-        "remaining": 755,
+        "used": 247,
+        "remaining": 753,
         "patron": false,
         "pro": false,
         "resets": "00:00 UTC"
@@ -17825,7 +17825,7 @@
     }
   },
   "552148402632": {
-    "collected_at": "2026-12-29T12:46:17.538812+00:00",
+    "collected_at": "2026-12-30T17:46:00.871201+00:00",
     "member_name": "Пациенть",
     "data": {
       "ok": true,
@@ -17907,13 +17907,13 @@
         },
         {
           "squad": 2,
-          "power": 1901575,
-          "soldiers": 886,
-          "soldier_load": 886,
+          "power": 2029673,
+          "soldiers": 914,
+          "soldier_load": 914,
           "heroes": [
             {
               "id": 20006,
-              "lv": 20,
+              "lv": 21,
               "star": 17,
               "q": 4,
               "awaken": 0,
@@ -17935,8 +17935,8 @@
             },
             {
               "id": 20009,
-              "lv": 77,
-              "star": 15,
+              "lv": 84,
+              "star": 17,
               "q": 4,
               "awaken": 0,
               "honor": 0,
@@ -17958,7 +17958,7 @@
             {
               "id": 40002,
               "lv": 15,
-              "star": 26,
+              "star": 27,
               "q": 3,
               "awaken": 0,
               "honor": 0,
@@ -17971,22 +17971,22 @@
             {
               "id": 1007,
               "tier": 7,
-              "n": 886
+              "n": 914
             }
           ],
           "sid": 456,
-          "seen_at": 1798503678
+          "seen_at": 1798633503
         },
         {
           "squad": 3,
-          "power": 1388427,
-          "soldiers": 540,
-          "soldier_load": 540,
+          "power": 1471769,
+          "soldiers": 544,
+          "soldier_load": 544,
           "heroes": [
             {
               "id": 30007,
               "lv": 1,
-              "star": 7,
+              "star": 10,
               "q": 4,
               "awaken": 0,
               "honor": 0,
@@ -18019,7 +18019,7 @@
             {
               "id": 30004,
               "lv": 35,
-              "star": 16,
+              "star": 17,
               "q": 4,
               "awaken": 0,
               "honor": 0,
@@ -18029,8 +18029,8 @@
             },
             {
               "id": 30005,
-              "lv": 16,
-              "star": 7,
+              "lv": 18,
+              "star": 9,
               "q": 4,
               "awaken": 0,
               "honor": 0,
@@ -18043,21 +18043,21 @@
             {
               "id": 1007,
               "tier": 7,
-              "n": 540
+              "n": 544
             }
           ],
           "sid": 456,
-          "seen_at": 1798503677
+          "seen_at": 1798633508
         }
       ],
       "cached": true,
-      "age_seconds": 1322,
+      "age_seconds": 19286,
       "refreshing": false,
       "cache_seconds": 3600,
       "quota": {
         "limit": 1000,
-        "used": 278,
-        "remaining": 722,
+        "used": 280,
+        "remaining": 720,
         "patron": false,
         "pro": false,
         "resets": "00:00 UTC"
@@ -18065,7 +18065,7 @@
     }
   },
   "548297654728": {
-    "collected_at": "2026-12-29T12:46:17.538812+00:00",
+    "collected_at": "2026-12-30T17:46:00.871201+00:00",
     "member_name": "ДокиСолнышко",
     "data": {
       "ok": true,
@@ -18075,13 +18075,13 @@
       "squads": [
         {
           "squad": 1,
-          "power": 4635815,
-          "soldiers": 1572,
-          "soldier_load": 1572,
+          "power": 4660162,
+          "soldiers": 1578,
+          "soldier_load": 1578,
           "heroes": [
             {
               "id": 10007,
-              "lv": 106,
+              "lv": 107,
               "star": 34,
               "q": 5,
               "awaken": 0,
@@ -18092,7 +18092,7 @@
             },
             {
               "id": 30001,
-              "lv": 88,
+              "lv": 89,
               "star": 25,
               "q": 4,
               "awaken": 0,
@@ -18103,7 +18103,7 @@
             },
             {
               "id": 30006,
-              "lv": 109,
+              "lv": 110,
               "star": 35,
               "q": 5,
               "awaken": 0,
@@ -18139,11 +18139,11 @@
             {
               "id": 1007,
               "tier": 7,
-              "n": 1572
+              "n": 1578
             }
           ],
           "sid": 456,
-          "seen_at": 1798525499
+          "seen_at": 1798590100
         },
         {
           "squad": 2,
@@ -18215,7 +18215,7 @@
             }
           ],
           "sid": 456,
-          "seen_at": 1798547083
+          "seen_at": 1798590098
         },
         {
           "squad": 3,
@@ -18291,13 +18291,13 @@
         }
       ],
       "cached": true,
-      "age_seconds": 1332,
+      "age_seconds": 62704,
       "refreshing": false,
       "cache_seconds": 3600,
       "quota": {
         "limit": 1000,
-        "used": 301,
-        "remaining": 699,
+        "used": 303,
+        "remaining": 697,
         "patron": false,
         "pro": false,
         "resets": "00:00 UTC"
@@ -18305,7 +18305,7 @@
     }
   },
   "545950515656": {
-    "collected_at": "2026-12-29T12:46:17.538812+00:00",
+    "collected_at": "2026-12-30T17:46:00.871201+00:00",
     "member_name": "JovanKar",
     "data": {
       "ok": true,
@@ -18459,13 +18459,13 @@
         }
       ],
       "cached": true,
-      "age_seconds": 498352,
+      "age_seconds": 602737,
       "refreshing": false,
       "cache_seconds": 3600,
       "quota": {
         "limit": 1000,
-        "used": 258,
-        "remaining": 742,
+        "used": 260,
+        "remaining": 740,
         "patron": false,
         "pro": false,
         "resets": "00:00 UTC"
@@ -18473,7 +18473,7 @@
     }
   },
   "548293419464": {
-    "collected_at": "2026-12-29T12:46:17.538812+00:00",
+    "collected_at": "2026-12-30T17:46:00.871201+00:00",
     "member_name": "Diesel°pala4",
     "data": {
       "ok": true,
@@ -18699,13 +18699,13 @@
         }
       ],
       "cached": true,
-      "age_seconds": 66118,
+      "age_seconds": 170504,
       "refreshing": false,
       "cache_seconds": 3600,
       "quota": {
         "limit": 1000,
-        "used": 273,
-        "remaining": 727,
+        "used": 275,
+        "remaining": 725,
         "patron": false,
         "pro": false,
         "resets": "00:00 UTC"
@@ -18713,7 +18713,7 @@
     }
   },
   "548013957576": {
-    "collected_at": "2026-12-29T12:46:17.538812+00:00",
+    "collected_at": "2026-12-30T17:46:00.871201+00:00",
     "member_name": "Cancorde",
     "data": {
       "ok": true,
@@ -18795,7 +18795,7 @@
         },
         {
           "squad": 2,
-          "power": 1814491,
+          "power": 1816856,
           "soldiers": 928,
           "soldier_load": 928,
           "heroes": [
@@ -18863,11 +18863,11 @@
             }
           ],
           "sid": 456,
-          "seen_at": 1798482289
+          "seen_at": 1798633508
         },
         {
           "squad": 3,
-          "power": 1515177,
+          "power": 1517542,
           "soldiers": 844,
           "soldier_load": 844,
           "heroes": [
@@ -18935,17 +18935,17 @@
             }
           ],
           "sid": 456,
-          "seen_at": 1798482286
+          "seen_at": 1798633508
         }
       ],
       "cached": true,
-      "age_seconds": 44731,
+      "age_seconds": 19289,
       "refreshing": false,
       "cache_seconds": 3600,
       "quota": {
         "limit": 1000,
-        "used": 284,
-        "remaining": 716,
+        "used": 286,
+        "remaining": 714,
         "patron": false,
         "pro": false,
         "resets": "00:00 UTC"
@@ -18953,7 +18953,7 @@
     }
   },
   "548719313352": {
-    "collected_at": "2026-12-29T12:46:17.538812+00:00",
+    "collected_at": "2026-12-30T17:46:00.871201+00:00",
     "member_name": "Afrinka",
     "data": {
       "ok": true,
@@ -19035,42 +19035,42 @@
         },
         {
           "squad": 2,
-          "power": 1875520,
-          "soldiers": 1133,
-          "soldier_load": 1133,
+          "power": 2056895,
+          "soldiers": 1150,
+          "soldier_load": 1150,
           "heroes": [
             {
               "id": 30007,
               "lv": 70,
-              "star": 10,
+              "star": 12,
               "q": 4,
               "awaken": 0,
               "honor": 0,
               "ue": -1,
-              "tier": 6,
+              "tier": 7,
               "name": "Hastar"
             },
             {
               "id": 10005,
               "lv": 80,
-              "star": 17,
+              "star": 20,
               "q": 4,
               "awaken": 0,
               "honor": 0,
               "ue": -1,
-              "tier": 6,
+              "tier": 7,
               "name": "Kesso"
             },
             {
-              "id": 20009,
-              "lv": 66,
-              "star": 9,
+              "id": 10008,
+              "lv": 65,
+              "star": 24,
               "q": 4,
               "awaken": 0,
               "honor": 0,
               "ue": -1,
-              "tier": 6,
-              "name": "Sivir"
+              "tier": 7,
+              "name": "Lucius"
             },
             {
               "id": 20005,
@@ -19080,8 +19080,52 @@
               "awaken": 0,
               "honor": 0,
               "ue": -1,
-              "tier": 6,
+              "tier": 7,
               "name": "Stellar"
+            },
+            {
+              "id": 40010,
+              "lv": 70,
+              "star": 17,
+              "q": 4,
+              "awaken": 0,
+              "honor": 0,
+              "ue": -1,
+              "tier": 7,
+              "name": "Ash"
+            }
+          ],
+          "troops": [
+            {
+              "id": 1007,
+              "tier": 7,
+              "n": 242
+            },
+            {
+              "id": 1006,
+              "tier": 6,
+              "n": 908
+            }
+          ],
+          "sid": 456,
+          "seen_at": 1798590099
+        },
+        {
+          "squad": 3,
+          "power": 1671607,
+          "soldiers": 890,
+          "soldier_load": 890,
+          "heroes": [
+            {
+              "id": 20009,
+              "lv": 66,
+              "star": 9,
+              "q": 4,
+              "awaken": 0,
+              "honor": 0,
+              "ue": -1,
+              "tier": 7,
+              "name": "Sivir"
             },
             {
               "id": 20006,
@@ -19091,29 +19135,62 @@
               "awaken": 0,
               "honor": 0,
               "ue": -1,
-              "tier": 6,
+              "tier": 7,
               "name": "Griffith"
+            },
+            {
+              "id": 30004,
+              "lv": 65,
+              "star": 7,
+              "q": 4,
+              "awaken": 0,
+              "honor": 0,
+              "ue": -1,
+              "tier": 7,
+              "name": "Grenwald"
+            },
+            {
+              "id": 30005,
+              "lv": 1,
+              "star": 0,
+              "q": 4,
+              "awaken": 0,
+              "honor": 0,
+              "ue": -1,
+              "tier": 7,
+              "name": "Bestar"
+            },
+            {
+              "id": 40002,
+              "lv": 25,
+              "star": 15,
+              "q": 3,
+              "awaken": 0,
+              "honor": 0,
+              "ue": -1,
+              "tier": 7,
+              "name": "William"
             }
           ],
           "troops": [
             {
-              "id": 1006,
-              "tier": 6,
-              "n": 1133
+              "id": 1007,
+              "tier": 7,
+              "n": 890
             }
           ],
           "sid": 456,
-          "seen_at": 1798157431
+          "seen_at": 1798590099
         }
       ],
       "cached": true,
-      "age_seconds": 390981,
+      "age_seconds": 62699,
       "refreshing": false,
       "cache_seconds": 3600,
       "quota": {
         "limit": 1000,
-        "used": 288,
-        "remaining": 712,
+        "used": 290,
+        "remaining": 710,
         "patron": false,
         "pro": false,
         "resets": "00:00 UTC"
@@ -19121,7 +19198,7 @@
     }
   },
   "546083185096": {
-    "collected_at": "2026-12-29T12:46:17.538812+00:00",
+    "collected_at": "2026-12-30T17:46:00.871201+00:00",
     "member_name": "Atlantica68rus",
     "data": {
       "ok": true,
@@ -19203,9 +19280,9 @@
         },
         {
           "squad": 2,
-          "power": 1920794,
-          "soldiers": 894,
-          "soldier_load": 894,
+          "power": 1952316,
+          "soldiers": 909,
+          "soldier_load": 909,
           "heroes": [
             {
               "id": 30004,
@@ -19267,11 +19344,11 @@
             {
               "id": 1007,
               "tier": 7,
-              "n": 894
+              "n": 909
             }
           ],
           "sid": 456,
-          "seen_at": 1798309229
+          "seen_at": 1798568610
         },
         {
           "squad": 3,
@@ -19347,13 +19424,13 @@
         }
       ],
       "cached": true,
-      "age_seconds": 1319,
+      "age_seconds": 84181,
       "refreshing": false,
       "cache_seconds": 3600,
       "quota": {
         "limit": 1000,
-        "used": 271,
-        "remaining": 729,
+        "used": 273,
+        "remaining": 727,
         "patron": false,
         "pro": false,
         "resets": "00:00 UTC"
@@ -19361,7 +19438,7 @@
     }
   },
   "550941622728": {
-    "collected_at": "2026-12-29T12:46:17.538812+00:00",
+    "collected_at": "2026-12-30T17:46:00.871201+00:00",
     "member_name": "E60",
     "data": {
       "ok": true,
@@ -19371,13 +19448,13 @@
       "squads": [
         {
           "squad": 1,
-          "power": 3865097,
-          "soldiers": 1479,
-          "soldier_load": 1479,
+          "power": 4169313,
+          "soldiers": 1516,
+          "soldier_load": 1516,
           "heroes": [
             {
               "id": 10007,
-              "lv": 97,
+              "lv": 99,
               "star": 34,
               "q": 5,
               "awaken": 0,
@@ -19388,7 +19465,7 @@
             },
             {
               "id": 30001,
-              "lv": 89,
+              "lv": 90,
               "star": 31,
               "q": 4,
               "awaken": 0,
@@ -19410,7 +19487,7 @@
             },
             {
               "id": 30003,
-              "lv": 81,
+              "lv": 88,
               "star": 37,
               "q": 4,
               "awaken": 0,
@@ -19421,7 +19498,7 @@
             },
             {
               "id": 10006,
-              "lv": 80,
+              "lv": 81,
               "star": 40,
               "q": 4,
               "awaken": 0,
@@ -19435,11 +19512,11 @@
             {
               "id": 1007,
               "tier": 7,
-              "n": 1479
+              "n": 1516
             }
           ],
           "sid": 456,
-          "seen_at": 1798417125
+          "seen_at": 1798633508
         },
         {
           "squad": 2,
@@ -19587,13 +19664,13 @@
         }
       ],
       "cached": true,
-      "age_seconds": 66120,
+      "age_seconds": 19288,
       "refreshing": false,
       "cache_seconds": 3600,
       "quota": {
         "limit": 1000,
-        "used": 283,
-        "remaining": 717,
+        "used": 285,
+        "remaining": 715,
         "patron": false,
         "pro": false,
         "resets": "00:00 UTC"
@@ -19601,7 +19678,7 @@
     }
   },
   "546388353480": {
-    "collected_at": "2026-12-29T12:46:17.538812+00:00",
+    "collected_at": "2026-12-30T17:46:00.871201+00:00",
     "member_name": "4AGE4",
     "data": {
       "ok": true,
@@ -19755,13 +19832,13 @@
         }
       ],
       "cached": true,
-      "age_seconds": 66133,
+      "age_seconds": 170519,
       "refreshing": false,
       "cache_seconds": 3600,
       "quota": {
         "limit": 1000,
-        "used": 286,
-        "remaining": 714,
+        "used": 288,
+        "remaining": 712,
         "patron": false,
         "pro": false,
         "resets": "00:00 UTC"
@@ -19769,7 +19846,7 @@
     }
   },
   "549891056072": {
-    "collected_at": "2026-12-29T12:46:17.538812+00:00",
+    "collected_at": "2026-12-30T17:46:00.871201+00:00",
     "member_name": "SARALINA",
     "data": {
       "ok": true,
@@ -19923,13 +20000,13 @@
         }
       ],
       "cached": true,
-      "age_seconds": 152812,
+      "age_seconds": 257198,
       "refreshing": false,
       "cache_seconds": 3600,
       "quota": {
         "limit": 1000,
-        "used": 275,
-        "remaining": 725,
+        "used": 277,
+        "remaining": 723,
         "patron": false,
         "pro": false,
         "resets": "00:00 UTC"
@@ -19937,7 +20014,7 @@
     }
   },
   "548987101640": {
-    "collected_at": "2026-12-29T12:46:17.538812+00:00",
+    "collected_at": "2026-12-30T17:46:00.871201+00:00",
     "member_name": "d0ob",
     "data": {
       "ok": true,
@@ -20163,13 +20240,13 @@
         }
       ],
       "cached": true,
-      "age_seconds": 22903,
+      "age_seconds": 127289,
       "refreshing": false,
       "cache_seconds": 3600,
       "quota": {
         "limit": 1000,
-        "used": 266,
-        "remaining": 734,
+        "used": 268,
+        "remaining": 732,
         "patron": false,
         "pro": false,
         "resets": "00:00 UTC"
@@ -20177,7 +20254,7 @@
     }
   },
   "547919086024": {
-    "collected_at": "2026-12-29T12:46:17.538812+00:00",
+    "collected_at": "2026-12-30T17:46:00.871201+00:00",
     "member_name": "Boykusha",
     "data": {
       "ok": true,
@@ -20187,7 +20264,7 @@
       "squads": [
         {
           "squad": 1,
-          "power": 3444563,
+          "power": 3492095,
           "soldiers": 1362,
           "soldier_load": 1362,
           "heroes": [
@@ -20199,7 +20276,7 @@
               "awaken": 0,
               "honor": 0,
               "ue": -1,
-              "tier": 6,
+              "tier": 7,
               "name": "Arthur"
             },
             {
@@ -20210,7 +20287,7 @@
               "awaken": 0,
               "honor": 0,
               "ue": -1,
-              "tier": 6,
+              "tier": 7,
               "name": "Bella"
             },
             {
@@ -20221,7 +20298,7 @@
               "awaken": 0,
               "honor": 0,
               "ue": -1,
-              "tier": 6,
+              "tier": 7,
               "name": "Celia"
             },
             {
@@ -20232,7 +20309,7 @@
               "awaken": 0,
               "honor": 0,
               "ue": -1,
-              "tier": 6,
+              "tier": 7,
               "name": "Lucius"
             },
             {
@@ -20243,19 +20320,24 @@
               "awaken": 0,
               "honor": 0,
               "ue": -1,
-              "tier": 6,
+              "tier": 7,
               "name": "Claire"
             }
           ],
           "troops": [
             {
+              "id": 1007,
+              "tier": 7,
+              "n": 204
+            },
+            {
               "id": 1006,
               "tier": 6,
-              "n": 1362
+              "n": 1158
             }
           ],
           "sid": 456,
-          "seen_at": 1798525497
+          "seen_at": 1798568613
         },
         {
           "squad": 2,
@@ -20327,7 +20409,7 @@
             }
           ],
           "sid": 456,
-          "seen_at": 1798525499
+          "seen_at": 1798568612
         },
         {
           "squad": 3,
@@ -20399,17 +20481,17 @@
             }
           ],
           "sid": 456,
-          "seen_at": 1798525499
+          "seen_at": 1798568613
         }
       ],
       "cached": true,
-      "age_seconds": 22912,
+      "age_seconds": 84185,
       "refreshing": false,
       "cache_seconds": 3600,
       "quota": {
         "limit": 1000,
-        "used": 287,
-        "remaining": 713,
+        "used": 289,
+        "remaining": 711,
         "patron": false,
         "pro": false,
         "resets": "00:00 UTC"
@@ -20417,7 +20499,7 @@
     }
   },
   "547333267912": {
-    "collected_at": "2026-12-29T12:46:17.538812+00:00",
+    "collected_at": "2026-12-30T17:46:00.871201+00:00",
     "member_name": "Vasilisa26",
     "data": {
       "ok": true,
@@ -20643,13 +20725,13 @@
         }
       ],
       "cached": true,
-      "age_seconds": 66124,
+      "age_seconds": 170511,
       "refreshing": false,
       "cache_seconds": 3600,
       "quota": {
         "limit": 1000,
-        "used": 292,
-        "remaining": 708,
+        "used": 294,
+        "remaining": 706,
         "patron": false,
         "pro": false,
         "resets": "00:00 UTC"
@@ -20657,7 +20739,7 @@
     }
   },
   "549887492552": {
-    "collected_at": "2026-12-29T12:46:17.538812+00:00",
+    "collected_at": "2026-12-30T17:46:00.871201+00:00",
     "member_name": "д-рАйболит",
     "data": {
       "ok": true,
@@ -20667,13 +20749,13 @@
       "squads": [
         {
           "squad": 1,
-          "power": 3904495,
-          "soldiers": 1408,
-          "soldier_load": 1408,
+          "power": 4333045,
+          "soldiers": 1470,
+          "soldier_load": 1470,
           "heroes": [
             {
               "id": 10007,
-              "lv": 92,
+              "lv": 96,
               "star": 37,
               "q": 5,
               "awaken": 0,
@@ -20684,7 +20766,7 @@
             },
             {
               "id": 30001,
-              "lv": 87,
+              "lv": 90,
               "star": 30,
               "q": 4,
               "awaken": 0,
@@ -20695,7 +20777,7 @@
             },
             {
               "id": 30003,
-              "lv": 88,
+              "lv": 90,
               "star": 36,
               "q": 4,
               "awaken": 0,
@@ -20706,7 +20788,7 @@
             },
             {
               "id": 10006,
-              "lv": 86,
+              "lv": 90,
               "star": 40,
               "q": 4,
               "awaken": 0,
@@ -20731,17 +20813,17 @@
             {
               "id": 1007,
               "tier": 7,
-              "n": 1408
+              "n": 1470
             }
           ],
           "sid": 456,
-          "seen_at": 1798417124
+          "seen_at": 1798590097
         },
         {
           "squad": 2,
-          "power": 2276570,
-          "soldiers": 977,
-          "soldier_load": 977,
+          "power": 2327663,
+          "soldiers": 989,
+          "soldier_load": 989,
           "heroes": [
             {
               "id": 10005,
@@ -20803,17 +20885,17 @@
             {
               "id": 1007,
               "tier": 7,
-              "n": 977
+              "n": 989
             }
           ],
           "sid": 456,
-          "seen_at": 1798547085
+          "seen_at": 1798633496
         },
         {
           "squad": 3,
-          "power": 1798142,
-          "soldiers": 732,
-          "soldier_load": 732,
+          "power": 1848645,
+          "soldiers": 744,
+          "soldier_load": 744,
           "heroes": [
             {
               "id": 40001,
@@ -20875,21 +20957,21 @@
             {
               "id": 1007,
               "tier": 7,
-              "n": 732
+              "n": 744
             }
           ],
           "sid": 456,
-          "seen_at": 1798547083
+          "seen_at": 1798633494
         }
       ],
       "cached": true,
-      "age_seconds": 1324,
+      "age_seconds": 19299,
       "refreshing": false,
       "cache_seconds": 3600,
       "quota": {
         "limit": 1000,
-        "used": 281,
-        "remaining": 719,
+        "used": 283,
+        "remaining": 717,
         "patron": false,
         "pro": false,
         "resets": "00:00 UTC"
@@ -21065,7 +21147,7 @@
     }
   },
   "546141970888": {
-    "collected_at": "2026-12-29T12:46:17.538812+00:00",
+    "collected_at": "2026-12-30T17:46:00.871201+00:00",
     "member_name": "N1ro",
     "data": {
       "ok": true,
@@ -21075,14 +21157,14 @@
       "squads": [
         {
           "squad": 1,
-          "power": 3852440,
-          "soldiers": 1400,
-          "soldier_load": 1439,
+          "power": 4449766,
+          "soldiers": 1558,
+          "soldier_load": 1558,
           "heroes": [
             {
               "id": 10007,
-              "lv": 91,
-              "star": 36,
+              "lv": 107,
+              "star": 37,
               "q": 5,
               "awaken": 0,
               "honor": 0,
@@ -21092,7 +21174,7 @@
             },
             {
               "id": 30001,
-              "lv": 70,
+              "lv": 72,
               "star": 26,
               "q": 4,
               "awaken": 0,
@@ -21103,8 +21185,8 @@
             },
             {
               "id": 30006,
-              "lv": 105,
-              "star": 31,
+              "lv": 110,
+              "star": 35,
               "q": 5,
               "awaken": 0,
               "honor": 0,
@@ -21114,7 +21196,7 @@
             },
             {
               "id": 10006,
-              "lv": 96,
+              "lv": 110,
               "star": 45,
               "q": 4,
               "awaken": 0,
@@ -21126,7 +21208,7 @@
             {
               "id": 30003,
               "lv": 80,
-              "star": 36,
+              "star": 40,
               "q": 4,
               "awaken": 0,
               "honor": 0,
@@ -21139,15 +21221,15 @@
             {
               "id": 1007,
               "tier": 7,
-              "n": 1400
+              "n": 1558
             }
           ],
           "sid": 456,
-          "seen_at": 1797968813
+          "seen_at": 1798611927
         },
         {
           "squad": 2,
-          "power": 1544728,
+          "power": 1564149,
           "soldiers": 674,
           "soldier_load": 674,
           "heroes": [
@@ -21215,11 +21297,11 @@
             }
           ],
           "sid": 456,
-          "seen_at": 1798525495
+          "seen_at": 1798590098
         },
         {
           "squad": 3,
-          "power": 1445105,
+          "power": 1473379,
           "soldiers": 560,
           "soldier_load": 560,
           "heroes": [
@@ -21287,17 +21369,17 @@
             }
           ],
           "sid": 456,
-          "seen_at": 1798417124
+          "seen_at": 1798590099
         }
       ],
       "cached": true,
-      "age_seconds": 22919,
+      "age_seconds": 40874,
       "refreshing": false,
       "cache_seconds": 3600,
       "quota": {
         "limit": 1000,
-        "used": 293,
-        "remaining": 707,
+        "used": 295,
+        "remaining": 705,
         "patron": false,
         "pro": false,
         "resets": "00:00 UTC"
@@ -21305,7 +21387,7 @@
     }
   },
   "550380503496": {
-    "collected_at": "2026-12-29T12:46:17.538812+00:00",
+    "collected_at": "2026-12-30T17:46:00.871201+00:00",
     "member_name": "шурик1983",
     "data": {
       "ok": true,
@@ -21387,7 +21469,7 @@
         },
         {
           "squad": 2,
-          "power": 2485046,
+          "power": 2501341,
           "soldiers": 1196,
           "soldier_load": 1196,
           "heroes": [
@@ -21455,13 +21537,13 @@
             }
           ],
           "sid": 456,
-          "seen_at": 1798547085
+          "seen_at": 1798590099
         },
         {
           "squad": 3,
-          "power": 1690585,
-          "soldiers": 748,
-          "soldier_load": 748,
+          "power": 1704089,
+          "soldiers": 750,
+          "soldier_load": 750,
           "heroes": [
             {
               "id": 20005,
@@ -21487,7 +21569,7 @@
             },
             {
               "id": 40001,
-              "lv": 30,
+              "lv": 31,
               "star": 11,
               "q": 3,
               "awaken": 0,
@@ -21510,7 +21592,7 @@
             {
               "id": 30011,
               "lv": 1,
-              "star": 15,
+              "star": 16,
               "q": 3,
               "awaken": 0,
               "honor": 0,
@@ -21523,21 +21605,21 @@
             {
               "id": 1007,
               "tier": 7,
-              "n": 748
+              "n": 750
             }
           ],
           "sid": 456,
-          "seen_at": 1798547085
+          "seen_at": 1798590097
         }
       ],
       "cached": true,
-      "age_seconds": 1330,
+      "age_seconds": 62703,
       "refreshing": false,
       "cache_seconds": 3600,
       "quota": {
         "limit": 1000,
-        "used": 295,
-        "remaining": 705,
+        "used": 297,
+        "remaining": 703,
         "patron": false,
         "pro": false,
         "resets": "00:00 UTC"
@@ -21545,7 +21627,7 @@
     }
   },
   "545458233800": {
-    "collected_at": "2026-12-29T12:46:17.538812+00:00",
+    "collected_at": "2026-12-30T17:46:00.871201+00:00",
     "member_name": "Zim81",
     "data": {
       "ok": true,
@@ -21555,9 +21637,9 @@
       "squads": [
         {
           "squad": 1,
-          "power": 5111707,
-          "soldiers": 1579,
-          "soldier_load": 1579,
+          "power": 5124978,
+          "soldiers": 1581,
+          "soldier_load": 1581,
           "heroes": [
             {
               "id": 10007,
@@ -21572,7 +21654,7 @@
             },
             {
               "id": 30001,
-              "lv": 96,
+              "lv": 97,
               "star": 36,
               "q": 4,
               "awaken": 0,
@@ -21619,15 +21701,15 @@
             {
               "id": 1007,
               "tier": 7,
-              "n": 1579
+              "n": 1581
             }
           ],
           "sid": 456,
-          "seen_at": 1798525495
+          "seen_at": 1798633508
         },
         {
           "squad": 2,
-          "power": 2881400,
+          "power": 2888834,
           "soldiers": 1038,
           "soldier_load": 1038,
           "heroes": [
@@ -21695,11 +21777,11 @@
             }
           ],
           "sid": 456,
-          "seen_at": 1798525497
+          "seen_at": 1798633508
         },
         {
           "squad": 3,
-          "power": 1847221,
+          "power": 1854653,
           "soldiers": 555,
           "soldier_load": 555,
           "heroes": [
@@ -21767,17 +21849,17 @@
             }
           ],
           "sid": 456,
-          "seen_at": 1798547085
+          "seen_at": 1798633508
         }
       ],
       "cached": true,
-      "age_seconds": 1323,
+      "age_seconds": 19287,
       "refreshing": false,
       "cache_seconds": 3600,
       "quota": {
         "limit": 1000,
-        "used": 280,
-        "remaining": 720,
+        "used": 282,
+        "remaining": 718,
         "patron": false,
         "pro": false,
         "resets": "00:00 UTC"
@@ -21785,7 +21867,7 @@
     }
   },
   "545418084808": {
-    "collected_at": "2026-12-29T12:46:17.538812+00:00",
+    "collected_at": "2026-12-30T17:46:00.871201+00:00",
     "member_name": "Капусточка",
     "data": {
       "ok": true,
@@ -21829,7 +21911,7 @@
               "awaken": 0,
               "honor": 0,
               "ue": -1,
-              "tier": 7,
+              "tier": 0,
               "name": "Cynthia"
             },
             {
@@ -21851,7 +21933,7 @@
               "awaken": 0,
               "honor": 0,
               "ue": -1,
-              "tier": 7,
+              "tier": 0,
               "name": "Ash"
             }
           ],
@@ -21859,7 +21941,7 @@
             {
               "id": 1007,
               "tier": 7,
-              "n": 1440
+              "n": 1092
             }
           ],
           "sid": 456,
@@ -21867,9 +21949,9 @@
         },
         {
           "squad": 2,
-          "power": 2617145,
-          "soldiers": 1034,
-          "soldier_load": 1034,
+          "power": 2667831,
+          "soldiers": 1052,
+          "soldier_load": 1052,
           "heroes": [
             {
               "id": 30001,
@@ -21895,7 +21977,7 @@
             },
             {
               "id": 20006,
-              "lv": 60,
+              "lv": 69,
               "star": 11,
               "q": 4,
               "awaken": 0,
@@ -21931,17 +22013,17 @@
             {
               "id": 1007,
               "tier": 7,
-              "n": 1034
+              "n": 1052
             }
           ],
           "sid": 456,
-          "seen_at": 1798547083
+          "seen_at": 1798611927
         },
         {
           "squad": 3,
-          "power": 1799099,
-          "soldiers": 644,
-          "soldier_load": 644,
+          "power": 3105406,
+          "soldiers": 896,
+          "soldier_load": 896,
           "heroes": [
             {
               "id": 40001,
@@ -21977,26 +22059,26 @@
               "name": "Stellar"
             },
             {
-              "id": 40002,
-              "lv": 20,
-              "star": 9,
-              "q": 3,
-              "awaken": 0,
-              "honor": 0,
-              "ue": -1,
-              "tier": 7,
-              "name": "William"
-            },
-            {
-              "id": 10005,
-              "lv": 1,
-              "star": 8,
+              "id": 40010,
+              "lv": 100,
+              "star": 37,
               "q": 4,
               "awaken": 0,
               "honor": 0,
               "ue": -1,
-              "tier": 7,
-              "name": "Kesso"
+              "tier": 0,
+              "name": "Ash"
+            },
+            {
+              "id": 50006,
+              "lv": 105,
+              "star": 36,
+              "q": 5,
+              "awaken": 0,
+              "honor": 0,
+              "ue": -1,
+              "tier": 0,
+              "name": "Cynthia"
             }
           ],
           "troops": [
@@ -22007,17 +22089,17 @@
             }
           ],
           "sid": 456,
-          "seen_at": 1798547085
+          "seen_at": 1798590096
         }
       ],
       "cached": true,
-      "age_seconds": 1318,
+      "age_seconds": 40862,
       "refreshing": false,
       "cache_seconds": 3600,
       "quota": {
         "limit": 1000,
-        "used": 267,
-        "remaining": 733,
+        "used": 269,
+        "remaining": 731,
         "patron": false,
         "pro": false,
         "resets": "00:00 UTC"
@@ -22025,7 +22107,7 @@
     }
   },
   "547870065096": {
-    "collected_at": "2026-12-29T12:46:17.538812+00:00",
+    "collected_at": "2026-12-30T17:46:00.871201+00:00",
     "member_name": "Демонессса",
     "data": {
       "ok": true,
@@ -22035,13 +22117,13 @@
       "squads": [
         {
           "squad": 1,
-          "power": 3616275,
-          "soldiers": 1434,
-          "soldier_load": 1434,
+          "power": 2956644,
+          "soldiers": 1486,
+          "soldier_load": 1486,
           "heroes": [
             {
               "id": 10007,
-              "lv": 85,
+              "lv": 89,
               "star": 39,
               "q": 5,
               "awaken": 0,
@@ -22052,8 +22134,8 @@
             },
             {
               "id": 10006,
-              "lv": 85,
-              "star": 39,
+              "lv": 87,
+              "star": 40,
               "q": 4,
               "awaken": 0,
               "honor": 0,
@@ -22063,8 +22145,8 @@
             },
             {
               "id": 30003,
-              "lv": 95,
-              "star": 37,
+              "lv": 100,
+              "star": 38,
               "q": 4,
               "awaken": 0,
               "honor": 0,
@@ -22086,7 +22168,7 @@
             {
               "id": 30001,
               "lv": 82,
-              "star": 26,
+              "star": 30,
               "q": 4,
               "awaken": 0,
               "honor": 0,
@@ -22099,27 +22181,27 @@
             {
               "id": 1004,
               "tier": 4,
-              "n": 1451
+              "n": 1486
             }
           ],
           "sid": 456,
-          "seen_at": 1798330725
+          "seen_at": 1798590098
         },
         {
           "squad": 2,
-          "power": 2341714,
-          "soldiers": 881,
-          "soldier_load": 1109,
+          "power": 1770965,
+          "soldiers": 1119,
+          "soldier_load": 1119,
           "heroes": [
             {
               "id": 10008,
-              "lv": 78,
+              "lv": 80,
               "star": 30,
               "q": 4,
               "awaken": 0,
               "honor": 0,
               "ue": -1,
-              "tier": 4,
+              "tier": 7,
               "name": "Lucius"
             },
             {
@@ -22130,7 +22212,7 @@
               "awaken": 0,
               "honor": 0,
               "ue": -1,
-              "tier": 4,
+              "tier": 7,
               "name": "Griffith"
             },
             {
@@ -22141,7 +22223,7 @@
               "awaken": 0,
               "honor": 0,
               "ue": -1,
-              "tier": 4,
+              "tier": 7,
               "name": "Stellar"
             },
             {
@@ -22152,7 +22234,7 @@
               "awaken": 0,
               "honor": 0,
               "ue": -1,
-              "tier": 4,
+              "tier": 7,
               "name": "Kesso"
             },
             {
@@ -22163,25 +22245,30 @@
               "awaken": 0,
               "honor": 0,
               "ue": -1,
-              "tier": 4,
+              "tier": 7,
               "name": "Ash"
             }
           ],
           "troops": [
             {
+              "id": 1007,
+              "tier": 7,
+              "n": 151
+            },
+            {
               "id": 1004,
               "tier": 4,
-              "n": 1113
+              "n": 968
             }
           ],
           "sid": 456,
-          "seen_at": 1798374090
+          "seen_at": 1798633508
         },
         {
           "squad": 3,
-          "power": 1822201,
-          "soldiers": 910,
-          "soldier_load": 910,
+          "power": 1876083,
+          "soldiers": 929,
+          "soldier_load": 929,
           "heroes": [
             {
               "id": 30011,
@@ -22196,7 +22283,7 @@
             },
             {
               "id": 40002,
-              "lv": 33,
+              "lv": 35,
               "star": 20,
               "q": 3,
               "awaken": 0,
@@ -22218,8 +22305,8 @@
             },
             {
               "id": 30004,
-              "lv": 57,
-              "star": 15,
+              "lv": 60,
+              "star": 19,
               "q": 4,
               "awaken": 0,
               "honor": 0,
@@ -22243,21 +22330,21 @@
             {
               "id": 1007,
               "tier": 7,
-              "n": 910
+              "n": 929
             }
           ],
           "sid": 456,
-          "seen_at": 1798417125
+          "seen_at": 1798633508
         }
       ],
       "cached": true,
-      "age_seconds": 131293,
+      "age_seconds": 19297,
       "refreshing": false,
       "cache_seconds": 3600,
       "quota": {
         "limit": 1000,
-        "used": 303,
-        "remaining": 697,
+        "used": 305,
+        "remaining": 695,
         "patron": false,
         "pro": false,
         "resets": "00:00 UTC"
@@ -22265,7 +22352,7 @@
     }
   },
   "552256635336": {
-    "collected_at": "2026-12-29T12:46:17.538812+00:00",
+    "collected_at": "2026-12-30T17:46:00.871201+00:00",
     "member_name": "Dr•Dami",
     "data": {
       "ok": true,
@@ -22275,9 +22362,9 @@
       "squads": [
         {
           "squad": 1,
-          "power": 4445136,
-          "soldiers": 1496,
-          "soldier_load": 1496,
+          "power": 4502419,
+          "soldiers": 1530,
+          "soldier_load": 1530,
           "heroes": [
             {
               "id": 10007,
@@ -22292,7 +22379,7 @@
             },
             {
               "id": 30001,
-              "lv": 85,
+              "lv": 86,
               "star": 32,
               "q": 4,
               "awaken": 0,
@@ -22314,7 +22401,7 @@
             },
             {
               "id": 30003,
-              "lv": 86,
+              "lv": 87,
               "star": 39,
               "q": 4,
               "awaken": 0,
@@ -22339,17 +22426,17 @@
             {
               "id": 1007,
               "tier": 7,
-              "n": 1496
+              "n": 1530
             }
           ],
           "sid": 456,
-          "seen_at": 1798525495
+          "seen_at": 1798568610
         },
         {
           "squad": 2,
-          "power": 2759301,
-          "soldiers": 1097,
-          "soldier_load": 1097,
+          "power": 2778631,
+          "soldiers": 1112,
+          "soldier_load": 1112,
           "heroes": [
             {
               "id": 20006,
@@ -22411,11 +22498,11 @@
             {
               "id": 1007,
               "tier": 7,
-              "n": 1097
+              "n": 1112
             }
           ],
           "sid": 456,
-          "seen_at": 1798547085
+          "seen_at": 1798568610
         },
         {
           "squad": 3,
@@ -22483,7 +22570,7 @@
             {
               "id": 1007,
               "tier": 7,
-              "n": 904
+              "n": 928
             }
           ],
           "sid": 456,
@@ -22491,13 +22578,13 @@
         }
       ],
       "cached": true,
-      "age_seconds": 1328,
+      "age_seconds": 84189,
       "refreshing": false,
       "cache_seconds": 3600,
       "quota": {
         "limit": 1000,
-        "used": 290,
-        "remaining": 710,
+        "used": 292,
+        "remaining": 708,
         "patron": false,
         "pro": false,
         "resets": "00:00 UTC"
@@ -22505,7 +22592,7 @@
     }
   },
   "550965559752": {
-    "collected_at": "2026-12-29T12:46:17.538812+00:00",
+    "collected_at": "2026-12-30T17:46:00.871201+00:00",
     "member_name": "Dopl3r",
     "data": {
       "ok": true,
@@ -22659,13 +22746,13 @@
         }
       ],
       "cached": true,
-      "age_seconds": 1124491,
+      "age_seconds": 1228878,
       "refreshing": false,
       "cache_seconds": 3600,
       "quota": {
         "limit": 1000,
-        "used": 297,
-        "remaining": 703,
+        "used": 299,
+        "remaining": 701,
         "patron": false,
         "pro": false,
         "resets": "00:00 UTC"
@@ -22673,7 +22760,7 @@
     }
   },
   "547665355208": {
-    "collected_at": "2026-12-29T12:46:17.538812+00:00",
+    "collected_at": "2026-12-30T17:46:00.871201+00:00",
     "member_name": "DrDorodnov",
     "data": {
       "ok": true,
@@ -22755,7 +22842,7 @@
         },
         {
           "squad": 2,
-          "power": 1885615,
+          "power": 1902875,
           "soldiers": 984,
           "soldier_load": 984,
           "heroes": [
@@ -22823,17 +22910,17 @@
             }
           ],
           "sid": 456,
-          "seen_at": 1798547085
+          "seen_at": 1798568610
         }
       ],
       "cached": true,
-      "age_seconds": 1329,
+      "age_seconds": 84191,
       "refreshing": false,
       "cache_seconds": 3600,
       "quota": {
         "limit": 1000,
-        "used": 294,
-        "remaining": 706,
+        "used": 296,
+        "remaining": 704,
         "patron": false,
         "pro": false,
         "resets": "00:00 UTC"
@@ -22841,7 +22928,7 @@
     }
   },
   "545496613320": {
-    "collected_at": "2026-12-29T12:46:17.538812+00:00",
+    "collected_at": "2026-12-30T17:46:00.871201+00:00",
     "member_name": "KrohinDima",
     "data": {
       "ok": true,
@@ -22995,13 +23082,13 @@
         }
       ],
       "cached": true,
-      "age_seconds": 367113,
+      "age_seconds": 471501,
       "refreshing": false,
       "cache_seconds": 3600,
       "quota": {
         "limit": 1000,
-        "used": 306,
-        "remaining": 694,
+        "used": 308,
+        "remaining": 692,
         "patron": false,
         "pro": false,
         "resets": "00:00 UTC"
@@ -23009,7 +23096,7 @@
     }
   },
   "548025262536": {
-    "collected_at": "2026-12-29T12:46:17.538812+00:00",
+    "collected_at": "2026-12-30T17:46:00.871201+00:00",
     "member_name": "ВОТТАК",
     "data": {
       "ok": true,
@@ -23235,13 +23322,13 @@
         }
       ],
       "cached": true,
-      "age_seconds": 345391,
+      "age_seconds": 449777,
       "refreshing": false,
       "cache_seconds": 3600,
       "quota": {
         "limit": 1000,
-        "used": 270,
-        "remaining": 730,
+        "used": 272,
+        "remaining": 728,
         "patron": false,
         "pro": false,
         "resets": "00:00 UTC"
@@ -23249,7 +23336,7 @@
     }
   },
   "550158287304": {
-    "collected_at": "2026-12-29T12:46:17.538812+00:00",
+    "collected_at": "2026-12-30T17:46:00.871201+00:00",
     "member_name": "Мадмазелька",
     "data": {
       "ok": true,
@@ -23403,13 +23490,13 @@
         }
       ],
       "cached": true,
-      "age_seconds": 1167740,
+      "age_seconds": 1272127,
       "refreshing": false,
       "cache_seconds": 3600,
       "quota": {
         "limit": 1000,
-        "used": 285,
-        "remaining": 715,
+        "used": 287,
+        "remaining": 713,
         "patron": false,
         "pro": false,
         "resets": "00:00 UTC"
@@ -23417,7 +23504,7 @@
     }
   },
   "545964384712": {
-    "collected_at": "2026-12-29T12:46:17.538812+00:00",
+    "collected_at": "2026-12-30T17:46:00.871201+00:00",
     "member_name": "sprentrap",
     "data": {
       "ok": true,
@@ -23581,13 +23668,13 @@
         }
       ],
       "cached": true,
-      "age_seconds": 1966213,
+      "age_seconds": 2070601,
       "refreshing": false,
       "cache_seconds": 3600,
       "quota": {
         "limit": 1000,
-        "used": 308,
-        "remaining": 692,
+        "used": 311,
+        "remaining": 689,
         "patron": false,
         "pro": false,
         "resets": "00:00 UTC"
@@ -23763,7 +23850,7 @@
     }
   },
   "545543963080": {
-    "collected_at": "2026-12-29T12:46:17.538812+00:00",
+    "collected_at": "2026-12-30T17:46:00.871201+00:00",
     "member_name": "dayvi",
     "data": {
       "ok": true,
@@ -23773,14 +23860,14 @@
       "squads": [
         {
           "squad": 1,
-          "power": 3510607,
-          "soldiers": 1386,
-          "soldier_load": 1386,
+          "power": 3617480,
+          "soldiers": 1413,
+          "soldier_load": 1413,
           "heroes": [
             {
               "id": 10007,
               "lv": 100,
-              "star": 34,
+              "star": 35,
               "q": 5,
               "awaken": 0,
               "honor": 0,
@@ -23801,7 +23888,7 @@
             },
             {
               "id": 30003,
-              "lv": 78,
+              "lv": 79,
               "star": 35,
               "q": 4,
               "awaken": 0,
@@ -23812,7 +23899,7 @@
             },
             {
               "id": 30006,
-              "lv": 100,
+              "lv": 105,
               "star": 20,
               "q": 5,
               "awaken": 0,
@@ -23837,17 +23924,17 @@
             {
               "id": 1007,
               "tier": 7,
-              "n": 1386
+              "n": 1413
             }
           ],
           "sid": 456,
-          "seen_at": 1798503678
+          "seen_at": 1798590099
         },
         {
           "squad": 2,
-          "power": 1742572,
-          "soldiers": 859,
-          "soldier_load": 859,
+          "power": 1765909,
+          "soldiers": 862,
+          "soldier_load": 862,
           "heroes": [
             {
               "id": 30004,
@@ -23909,17 +23996,17 @@
             {
               "id": 1007,
               "tier": 7,
-              "n": 859
+              "n": 862
             }
           ],
           "sid": 456,
-          "seen_at": 1798503679
+          "seen_at": 1798590099
         },
         {
           "squad": 3,
-          "power": 1626261,
-          "soldiers": 765,
-          "soldier_load": 765,
+          "power": 1656226,
+          "soldiers": 774,
+          "soldier_load": 774,
           "heroes": [
             {
               "id": 30005,
@@ -23981,21 +24068,21 @@
             {
               "id": 1007,
               "tier": 7,
-              "n": 765
+              "n": 774
             }
           ],
           "sid": 456,
-          "seen_at": 1798503679
+          "seen_at": 1798590099
         }
       ],
       "cached": true,
-      "age_seconds": 44739,
+      "age_seconds": 62707,
       "refreshing": false,
       "cache_seconds": 3600,
       "quota": {
         "limit": 1000,
-        "used": 304,
-        "remaining": 696,
+        "used": 306,
+        "remaining": 694,
         "patron": false,
         "pro": false,
         "resets": "00:00 UTC"
@@ -24026,7 +24113,7 @@
     }
   },
   "546146771400": {
-    "collected_at": "2026-12-29T12:46:17.538812+00:00",
+    "collected_at": "2026-12-30T17:46:00.871201+00:00",
     "member_name": "Adelium",
     "data": {
       "ok": true,
@@ -24180,13 +24267,13 @@
         }
       ],
       "cached": true,
-      "age_seconds": 152822,
+      "age_seconds": 257209,
       "refreshing": false,
       "cache_seconds": 3600,
       "quota": {
         "limit": 1000,
-        "used": 298,
-        "remaining": 702,
+        "used": 300,
+        "remaining": 700,
         "patron": false,
         "pro": false,
         "resets": "00:00 UTC"
@@ -24194,7 +24281,7 @@
     }
   },
   "548733837768": {
-    "collected_at": "2026-12-29T12:46:17.538812+00:00",
+    "collected_at": "2026-12-30T17:46:00.871201+00:00",
     "member_name": "Kolya001",
     "data": {
       "ok": true,
@@ -24440,13 +24527,13 @@
         }
       ],
       "cached": true,
-      "age_seconds": 44737,
+      "age_seconds": 149124,
       "refreshing": false,
       "cache_seconds": 3600,
       "quota": {
         "limit": 1000,
-        "used": 300,
-        "remaining": 700,
+        "used": 302,
+        "remaining": 698,
         "patron": false,
         "pro": false,
         "resets": "00:00 UTC"
@@ -24454,7 +24541,7 @@
     }
   },
   "546348278216": {
-    "collected_at": "2026-12-29T12:46:17.538812+00:00",
+    "collected_at": "2026-12-30T17:46:00.871201+00:00",
     "member_name": "Atineya",
     "data": {
       "ok": true,
@@ -24680,13 +24767,13 @@
         }
       ],
       "cached": true,
-      "age_seconds": 260684,
+      "age_seconds": 365070,
       "refreshing": false,
       "cache_seconds": 3600,
       "quota": {
         "limit": 1000,
-        "used": 276,
-        "remaining": 724,
+        "used": 278,
+        "remaining": 722,
         "patron": false,
         "pro": false,
         "resets": "00:00 UTC"
@@ -24694,7 +24781,7 @@
     }
   },
   "547964395976": {
-    "collected_at": "2026-12-29T12:46:17.538812+00:00",
+    "collected_at": "2026-12-30T17:46:00.871201+00:00",
     "member_name": "Leon4915",
     "data": {
       "ok": true,
@@ -24848,13 +24935,13 @@
         }
       ],
       "cached": true,
-      "age_seconds": 66104,
+      "age_seconds": 170488,
       "refreshing": false,
       "cache_seconds": 3600,
       "quota": {
         "limit": 1000,
-        "used": 243,
-        "remaining": 757,
+        "used": 245,
+        "remaining": 755,
         "patron": false,
         "pro": false,
         "resets": "00:00 UTC"
@@ -24862,7 +24949,7 @@
     }
   },
   "545715216840": {
-    "collected_at": "2026-12-29T12:46:17.538812+00:00",
+    "collected_at": "2026-12-30T17:46:00.871201+00:00",
     "member_name": "TimePlay",
     "data": {
       "ok": true,
@@ -25025,13 +25112,13 @@
         }
       ],
       "cached": true,
-      "age_seconds": 455101,
+      "age_seconds": 559488,
       "refreshing": false,
       "cache_seconds": 3600,
       "quota": {
         "limit": 1000,
-        "used": 299,
-        "remaining": 701,
+        "used": 301,
+        "remaining": 699,
         "patron": false,
         "pro": false,
         "resets": "00:00 UTC"
@@ -25207,7 +25294,7 @@
     }
   },
   "548183073224": {
-    "collected_at": "2026-12-29T12:46:17.538812+00:00",
+    "collected_at": "2026-12-30T17:46:00.871201+00:00",
     "member_name": "Франкенштейн03",
     "data": {
       "ok": true,
@@ -25289,7 +25376,7 @@
         },
         {
           "squad": 2,
-          "power": 1762983,
+          "power": 1794894,
           "soldiers": 767,
           "soldier_load": 767,
           "heroes": [
@@ -25307,7 +25394,7 @@
             {
               "id": 40001,
               "lv": 25,
-              "star": 16,
+              "star": 20,
               "q": 3,
               "awaken": 0,
               "honor": 0,
@@ -25318,7 +25405,7 @@
             {
               "id": 30004,
               "lv": 46,
-              "star": 12,
+              "star": 13,
               "q": 4,
               "awaken": 0,
               "honor": 0,
@@ -25329,7 +25416,7 @@
             {
               "id": 40002,
               "lv": 22,
-              "star": 17,
+              "star": 20,
               "q": 3,
               "awaken": 0,
               "honor": 0,
@@ -25357,11 +25444,11 @@
             }
           ],
           "sid": 456,
-          "seen_at": 1798525498
+          "seen_at": 1798633503
         },
         {
           "squad": 3,
-          "power": 1344671,
+          "power": 1368760,
           "soldiers": 506,
           "soldier_load": 506,
           "heroes": [
@@ -25412,7 +25499,7 @@
             {
               "id": 20006,
               "lv": 2,
-              "star": 13,
+              "star": 15,
               "q": 4,
               "awaken": 0,
               "honor": 0,
@@ -25429,17 +25516,17 @@
             }
           ],
           "sid": 456,
-          "seen_at": 1798525498
+          "seen_at": 1798633503
         }
       ],
       "cached": true,
-      "age_seconds": 22917,
+      "age_seconds": 19299,
       "refreshing": false,
       "cache_seconds": 3600,
       "quota": {
         "limit": 1000,
-        "used": 296,
-        "remaining": 704,
+        "used": 298,
+        "remaining": 702,
         "patron": false,
         "pro": false,
         "resets": "00:00 UTC"
@@ -25447,7 +25534,7 @@
     }
   },
   "547460792776": {
-    "collected_at": "2026-12-29T12:46:17.538812+00:00",
+    "collected_at": "2026-12-30T17:46:00.871201+00:00",
     "member_name": "JULLY",
     "data": {
       "ok": true,
@@ -25673,13 +25760,13 @@
         }
       ],
       "cached": true,
-      "age_seconds": 66129,
+      "age_seconds": 170516,
       "refreshing": false,
       "cache_seconds": 3600,
       "quota": {
         "limit": 1000,
-        "used": 302,
-        "remaining": 698,
+        "used": 304,
+        "remaining": 696,
         "patron": false,
         "pro": false,
         "resets": "00:00 UTC"
@@ -25687,7 +25774,7 @@
     }
   },
   "546492375496": {
-    "collected_at": "2026-12-29T12:46:17.538812+00:00",
+    "collected_at": "2026-12-30T17:46:00.871201+00:00",
     "member_name": "DoctorTsuyu",
     "data": {
       "ok": true,
@@ -25841,13 +25928,13 @@
         }
       ],
       "cached": true,
-      "age_seconds": 260690,
+      "age_seconds": 365077,
       "refreshing": false,
       "cache_seconds": 3600,
       "quota": {
         "limit": 1000,
-        "used": 291,
-        "remaining": 709,
+        "used": 293,
+        "remaining": 707,
         "patron": false,
         "pro": false,
         "resets": "00:00 UTC"
@@ -25855,7 +25942,7 @@
     }
   },
   "548288823752": {
-    "collected_at": "2026-12-29T12:46:17.538812+00:00",
+    "collected_at": "2026-12-30T17:46:00.871201+00:00",
     "member_name": "«Laetitia-anna”",
     "data": {
       "ok": true,
@@ -25865,7 +25952,7 @@
       "squads": [
         {
           "squad": 1,
-          "power": 4166793,
+          "power": 4258212,
           "soldiers": 1492,
           "soldier_load": 1492,
           "heroes": [
@@ -25939,11 +26026,16 @@
             {
               "id": 1005,
               "tier": 5,
-              "n": 367
+              "n": 360
+            },
+            {
+              "id": 1003,
+              "tier": 3,
+              "n": 7
             }
           ],
           "sid": 456,
-          "seen_at": 1798547083
+          "seen_at": 1798611929
         },
         {
           "squad": 2,
@@ -25959,7 +26051,7 @@
               "awaken": 0,
               "honor": 0,
               "ue": -1,
-              "tier": 3,
+              "tier": 5,
               "name": "Cynthia"
             },
             {
@@ -25970,7 +26062,7 @@
               "awaken": 0,
               "honor": 0,
               "ue": -1,
-              "tier": 3,
+              "tier": 5,
               "name": "Sivir"
             },
             {
@@ -25981,7 +26073,7 @@
               "awaken": 0,
               "honor": 0,
               "ue": -1,
-              "tier": 3,
+              "tier": 5,
               "name": "Ash"
             },
             {
@@ -25992,7 +26084,7 @@
               "awaken": 0,
               "honor": 0,
               "ue": -1,
-              "tier": 3,
+              "tier": 5,
               "name": "William"
             },
             {
@@ -26003,15 +26095,20 @@
               "awaken": 0,
               "honor": 0,
               "ue": -1,
-              "tier": 3,
+              "tier": 5,
               "name": "Lucius"
             }
           ],
           "troops": [
             {
+              "id": 1005,
+              "tier": 5,
+              "n": 353
+            },
+            {
               "id": 1003,
               "tier": 3,
-              "n": 786
+              "n": 433
             }
           ],
           "sid": 456,
@@ -26103,7 +26200,7 @@
               "awaken": 0,
               "honor": 0,
               "ue": -1,
-              "tier": 5,
+              "tier": 3,
               "name": "Bestar"
             },
             {
@@ -26114,7 +26211,7 @@
               "awaken": 0,
               "honor": 0,
               "ue": -1,
-              "tier": 5,
+              "tier": 3,
               "name": "Robin"
             },
             {
@@ -26125,7 +26222,7 @@
               "awaken": 0,
               "honor": 0,
               "ue": -1,
-              "tier": 5,
+              "tier": 3,
               "name": "Hastar"
             },
             {
@@ -26136,14 +26233,14 @@
               "awaken": 0,
               "honor": 0,
               "ue": -1,
-              "tier": 5,
+              "tier": 3,
               "name": "Kafa"
             }
           ],
           "troops": [
             {
-              "id": 1005,
-              "tier": 5,
+              "id": 1003,
+              "tier": 3,
               "n": 270
             }
           ],
@@ -26152,13 +26249,13 @@
         }
       ],
       "cached": true,
-      "age_seconds": 1337,
+      "age_seconds": 40878,
       "refreshing": false,
       "cache_seconds": 3600,
       "quota": {
         "limit": 1000,
-        "used": 307,
-        "remaining": 693,
+        "used": 309,
+        "remaining": 691,
         "patron": false,
         "pro": false,
         "resets": "00:00 UTC"
@@ -26166,7 +26263,7 @@
     }
   },
   "546068603336": {
-    "collected_at": "2026-12-29T12:46:17.538812+00:00",
+    "collected_at": "2026-12-30T17:46:00.871201+00:00",
     "member_name": "ArqCami",
     "data": {
       "ok": true,
@@ -26320,13 +26417,13 @@
         }
       ],
       "cached": true,
-      "age_seconds": 195927,
+      "age_seconds": 300314,
       "refreshing": false,
       "cache_seconds": 3600,
       "quota": {
         "limit": 1000,
-        "used": 289,
-        "remaining": 711,
+        "used": 291,
+        "remaining": 709,
         "patron": false,
         "pro": false,
         "resets": "00:00 UTC"
@@ -26334,7 +26431,7 @@
     }
   },
   "545686487496": {
-    "collected_at": "2026-12-29T12:46:17.538812+00:00",
+    "collected_at": "2026-12-30T17:46:00.871201+00:00",
     "member_name": "F7DE",
     "data": {
       "ok": true,
@@ -26632,13 +26729,13 @@
         }
       ],
       "cached": true,
-      "age_seconds": 152788,
+      "age_seconds": 257167,
       "refreshing": false,
       "cache_seconds": 3600,
       "quota": {
         "limit": 1000,
-        "used": 217,
-        "remaining": 783,
+        "used": 209,
+        "remaining": 791,
         "patron": false,
         "pro": false,
         "resets": "00:00 UTC"
@@ -26646,7 +26743,7 @@
     }
   },
   "545959018952": {
-    "collected_at": "2026-12-29T12:46:17.538812+00:00",
+    "collected_at": "2026-12-30T17:46:00.871201+00:00",
     "member_name": "Naexa",
     "data": {
       "ok": true,
@@ -26800,13 +26897,258 @@
         }
       ],
       "cached": true,
-      "age_seconds": 865258,
+      "age_seconds": 969642,
       "refreshing": false,
       "cache_seconds": 3600,
       "quota": {
         "limit": 1000,
-        "used": 219,
-        "remaining": 781,
+        "used": 220,
+        "remaining": 780,
+        "patron": false,
+        "pro": false,
+        "resets": "00:00 UTC"
+      }
+    }
+  },
+  "545522917832": {
+    "collected_at": "2026-12-30T17:46:00.871201+00:00",
+    "member_name": "Маршрутка",
+    "data": {
+      "ok": true,
+      "uid": 545522917832,
+      "nick": "Маршрутка",
+      "server": 456,
+      "squads": [
+        {
+          "squad": 1,
+          "power": 2535691,
+          "soldiers": 1271,
+          "soldier_load": 1271,
+          "heroes": [
+            {
+              "id": 30001,
+              "lv": 77,
+              "star": 30,
+              "q": 4,
+              "awaken": 0,
+              "honor": 0,
+              "ue": -1,
+              "tier": 6,
+              "name": "Bella"
+            },
+            {
+              "id": 10006,
+              "lv": 78,
+              "star": 37,
+              "q": 4,
+              "awaken": 0,
+              "honor": 0,
+              "ue": -1,
+              "tier": 6,
+              "name": "Celia"
+            },
+            {
+              "id": 20009,
+              "lv": 77,
+              "star": 15,
+              "q": 4,
+              "awaken": 0,
+              "honor": 0,
+              "ue": -1,
+              "tier": 6,
+              "name": "Sivir"
+            },
+            {
+              "id": 10007,
+              "lv": 78,
+              "star": 33,
+              "q": 5,
+              "awaken": 0,
+              "honor": 0,
+              "ue": -1,
+              "tier": 6,
+              "name": "Arthur"
+            },
+            {
+              "id": 30003,
+              "lv": 78,
+              "star": 35,
+              "q": 4,
+              "awaken": 0,
+              "honor": 0,
+              "ue": -1,
+              "tier": 6,
+              "name": "Claire"
+            }
+          ],
+          "troops": [
+            {
+              "id": 1006,
+              "tier": 6,
+              "n": 365
+            },
+            {
+              "id": 1005,
+              "tier": 5,
+              "n": 906
+            }
+          ],
+          "sid": 456,
+          "seen_at": 1797528489
+        },
+        {
+          "squad": 2,
+          "power": 1097432,
+          "soldiers": 5,
+          "soldier_load": 1046,
+          "heroes": [
+            {
+              "id": 10005,
+              "lv": 53,
+              "star": 8,
+              "q": 4,
+              "awaken": 0,
+              "honor": 0,
+              "ue": -1,
+              "tier": 6,
+              "name": "Kesso"
+            },
+            {
+              "id": 10008,
+              "lv": 70,
+              "star": 15,
+              "q": 4,
+              "awaken": 0,
+              "honor": 0,
+              "ue": -1,
+              "tier": 6,
+              "name": "Lucius"
+            },
+            {
+              "id": 40010,
+              "lv": 61,
+              "star": 15,
+              "q": 4,
+              "awaken": 0,
+              "honor": 0,
+              "ue": -1,
+              "tier": 6,
+              "name": "Ash"
+            },
+            {
+              "id": 20005,
+              "lv": 64,
+              "star": 15,
+              "q": 4,
+              "awaken": 0,
+              "honor": 0,
+              "ue": -1,
+              "tier": 6,
+              "name": "Stellar"
+            },
+            {
+              "id": 20006,
+              "lv": 53,
+              "star": 7,
+              "q": 4,
+              "awaken": 0,
+              "honor": 0,
+              "ue": -1,
+              "tier": 6,
+              "name": "Griffith"
+            }
+          ],
+          "troops": [
+            {
+              "id": 1006,
+              "tier": 6,
+              "n": 5
+            }
+          ],
+          "sid": 456,
+          "seen_at": 1797812716
+        },
+        {
+          "squad": 3,
+          "power": 1057063,
+          "soldiers": 5,
+          "soldier_load": 939,
+          "heroes": [
+            {
+              "id": 30007,
+              "lv": 53,
+              "star": 11,
+              "q": 4,
+              "awaken": 0,
+              "honor": 0,
+              "ue": -1,
+              "tier": 6,
+              "name": "Hastar"
+            },
+            {
+              "id": 30005,
+              "lv": 58,
+              "star": 14,
+              "q": 4,
+              "awaken": 0,
+              "honor": 0,
+              "ue": -1,
+              "tier": 6,
+              "name": "Bestar"
+            },
+            {
+              "id": 30004,
+              "lv": 51,
+              "star": 6,
+              "q": 4,
+              "awaken": 0,
+              "honor": 0,
+              "ue": -1,
+              "tier": 6,
+              "name": "Grenwald"
+            },
+            {
+              "id": 30010,
+              "lv": 50,
+              "star": 13,
+              "q": 3,
+              "awaken": 0,
+              "honor": 0,
+              "ue": -1,
+              "tier": 6,
+              "name": "Kafa"
+            },
+            {
+              "id": 40002,
+              "lv": 47,
+              "star": 9,
+              "q": 3,
+              "awaken": 0,
+              "honor": 0,
+              "ue": -1,
+              "tier": 6,
+              "name": "William"
+            }
+          ],
+          "troops": [
+            {
+              "id": 1006,
+              "tier": 6,
+              "n": 5
+            }
+          ],
+          "sid": 456,
+          "seen_at": 1798568605
+        }
+      ],
+      "cached": true,
+      "age_seconds": 84203,
+      "refreshing": false,
+      "cache_seconds": 3600,
+      "quota": {
+        "limit": 1000,
+        "used": 310,
+        "remaining": 690,
         "patron": false,
         "pro": false,
         "resets": "00:00 UTC"

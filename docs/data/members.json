@@ -1,11 +1,11 @@
 {
-  "collected_at": "2026-12-30T09:30:22.027580+00:00",
+  "collected_at": "2026-12-30T17:45:07.182355+00:00",
   "members": [
     {
       "uid": 545686487496,
       "player_id": 545686487496,
       "nick_name": "F7DE",
-      "power": 27375036,
+      "power": 27833090,
       "lv": 20,
       "level": 20,
       "kid": 456,
@@ -27,7 +27,7 @@
       "name": "F7DE",
       "shielding": 0,
       "shield_type": 0,
-      "shield_scanned_at": 1798611955
+      "shield_scanned_at": 1798633532
     },
     {
       "uid": 545533796808,
@@ -55,7 +55,7 @@
       "name": "SirSadyy",
       "shielding": 0,
       "shield_type": 0,
-      "shield_scanned_at": 1798611955
+      "shield_scanned_at": 1798633532
     },
     {
       "uid": 548432617928,
@@ -66,8 +66,8 @@
       "level": 22,
       "kid": 456,
       "sid": 456,
-      "x": 417,
-      "y": 477,
+      "x": 431,
+      "y": 514,
       "kills": 131503,
       "rank_code": 103,
       "rank_label": "R3",
@@ -83,7 +83,7 @@
       "name": "Jamb07",
       "shielding": 0,
       "shield_type": 0,
-      "shield_scanned_at": 1798611955
+      "shield_scanned_at": 1798633532
     },
     {
       "uid": 551684686280,
@@ -111,7 +111,7 @@
       "name": "Iziforme",
       "shielding": 0,
       "shield_type": 0,
-      "shield_scanned_at": 1798611955
+      "shield_scanned_at": 1798633532
     },
     {
       "uid": 546064474568,
@@ -122,8 +122,8 @@
       "level": 22,
       "kid": 456,
       "sid": 456,
-      "x": 424,
-      "y": 474,
+      "x": 906,
+      "y": 423,
       "kills": 146281,
       "rank_code": 103,
       "rank_label": "R3",
@@ -139,7 +139,7 @@
       "name": "Doost55",
       "shielding": 0,
       "shield_type": 0,
-      "shield_scanned_at": 1798611955
+      "shield_scanned_at": 1798633532
     },
     {
       "uid": 545723826632,
@@ -150,8 +150,8 @@
       "level": 22,
       "kid": 456,
       "sid": 456,
-      "x": 442,
-      "y": 467,
+      "x": 446,
+      "y": 464,
       "kills": 213262,
       "rank_code": 104,
       "rank_label": "R4",
@@ -161,13 +161,13 @@
       "active": 975,
       "daily_honor": 570,
       "daily_tech": null,
-      "avatar_url": "https://phs-image.globallap.com/V1_ASTC6_545723826632_1798603397736.jpg",
+      "avatar_url": "https://phs-image.globallap.com/V1_ASTC6_545723826632_1798624269953.jpg",
       "frame_url": "/static/frames/frame_5026.png",
       "aid": 50421879,
       "name": "~Головоломочка~",
       "shielding": 0,
       "shield_type": 0,
-      "shield_scanned_at": 1798611955
+      "shield_scanned_at": 1798633532
     },
     {
       "uid": 550336643528,
@@ -195,7 +195,7 @@
       "name": "ToRR",
       "shielding": 0,
       "shield_type": 0,
-      "shield_scanned_at": 1798611955
+      "shield_scanned_at": 1798633532
     },
     {
       "uid": 548536779208,
@@ -223,7 +223,7 @@
       "name": "~Mortessa~",
       "shielding": 0,
       "shield_type": 0,
-      "shield_scanned_at": 1798611955
+      "shield_scanned_at": 1798633532
     },
     {
       "uid": 552594334152,
@@ -251,7 +251,7 @@
       "name": "ФянщиК",
       "shielding": 0,
       "shield_type": 0,
-      "shield_scanned_at": 1798611955
+      "shield_scanned_at": 1798633532
     },
     {
       "uid": 545521459656,
@@ -262,8 +262,8 @@
       "level": 22,
       "kid": 456,
       "sid": 456,
-      "x": 422,
-      "y": 504,
+      "x": 441,
+      "y": 464,
       "kills": 22987,
       "rank_code": 103,
       "rank_label": "R3",
@@ -279,7 +279,7 @@
       "name": "Pitovskу",
       "shielding": 0,
       "shield_type": 0,
-      "shield_scanned_at": 1798611955
+      "shield_scanned_at": 1798633532
     },
     {
       "uid": 548104593864,
@@ -307,13 +307,13 @@
       "name": "andreissS",
       "shielding": 0,
       "shield_type": 0,
-      "shield_scanned_at": 1798611955
+      "shield_scanned_at": 1798633532
     },
     {
       "uid": 545959018952,
       "player_id": 545959018952,
       "nick_name": "Naexa",
-      "power": 21847249,
+      "power": 21876562,
       "lv": 21,
       "level": 21,
       "kid": 456,
@@ -335,7 +335,7 @@
       "name": "Naexa",
       "shielding": 0,
       "shield_type": 0,
-      "shield_scanned_at": 1798611955
+      "shield_scanned_at": 1798633532
     },
     {
       "uid": 546457952712,
@@ -363,7 +363,7 @@
       "name": "Topaz1k",
       "shielding": 0,
       "shield_type": 0,
-      "shield_scanned_at": 1798611955
+      "shield_scanned_at": 1798633532
     },
     {
       "uid": 545478410696,
@@ -391,7 +391,7 @@
       "name": "KinkyBby",
       "shielding": 0,
       "shield_type": 0,
-      "shield_scanned_at": 1798611955
+      "shield_scanned_at": 1798633532
     },
     {
       "uid": 545473020360,
@@ -402,8 +402,8 @@
       "level": 22,
       "kid": 456,
       "sid": 456,
-      "x": 413,
-      "y": 498,
+      "x": 431,
+      "y": 464,
       "kills": 5258,
       "rank_code": 103,
       "rank_label": "R3",
@@ -419,7 +419,7 @@
       "name": "BonnyFullFury",
       "shielding": 0,
       "shield_type": 0,
-      "shield_scanned_at": 1798611955
+      "shield_scanned_at": 1798633532
     },
     {
       "uid": 550003007944,
@@ -430,8 +430,8 @@
       "level": 22,
       "kid": 456,
       "sid": 456,
-      "x": 444,
-      "y": 505,
+      "x": 446,
+      "y": 499,
       "kills": 88607,
       "rank_code": 103,
       "rank_label": "R3",
@@ -447,7 +447,7 @@
       "name": "•DiNa•",
       "shielding": 0,
       "shield_type": 0,
-      "shield_scanned_at": 1798611955
+      "shield_scanned_at": 1798633532
     },
     {
       "uid": 546137039304,
@@ -475,7 +475,7 @@
       "name": "ВаbaYagaBY",
       "shielding": 0,
       "shield_type": 0,
-      "shield_scanned_at": 1798611955
+      "shield_scanned_at": 1798633532
     },
     {
       "uid": 548658356680,
@@ -503,7 +503,7 @@
       "name": "Накатo",
       "shielding": 0,
       "shield_type": 0,
-      "shield_scanned_at": 1798611955
+      "shield_scanned_at": 1798633532
     },
     {
       "uid": 545549205960,
@@ -531,7 +531,7 @@
       "name": "Rong-Rong",
       "shielding": 0,
       "shield_type": 0,
-      "shield_scanned_at": 1798611955
+      "shield_scanned_at": 1798633532
     },
     {
       "uid": 547637576136,
@@ -559,7 +559,7 @@
       "name": "Gunchislav",
       "shielding": 0,
       "shield_type": 0,
-      "shield_scanned_at": 1798611955
+      "shield_scanned_at": 1798633532
     },
     {
       "uid": 547404489160,
@@ -570,8 +570,8 @@
       "level": 20,
       "kid": 456,
       "sid": 456,
-      "x": 422,
-      "y": 500,
+      "x": 436,
+      "y": 519,
       "kills": 5820,
       "rank_code": 103,
       "rank_label": "R3",
@@ -587,7 +587,7 @@
       "name": "villellom",
       "shielding": 0,
       "shield_type": 0,
-      "shield_scanned_at": 1798611955
+      "shield_scanned_at": 1798633532
     },
     {
       "uid": 545427620296,
@@ -615,7 +615,7 @@
       "name": "iris-ws2",
       "shielding": 0,
       "shield_type": 0,
-      "shield_scanned_at": 1798611955
+      "shield_scanned_at": 1798633532
     },
     {
       "uid": 546036752840,
@@ -626,8 +626,8 @@
       "level": 21,
       "kid": 456,
       "sid": 456,
-      "x": 418,
-      "y": 497,
+      "x": 431,
+      "y": 469,
       "kills": 21901,
       "rank_code": 103,
       "rank_label": "R3",
@@ -643,7 +643,7 @@
       "name": "PPure",
       "shielding": 0,
       "shield_type": 0,
-      "shield_scanned_at": 1798611955
+      "shield_scanned_at": 1798633532
     },
     {
       "uid": 547992592840,
@@ -671,7 +671,7 @@
       "name": "MeanWitch",
       "shielding": 0,
       "shield_type": 0,
-      "shield_scanned_at": 1798611955
+      "shield_scanned_at": 1798633532
     },
     {
       "uid": 550042591688,
@@ -699,7 +699,7 @@
       "name": "besanu",
       "shielding": 0,
       "shield_type": 0,
-      "shield_scanned_at": 1798611955
+      "shield_scanned_at": 1798633532
     },
     {
       "uid": 545470054856,
@@ -727,7 +727,7 @@
       "name": "KENTYХА",
       "shielding": 0,
       "shield_type": 0,
-      "shield_scanned_at": 1798611955
+      "shield_scanned_at": 1798633532
     },
     {
       "uid": 547532808648,
@@ -738,8 +738,8 @@
       "level": 22,
       "kid": 456,
       "sid": 456,
-      "x": 446,
-      "y": 479,
+      "x": 381,
+      "y": 429,
       "kills": 119127,
       "rank_code": 102,
       "rank_label": "R2",
@@ -753,9 +753,9 @@
       "frame_url": "/static/frames/frame_5001.png",
       "aid": 50421879,
       "name": "wife×anishe",
-      "shielding": 0,
+      "shielding": 1,
       "shield_type": 0,
-      "shield_scanned_at": 1798611955
+      "shield_scanned_at": 1798633532
     },
     {
       "uid": 548424769992,
@@ -766,8 +766,8 @@
       "level": 21,
       "kid": 456,
       "sid": 456,
-      "x": 426,
-      "y": 493,
+      "x": 446,
+      "y": 459,
       "kills": 29859,
       "rank_code": 103,
       "rank_label": "R3",
@@ -783,7 +783,7 @@
       "name": "КакоS",
       "shielding": 0,
       "shield_type": 0,
-      "shield_scanned_at": 1798611955
+      "shield_scanned_at": 1798633532
     },
     {
       "uid": 547633029576,
@@ -805,13 +805,13 @@
       "active": 960,
       "daily_honor": 760,
       "daily_tech": 1950,
-      "avatar_url": "https://phs-image.globallap.com/V1_ASTC6_547633029576_1797621743312.jpg",
+      "avatar_url": "https://phs-image.globallap.com/V1_ASTC6_547633029576_1798643224420.jpg",
       "frame_url": "/static/frames/frame_5026.png",
       "aid": 50421879,
       "name": "DEADMOROZzz",
       "shielding": 0,
       "shield_type": 0,
-      "shield_scanned_at": 1798611955
+      "shield_scanned_at": 1798633532
     },
     {
       "uid": 545511440840,
@@ -822,8 +822,8 @@
       "level": 22,
       "kid": 456,
       "sid": 456,
-      "x": 422,
-      "y": 493,
+      "x": 441,
+      "y": 499,
       "kills": 23636,
       "rank_code": 103,
       "rank_label": "R3",
@@ -833,13 +833,13 @@
       "active": 445,
       "daily_honor": null,
       "daily_tech": null,
-      "avatar_url": "https://phs-image.globallap.com/V1_ASTC6_545511440840_1797273513334.jpg",
+      "avatar_url": "https://phs-image.globallap.com/V1_ASTC6_545511440840_1798635007231.jpg",
       "frame_url": "/static/frames/frame_5010.png",
       "aid": 50421879,
       "name": "KotaPiska",
       "shielding": 0,
       "shield_type": 0,
-      "shield_scanned_at": 1798611955
+      "shield_scanned_at": 1798633532
     },
     {
       "uid": 547698663880,
@@ -850,8 +850,8 @@
       "level": 22,
       "kid": 456,
       "sid": 456,
-      "x": 409,
-      "y": 482,
+      "x": 436,
+      "y": 469,
       "kills": 21264,
       "rank_code": 103,
       "rank_label": "R3",
@@ -867,7 +867,7 @@
       "name": "jacombo",
       "shielding": 0,
       "shield_type": 0,
-      "shield_scanned_at": 1798611955
+      "shield_scanned_at": 1798633532
     },
     {
       "uid": 546744148424,
@@ -895,7 +895,7 @@
       "name": "sykeezl1",
       "shielding": 0,
       "shield_type": 0,
-      "shield_scanned_at": 1798611955
+      "shield_scanned_at": 1798633532
     },
     {
       "uid": 548065116616,
@@ -923,7 +923,7 @@
       "name": "Снкретарь",
       "shielding": 0,
       "shield_type": 0,
-      "shield_scanned_at": 1798611955
+      "shield_scanned_at": 1798633532
     },
     {
       "uid": 545471332808,
@@ -934,8 +934,8 @@
       "level": 21,
       "kid": 456,
       "sid": 456,
-      "x": 434,
-      "y": 477,
+      "x": 436,
+      "y": 509,
       "kills": 20586,
       "rank_code": 104,
       "rank_label": "R4",
@@ -951,7 +951,7 @@
       "name": "NYURA",
       "shielding": 0,
       "shield_type": 0,
-      "shield_scanned_at": 1798611955
+      "shield_scanned_at": 1798633532
     },
     {
       "uid": 552441184712,
@@ -979,7 +979,7 @@
       "name": "Polupisya",
       "shielding": 0,
       "shield_type": 0,
-      "shield_scanned_at": 1798611955
+      "shield_scanned_at": 1798633532
     },
     {
       "uid": 549493678536,
@@ -990,8 +990,8 @@
       "level": 20,
       "kid": 456,
       "sid": 456,
-      "x": 413,
-      "y": 490,
+      "x": 446,
+      "y": 524,
       "kills": 23301,
       "rank_code": 103,
       "rank_label": "R3",
@@ -1007,7 +1007,7 @@
       "name": "KOSMOS47rus",
       "shielding": 0,
       "shield_type": 0,
-      "shield_scanned_at": 1798611955
+      "shield_scanned_at": 1798633532
     },
     {
       "uid": 547964395976,
@@ -1035,7 +1035,7 @@
       "name": "Leon4915",
       "shielding": 0,
       "shield_type": 0,
-      "shield_scanned_at": 1798611955
+      "shield_scanned_at": 1798633532
     },
     {
       "uid": 547781091784,
@@ -1063,7 +1063,7 @@
       "name": "Тeмный",
       "shielding": 0,
       "shield_type": 0,
-      "shield_scanned_at": 1798611955
+      "shield_scanned_at": 1798633532
     },
     {
       "uid": 546303959496,
@@ -1074,8 +1074,8 @@
       "level": 21,
       "kid": 456,
       "sid": 456,
-      "x": 446,
-      "y": 463,
+      "x": 426,
+      "y": 514,
       "kills": 18556,
       "rank_code": 102,
       "rank_label": "R2",
@@ -1091,7 +1091,7 @@
       "name": "ОЛЬГАТ",
       "shielding": 0,
       "shield_type": 0,
-      "shield_scanned_at": 1798611955
+      "shield_scanned_at": 1798633532
     },
     {
       "uid": 547575906760,
@@ -1119,7 +1119,7 @@
       "name": "Belzebyb",
       "shielding": 0,
       "shield_type": 0,
-      "shield_scanned_at": 1798611955
+      "shield_scanned_at": 1798633532
     },
     {
       "uid": 545511621064,
@@ -1147,7 +1147,7 @@
       "name": "Marwah",
       "shielding": 0,
       "shield_type": 0,
-      "shield_scanned_at": 1798611955
+      "shield_scanned_at": 1798633532
     },
     {
       "uid": 545655202248,
@@ -1175,7 +1175,7 @@
       "name": "AnIOta",
       "shielding": 0,
       "shield_type": 0,
-      "shield_scanned_at": 1798611955
+      "shield_scanned_at": 1798633532
     },
     {
       "uid": 550966034888,
@@ -1203,7 +1203,7 @@
       "name": "batuharama",
       "shielding": 0,
       "shield_type": 0,
-      "shield_scanned_at": 1798611955
+      "shield_scanned_at": 1798633532
     },
     {
       "uid": 545760387528,
@@ -1231,7 +1231,7 @@
       "name": "rastyk",
       "shielding": 0,
       "shield_type": 0,
-      "shield_scanned_at": 1798611955
+      "shield_scanned_at": 1798633532
     },
     {
       "uid": 546778423752,
@@ -1259,7 +1259,7 @@
       "name": "ARTEMISX",
       "shielding": 0,
       "shield_type": 0,
-      "shield_scanned_at": 1798611955
+      "shield_scanned_at": 1798633532
     },
     {
       "uid": 545663689160,
@@ -1270,8 +1270,8 @@
       "level": 21,
       "kid": 456,
       "sid": 456,
-      "x": 409,
-      "y": 505,
+      "x": 431,
+      "y": 524,
       "kills": 56214,
       "rank_code": 103,
       "rank_label": "R3",
@@ -1287,7 +1287,7 @@
       "name": "DEkRO",
       "shielding": 0,
       "shield_type": 0,
-      "shield_scanned_at": 1798611955
+      "shield_scanned_at": 1798633532
     },
     {
       "uid": 545532273096,
@@ -1298,8 +1298,8 @@
       "level": 21,
       "kid": 456,
       "sid": 456,
-      "x": 429,
-      "y": 468,
+      "x": 431,
+      "y": 509,
       "kills": 18967,
       "rank_code": 104,
       "rank_label": "R4",
@@ -1315,7 +1315,7 @@
       "name": "аgrxssхve",
       "shielding": 0,
       "shield_type": 0,
-      "shield_scanned_at": 1798611955
+      "shield_scanned_at": 1798633532
     },
     {
       "uid": 546190680520,
@@ -1343,7 +1343,7 @@
       "name": "NITECRWLR",
       "shielding": 0,
       "shield_type": 0,
-      "shield_scanned_at": 1798611955
+      "shield_scanned_at": 1798633532
     },
     {
       "uid": 548192428488,
@@ -1354,8 +1354,8 @@
       "level": 20,
       "kid": 456,
       "sid": 456,
-      "x": 398,
-      "y": 493,
+      "x": 431,
+      "y": 519,
       "kills": 53857,
       "rank_code": 103,
       "rank_label": "R3",
@@ -1371,7 +1371,7 @@
       "name": "Баламут57",
       "shielding": 0,
       "shield_type": 0,
-      "shield_scanned_at": 1798611955
+      "shield_scanned_at": 1798633532
     },
     {
       "uid": 545597399496,
@@ -1399,7 +1399,7 @@
       "name": "MiladyVi",
       "shielding": 0,
       "shield_type": 0,
-      "shield_scanned_at": 1798611955
+      "shield_scanned_at": 1798633532
     },
     {
       "uid": 545971618248,
@@ -1427,7 +1427,7 @@
       "name": "L0Кi",
       "shielding": 0,
       "shield_type": 0,
-      "shield_scanned_at": 1798611955
+      "shield_scanned_at": 1798633532
     },
     {
       "uid": 545950515656,
@@ -1455,7 +1455,7 @@
       "name": "JovanKar",
       "shielding": 0,
       "shield_type": 0,
-      "shield_scanned_at": 1798611955
+      "shield_scanned_at": 1798633532
     },
     {
       "uid": 545650024904,
@@ -1483,7 +1483,7 @@
       "name": "t-killer",
       "shielding": 0,
       "shield_type": 0,
-      "shield_scanned_at": 1798611955
+      "shield_scanned_at": 1798633532
     },
     {
       "uid": 548393304520,
@@ -1495,7 +1495,7 @@
       "kid": 456,
       "sid": 456,
       "x": 426,
-      "y": 477,
+      "y": 464,
       "kills": 1890,
       "rank_code": 102,
       "rank_label": "R2",
@@ -1511,7 +1511,7 @@
       "name": "PrizrakLip",
       "shielding": 0,
       "shield_type": 0,
-      "shield_scanned_at": 1798611955
+      "shield_scanned_at": 1798633532
     },
     {
       "uid": 545601659336,
@@ -1539,7 +1539,7 @@
       "name": "|DORRY|",
       "shielding": 0,
       "shield_type": 0,
-      "shield_scanned_at": 1798611955
+      "shield_scanned_at": 1798633532
     },
     {
       "uid": 550095225288,
@@ -1550,8 +1550,8 @@
       "level": 20,
       "kid": 456,
       "sid": 456,
-      "x": 428,
-      "y": 473,
+      "x": 426,
+      "y": 499,
       "kills": 424,
       "rank_code": 102,
       "rank_label": "R2",
@@ -1567,7 +1567,7 @@
       "name": "tinamou",
       "shielding": 0,
       "shield_type": 0,
-      "shield_scanned_at": 1798611955
+      "shield_scanned_at": 1798633532
     },
     {
       "uid": 545581597128,
@@ -1595,7 +1595,7 @@
       "name": "UchihaWarlord",
       "shielding": 0,
       "shield_type": 0,
-      "shield_scanned_at": 1798611955
+      "shield_scanned_at": 1798633532
     },
     {
       "uid": 545881571784,
@@ -1623,7 +1623,7 @@
       "name": "Milikin",
       "shielding": 0,
       "shield_type": 0,
-      "shield_scanned_at": 1798611955
+      "shield_scanned_at": 1798633532
     },
     {
       "uid": 545939096008,
@@ -1634,7 +1634,7 @@
       "level": 21,
       "kid": 456,
       "sid": 456,
-      "x": 413,
+      "x": 426,
       "y": 494,
       "kills": 89543,
       "rank_code": 103,
@@ -1651,7 +1651,7 @@
       "name": "Двухбородый",
       "shielding": 0,
       "shield_type": 0,
-      "shield_scanned_at": 1798611955
+      "shield_scanned_at": 1798633532
     },
     {
       "uid": 548987101640,
@@ -1679,7 +1679,7 @@
       "name": "d0ob",
       "shielding": 0,
       "shield_type": 0,
-      "shield_scanned_at": 1798611955
+      "shield_scanned_at": 1798633532
     },
     {
       "uid": 545418084808,
@@ -1707,7 +1707,7 @@
       "name": "Капусточка",
       "shielding": 0,
       "shield_type": 0,
-      "shield_scanned_at": 1798611955
+      "shield_scanned_at": 1798633532
     },
     {
       "uid": 550674317768,
@@ -1735,7 +1735,7 @@
       "name": "Безымянный1",
       "shielding": 0,
       "shield_type": 0,
-      "shield_scanned_at": 1798611955
+      "shield_scanned_at": 1798633532
     },
     {
       "uid": 545596260808,
@@ -1746,8 +1746,8 @@
       "level": 20,
       "kid": 456,
       "sid": 456,
-      "x": 430,
-      "y": 503,
+      "x": 742,
+      "y": 947,
       "kills": 84670,
       "rank_code": 102,
       "rank_label": "R2",
@@ -1763,7 +1763,7 @@
       "name": "AxUzLk",
       "shielding": 0,
       "shield_type": 0,
-      "shield_scanned_at": 1798611955
+      "shield_scanned_at": 1798633532
     },
     {
       "uid": 548025262536,
@@ -1791,7 +1791,7 @@
       "name": "ВОТТАК",
       "shielding": 0,
       "shield_type": 0,
-      "shield_scanned_at": 1798611955
+      "shield_scanned_at": 1798633532
     },
     {
       "uid": 546083185096,
@@ -1802,8 +1802,8 @@
       "level": 20,
       "kid": 456,
       "sid": 456,
-      "x": 404,
-      "y": 481,
+      "x": 431,
+      "y": 504,
       "kills": 0,
       "rank_code": 102,
       "rank_label": "R2",
@@ -1819,7 +1819,7 @@
       "name": "Atlantica68rus",
       "shielding": 0,
       "shield_type": 0,
-      "shield_scanned_at": 1798611955
+      "shield_scanned_at": 1798633532
     },
     {
       "uid": 546011406792,
@@ -1847,7 +1847,7 @@
       "name": "psühhiaatria",
       "shielding": 0,
       "shield_type": 0,
-      "shield_scanned_at": 1798611955
+      "shield_scanned_at": 1798633532
     },
     {
       "uid": 548293419464,
@@ -1858,8 +1858,8 @@
       "level": 20,
       "kid": 456,
       "sid": 456,
-      "x": 401,
-      "y": 481,
+      "x": 430,
+      "y": 497,
       "kills": 7501,
       "rank_code": 102,
       "rank_label": "R2",
@@ -1875,7 +1875,7 @@
       "name": "Diesel°pala4",
       "shielding": 0,
       "shield_type": 0,
-      "shield_scanned_at": 1798611955
+      "shield_scanned_at": 1798633532
     },
     {
       "uid": 545590092232,
@@ -1903,7 +1903,7 @@
       "name": "ДокторДанил",
       "shielding": 0,
       "shield_type": 0,
-      "shield_scanned_at": 1798611955
+      "shield_scanned_at": 1798633532
     },
     {
       "uid": 549891056072,
@@ -1931,7 +1931,7 @@
       "name": "SARALINA",
       "shielding": 0,
       "shield_type": 0,
-      "shield_scanned_at": 1798611955
+      "shield_scanned_at": 1798633532
     },
     {
       "uid": 546348278216,
@@ -1959,7 +1959,7 @@
       "name": "Atineya",
       "shielding": 0,
       "shield_type": 0,
-      "shield_scanned_at": 1798611955
+      "shield_scanned_at": 1798633532
     },
     {
       "uid": 545592820168,
@@ -1987,7 +1987,7 @@
       "name": "sibb",
       "shielding": 0,
       "shield_type": 0,
-      "shield_scanned_at": 1798611955
+      "shield_scanned_at": 1798633532
     },
     {
       "uid": 552148402632,
@@ -2015,7 +2015,7 @@
       "name": "Пациенть",
       "shielding": 0,
       "shield_type": 0,
-      "shield_scanned_at": 1798611955
+      "shield_scanned_at": 1798633532
     },
     {
       "uid": 545470833096,
@@ -2043,7 +2043,7 @@
       "name": "YoursCat",
       "shielding": 0,
       "shield_type": 0,
-      "shield_scanned_at": 1798611955
+      "shield_scanned_at": 1798633532
     },
     {
       "uid": 545458233800,
@@ -2054,8 +2054,8 @@
       "level": 21,
       "kid": 456,
       "sid": 456,
-      "x": 397,
-      "y": 488,
+      "x": 441,
+      "y": 524,
       "kills": 16714,
       "rank_code": 102,
       "rank_label": "R2",
@@ -2071,7 +2071,7 @@
       "name": "Zim81",
       "shielding": 0,
       "shield_type": 0,
-      "shield_scanned_at": 1798611955
+      "shield_scanned_at": 1798633532
     },
     {
       "uid": 549887492552,
@@ -2082,8 +2082,8 @@
       "level": 20,
       "kid": 456,
       "sid": 456,
-      "x": 437,
-      "y": 490,
+      "x": 431,
+      "y": 449,
       "kills": 1249,
       "rank_code": 102,
       "rank_label": "R2",
@@ -2099,7 +2099,7 @@
       "name": "д-рАйболит",
       "shielding": 0,
       "shield_type": 0,
-      "shield_scanned_at": 1798611955
+      "shield_scanned_at": 1798633532
     },
     {
       "uid": 545923482056,
@@ -2127,7 +2127,7 @@
       "name": "thisishell",
       "shielding": 0,
       "shield_type": 0,
-      "shield_scanned_at": 1798611955
+      "shield_scanned_at": 1798633532
     },
     {
       "uid": 550941622728,
@@ -2138,8 +2138,8 @@
       "level": 20,
       "kid": 456,
       "sid": 456,
-      "x": 447,
-      "y": 505,
+      "x": 436,
+      "y": 489,
       "kills": 9266,
       "rank_code": 103,
       "rank_label": "R3",
@@ -2155,7 +2155,7 @@
       "name": "E60",
       "shielding": 0,
       "shield_type": 0,
-      "shield_scanned_at": 1798611955
+      "shield_scanned_at": 1798633532
     },
     {
       "uid": 548013957576,
@@ -2166,8 +2166,8 @@
       "level": 19,
       "kid": 456,
       "sid": 456,
-      "x": 425,
-      "y": 464,
+      "x": 426,
+      "y": 524,
       "kills": 695,
       "rank_code": 102,
       "rank_label": "R2",
@@ -2183,7 +2183,7 @@
       "name": "Cancorde",
       "shielding": 0,
       "shield_type": 0,
-      "shield_scanned_at": 1798611955
+      "shield_scanned_at": 1798633532
     },
     {
       "uid": 550158287304,
@@ -2211,7 +2211,7 @@
       "name": "Мадмазелька",
       "shielding": 0,
       "shield_type": 0,
-      "shield_scanned_at": 1798611955
+      "shield_scanned_at": 1798633532
     },
     {
       "uid": 546388353480,
@@ -2239,7 +2239,7 @@
       "name": "4AGE4",
       "shielding": 0,
       "shield_type": 0,
-      "shield_scanned_at": 1798611955
+      "shield_scanned_at": 1798633532
     },
     {
       "uid": 547919086024,
@@ -2250,8 +2250,8 @@
       "level": 19,
       "kid": 456,
       "sid": 456,
-      "x": 442,
-      "y": 501,
+      "x": 426,
+      "y": 509,
       "kills": 43198,
       "rank_code": 102,
       "rank_label": "R2",
@@ -2267,7 +2267,7 @@
       "name": "Boykusha",
       "shielding": 0,
       "shield_type": 0,
-      "shield_scanned_at": 1798611955
+      "shield_scanned_at": 1798633532
     },
     {
       "uid": 548719313352,
@@ -2278,8 +2278,8 @@
       "level": 19,
       "kid": 456,
       "sid": 456,
-      "x": 397,
-      "y": 476,
+      "x": 436,
+      "y": 524,
       "kills": 2309,
       "rank_code": 102,
       "rank_label": "R2",
@@ -2295,7 +2295,7 @@
       "name": "Afrinka",
       "shielding": 0,
       "shield_type": 0,
-      "shield_scanned_at": 1798611955
+      "shield_scanned_at": 1798633532
     },
     {
       "uid": 546068603336,
@@ -2323,7 +2323,7 @@
       "name": "ArqCami",
       "shielding": 0,
       "shield_type": 0,
-      "shield_scanned_at": 1798611955
+      "shield_scanned_at": 1798633532
     },
     {
       "uid": 552256635336,
@@ -2334,8 +2334,8 @@
       "level": 20,
       "kid": 456,
       "sid": 456,
-      "x": 433,
-      "y": 463,
+      "x": 426,
+      "y": 477,
       "kills": 4443,
       "rank_code": 103,
       "rank_label": "R3",
@@ -2351,7 +2351,7 @@
       "name": "Dr•Dami",
       "shielding": 0,
       "shield_type": 0,
-      "shield_scanned_at": 1798611955
+      "shield_scanned_at": 1798633532
     },
     {
       "uid": 546492375496,
@@ -2379,7 +2379,7 @@
       "name": "DoctorTsuyu",
       "shielding": 0,
       "shield_type": 0,
-      "shield_scanned_at": 1798611955
+      "shield_scanned_at": 1798633532
     },
     {
       "uid": 547333267912,
@@ -2390,8 +2390,8 @@
       "level": 20,
       "kid": 456,
       "sid": 456,
-      "x": 445,
-      "y": 497,
+      "x": 426,
+      "y": 504,
       "kills": 1574,
       "rank_code": 103,
       "rank_label": "R3",
@@ -2407,7 +2407,7 @@
       "name": "Vasilisa26",
       "shielding": 0,
       "shield_type": 0,
-      "shield_scanned_at": 1798611955
+      "shield_scanned_at": 1798633532
     },
     {
       "uid": 546141970888,
@@ -2435,7 +2435,7 @@
       "name": "N1ro",
       "shielding": 0,
       "shield_type": 0,
-      "shield_scanned_at": 1798611955
+      "shield_scanned_at": 1798633532
     },
     {
       "uid": 547665355208,
@@ -2463,7 +2463,7 @@
       "name": "DrDorodnov",
       "shielding": 0,
       "shield_type": 0,
-      "shield_scanned_at": 1798611955
+      "shield_scanned_at": 1798633532
     },
     {
       "uid": 550380503496,
@@ -2491,7 +2491,7 @@
       "name": "шурик1983",
       "shielding": 0,
       "shield_type": 0,
-      "shield_scanned_at": 1798611955
+      "shield_scanned_at": 1798633532
     },
     {
       "uid": 548183073224,
@@ -2519,7 +2519,7 @@
       "name": "Франкенштейн03",
       "shielding": 0,
       "shield_type": 0,
-      "shield_scanned_at": 1798611955
+      "shield_scanned_at": 1798633532
     },
     {
       "uid": 550965559752,
@@ -2547,7 +2547,7 @@
       "name": "Dopl3r",
       "shielding": 0,
       "shield_type": 0,
-      "shield_scanned_at": 1798611955
+      "shield_scanned_at": 1798633532
     },
     {
       "uid": 546146771400,
@@ -2575,7 +2575,7 @@
       "name": "Adelium",
       "shielding": 0,
       "shield_type": 0,
-      "shield_scanned_at": 1798611955
+      "shield_scanned_at": 1798633532
     },
     {
       "uid": 545715216840,
@@ -2603,7 +2603,7 @@
       "name": "TimePlay",
       "shielding": 0,
       "shield_type": 0,
-      "shield_scanned_at": 1798611955
+      "shield_scanned_at": 1798633532
     },
     {
       "uid": 548733837768,
@@ -2614,8 +2614,8 @@
       "level": 21,
       "kid": 456,
       "sid": 456,
-      "x": 431,
-      "y": 449,
+      "x": 396,
+      "y": 466,
       "kills": 654,
       "rank_code": 102,
       "rank_label": "R2",
@@ -2631,7 +2631,7 @@
       "name": "Kolya001",
       "shielding": 0,
       "shield_type": 0,
-      "shield_scanned_at": 1798611955
+      "shield_scanned_at": 1798633532
     },
     {
       "uid": 548297654728,
@@ -2659,7 +2659,7 @@
       "name": "ДокиСолнышко",
       "shielding": 0,
       "shield_type": 0,
-      "shield_scanned_at": 1798611955
+      "shield_scanned_at": 1798633532
     },
     {
       "uid": 547460792776,
@@ -2687,7 +2687,7 @@
       "name": "JULLY",
       "shielding": 0,
       "shield_type": 0,
-      "shield_scanned_at": 1798611955
+      "shield_scanned_at": 1798633532
     },
     {
       "uid": 547870065096,
@@ -2698,8 +2698,8 @@
       "level": 20,
       "kid": 456,
       "sid": 456,
-      "x": 409,
-      "y": 501,
+      "x": 426,
+      "y": 474,
       "kills": 4334,
       "rank_code": 102,
       "rank_label": "R2",
@@ -2715,7 +2715,7 @@
       "name": "Демонессса",
       "shielding": 0,
       "shield_type": 0,
-      "shield_scanned_at": 1798611955
+      "shield_scanned_at": 1798633532
     },
     {
       "uid": 545543963080,
@@ -2743,7 +2743,7 @@
       "name": "dayvi",
       "shielding": 0,
       "shield_type": 0,
-      "shield_scanned_at": 1798611955
+      "shield_scanned_at": 1798633532
     },
     {
       "uid": 545470808520,
@@ -2771,7 +2771,7 @@
       "name": "~BeFoxy~",
       "shielding": 0,
       "shield_type": 0,
-      "shield_scanned_at": 1798611955
+      "shield_scanned_at": 1798633532
     },
     {
       "uid": 545496613320,
@@ -2782,8 +2782,8 @@
       "level": 19,
       "kid": 456,
       "sid": 456,
-      "x": 438,
-      "y": 470,
+      "x": 446,
+      "y": 479,
       "kills": 2644,
       "rank_code": 103,
       "rank_label": "R3",
@@ -2799,7 +2799,7 @@
       "name": "KrohinDima",
       "shielding": 0,
       "shield_type": 0,
-      "shield_scanned_at": 1798611955
+      "shield_scanned_at": 1798633532
     },
     {
       "uid": 548288823752,
@@ -2827,7 +2827,35 @@
       "name": "«Laetitia-anna”",
       "shielding": 0,
       "shield_type": 0,
-      "shield_scanned_at": 1798611955
+      "shield_scanned_at": 1798633532
+    },
+    {
+      "uid": 545522917832,
+      "player_id": 545522917832,
+      "nick_name": "Маршрутка",
+      "power": 9051738,
+      "lv": 20,
+      "level": 20,
+      "kid": 456,
+      "sid": 456,
+      "x": 393,
+      "y": 482,
+      "kills": 9705,
+      "rank_code": null,
+      "rank_label": "",
+      "online": null,
+      "last_online_at": null,
+      "joined_at": null,
+      "active": null,
+      "daily_honor": null,
+      "daily_tech": null,
+      "avatar_url": "/static/avatars/head_90001.png",
+      "frame_url": "/static/frames/frame_5001.png",
+      "aid": 50421879,
+      "name": "Маршрутка",
+      "shielding": 0,
+      "shield_type": 0,
+      "shield_scanned_at": 1798633532
     },
     {
       "uid": 545964384712,
@@ -2838,8 +2866,8 @@
       "level": 19,
       "kid": 456,
       "sid": 456,
-      "x": 554,
-      "y": 511,
+      "x": 549,
+      "y": 574,
       "kills": 17793,
       "rank_code": 101,
       "rank_label": "R1",
@@ -2855,7 +2883,7 @@
       "name": "sprentrap",
       "shielding": 0,
       "shield_type": 0,
-      "shield_scanned_at": 1798611955
+      "shield_scanned_at": 1798633532
     }
   ]
 }
