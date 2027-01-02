@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-31T21:57:46.994802+00:00",
+  "collected_at": "2027-01-02T01:17:04.305141+00:00",
   "data": {
     "ok": true,
     "search_quota": {
@@ -15,8 +15,8 @@
     "cache_seconds": 3600,
     "quota": {
       "limit": 1000,
-      "used": 426,
-      "remaining": 574,
+      "used": 108,
+      "remaining": 892,
       "patron": false,
       "pro": false,
       "resets": "00:00 UTC"
